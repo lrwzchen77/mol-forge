@@ -1,0 +1,132 @@
+START 2026-12-23 11:30:12 1797996612
+/data/screening_work/pylibs/torch_geometric/typing.py:97: UserWarning: An issue occurred while importing 'torch-cluster'. Disabling its usage. Stacktrace: module 'torch_cluster' has no attribute 'knn'
+  warnings.warn(f"An issue occurred while importing 'torch-cluster'. "
+Loading cached ESM embeddings from /data/screening_work/cache/esm_cmet.pt
+Loading cached ESM embeddings from /data/screening_work/cache/esm_cmet.pt
+0it [00:00, ?it/s]/data/screening_work/DiffDock/datasets/parse_chi.py:91: RuntimeWarning: invalid value encountered in cast
+  Y = indices.astype(int)
+1it [00:49, 49.81s/it]2it [01:32, 45.47s/it]3it [02:18, 46.02s/it]4it [03:03, 45.41s/it]5it [03:38, 41.62s/it]6it [04:19, 41.39s/it]7it [05:02, 42.08s/it]8it [05:38, 40.23s/it][2026-Dec-23 11:36:26 CST] WARNING -Complex ['C39448939'] Batch 1 Inference Iteration 2: 2 / 10 samples failed
+[2026-Dec-23 11:36:27 CST] WARNING -Complex ['C39448939'] Batch 1 Inference Iteration 3: 3 / 10 samples failed
+[2026-Dec-23 11:36:29 CST] WARNING -Complex ['C39448939'] Batch 1 Inference Iteration 4: 3 / 10 samples failed
+[2026-Dec-23 11:36:30 CST] WARNING -Complex ['C39448939'] Batch 1 Inference Iteration 5: 3 / 10 samples failed
+[2026-Dec-23 11:36:32 CST] WARNING -Complex ['C39448939'] Batch 1 Inference Iteration 6: 3 / 10 samples failed
+[2026-Dec-23 11:36:33 CST] WARNING -Complex ['C39448939'] Batch 1 Inference Iteration 7: 3 / 10 samples failed
+[2026-Dec-23 11:36:34 CST] WARNING -Complex ['C39448939'] Batch 1 Inference Iteration 8: 3 / 10 samples failed
+[2026-Dec-23 11:36:36 CST] WARNING -Complex ['C39448939'] Batch 1 Inference Iteration 9: 3 / 10 samples failed
+[2026-Dec-23 11:36:37 CST] WARNING -Complex ['C39448939'] Batch 1 Inference Iteration 10: 3 / 10 samples failed
+[2026-Dec-23 11:36:38 CST] WARNING -Complex ['C39448939'] Batch 1 Inference Iteration 11: 3 / 10 samples failed
+[2026-Dec-23 11:36:39 CST] WARNING -Complex ['C39448939'] Batch 1 Inference Iteration 12: 3 / 10 samples failed
+[2026-Dec-23 11:36:39 CST] WARNING -Complex ['C39448939'] Batch 1 Inference Iteration 13: 3 / 10 samples failed
+[2026-Dec-23 11:36:40 CST] WARNING -Complex ['C39448939'] Batch 1 Inference Iteration 14: 3 / 10 samples failed
+[2026-Dec-23 11:36:41 CST] WARNING -Complex ['C39448939'] Batch 1 Inference Iteration 15: 3 / 10 samples failed
+[2026-Dec-23 11:36:42 CST] WARNING -Complex ['C39448939'] Batch 1 Inference Iteration 16: 3 / 10 samples failed
+[2026-Dec-23 11:36:43 CST] WARNING -Complex ['C39448939'] Batch 1 Inference Iteration 17: 3 / 10 samples failed
+[2026-Dec-23 11:36:43 CST] WARNING -Complex ['C39448939'] Batch 1 Inference Iteration 18: 3 / 10 samples failed
+9it [06:04, 35.64s/it][2026-Dec-23 11:36:49 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 1: 2 / 10 samples failed
+[2026-Dec-23 11:36:51 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 2: 2 / 10 samples failed
+[2026-Dec-23 11:36:53 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 3: 2 / 10 samples failed
+[2026-Dec-23 11:36:55 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 4: 2 / 10 samples failed
+[2026-Dec-23 11:36:57 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 5: 2 / 10 samples failed
+[2026-Dec-23 11:36:59 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 6: 2 / 10 samples failed
+[2026-Dec-23 11:37:01 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 7: 2 / 10 samples failed
+[2026-Dec-23 11:37:03 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 8: 2 / 10 samples failed
+[2026-Dec-23 11:37:05 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 9: 2 / 10 samples failed
+[2026-Dec-23 11:37:06 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 10: 2 / 10 samples failed
+[2026-Dec-23 11:37:07 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 11: 2 / 10 samples failed
+[2026-Dec-23 11:37:09 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 12: 2 / 10 samples failed
+[2026-Dec-23 11:37:10 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 13: 2 / 10 samples failed
+[2026-Dec-23 11:37:12 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 14: 2 / 10 samples failed
+[2026-Dec-23 11:37:13 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 15: 2 / 10 samples failed
+[2026-Dec-23 11:37:14 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 16: 2 / 10 samples failed
+[2026-Dec-23 11:37:15 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 17: 2 / 10 samples failed
+[2026-Dec-23 11:37:16 CST] WARNING -Complex ['C09680333'] Batch 1 Inference Iteration 18: 2 / 10 samples failed
+10it [06:37, 34.92s/it]11it [07:14, 35.54s/it]12it [07:51, 35.78s/it]13it [08:27, 35.87s/it]14it [09:04, 36.15s/it]15it [09:42, 36.77s/it][2026-Dec-23 11:40:31 CST] WARNING -Complex ['C21863890'] Batch 1 Inference Iteration 2: 1 / 10 samples failed
+[2026-Dec-23 11:40:33 CST] WARNING -Complex ['C21863890'] Batch 1 Inference Iteration 3: 1 / 10 samples failed
+[2026-Dec-23 11:40:35 CST] WARNING -Complex ['C21863890'] Batch 1 Inference Iteration 4: 1 / 10 samples failed
+[2026-Dec-23 11:40:38 CST] WARNING -Complex ['C21863890'] Batch 1 Inference Iteration 5: 1 / 10 samples failed
+[2026-Dec-23 11:40:40 CST] WARNING -Complex ['C21863890'] Batch 1 Inference Iteration 6: 1 / 10 samples failed
+[2026-Dec-23 11:40:41 CST] WARNING -Complex ['C21863890'] Batch 1 Inference Iteration 7: 1 / 10 samples failed
+[2026-Dec-23 11:40:43 CST] WARNING -Complex ['C21863890'] Batch 1 Inference Iteration 8: 1 / 10 samples failed
+[2026-Dec-23 11:40:45 CST] WARNING -Complex ['C21863890'] Batch 1 Inference Iteration 9: 1 / 10 samples failed
+[2026-Dec-23 11:40:46 CST] WARNING -Complex ['C21863890'] Batch 1 Inference Iteration 10: 1 / 10 samples failed
+[2026-Dec-23 11:40:48 CST] WARNING -Complex ['C21863890'] Batch 1 Inference Iteration 11: 1 / 10 samples failed
+[2026-Dec-23 11:40:49 CST] WARNING -Complex ['C21863890'] Batch 1 Inference Iteration 12: 1 / 10 samples failed
+[2026-Dec-23 11:40:50 CST] WARNING -Complex ['C21863890'] Batch 1 Inference Iteration 13: 1 / 10 samples failed
+[2026-Dec-23 11:40:52 CST] WARNING -Complex ['C21863890'] Batch 1 Inference Iteration 14: 1 / 10 samples failed
+[2026-Dec-23 11:40:53 CST] WARNING -Complex ['C21863890'] Batch 1 Inference Iteration 15: 1 / 10 samples failed
+[2026-Dec-23 11:40:54 CST] WARNING -Complex ['C21863890'] Batch 1 Inference Iteration 16: 1 / 10 samples failed
+[2026-Dec-23 11:40:56 CST] WARNING -Complex ['C21863890'] Batch 1 Inference Iteration 17: 1 / 10 samples failed
+[2026-Dec-23 11:40:57 CST] WARNING -Complex ['C21863890'] Batch 1 Inference Iteration 18: 1 / 10 samples failed
+16it [10:18, 36.63s/it]17it [10:53, 36.02s/it]18it [11:26, 35.20s/it]19it [12:03, 35.68s/it]20it [12:42, 36.63s/it][2026-Dec-23 11:43:27 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 1: 1 / 10 samples failed
+[2026-Dec-23 11:43:29 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 2: 1 / 10 samples failed
+[2026-Dec-23 11:43:30 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 3: 2 / 10 samples failed
+[2026-Dec-23 11:43:32 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 4: 2 / 10 samples failed
+[2026-Dec-23 11:43:34 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 5: 2 / 10 samples failed
+[2026-Dec-23 11:43:36 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 6: 2 / 10 samples failed
+[2026-Dec-23 11:43:38 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 7: 2 / 10 samples failed
+[2026-Dec-23 11:43:39 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 8: 2 / 10 samples failed
+[2026-Dec-23 11:43:41 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 9: 2 / 10 samples failed
+[2026-Dec-23 11:43:42 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 10: 2 / 10 samples failed
+[2026-Dec-23 11:43:44 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 11: 2 / 10 samples failed
+[2026-Dec-23 11:43:45 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 12: 2 / 10 samples failed
+[2026-Dec-23 11:43:46 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 13: 2 / 10 samples failed
+[2026-Dec-23 11:43:48 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 14: 2 / 10 samples failed
+[2026-Dec-23 11:43:49 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 15: 2 / 10 samples failed
+[2026-Dec-23 11:43:50 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 16: 2 / 10 samples failed
+[2026-Dec-23 11:43:52 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 17: 2 / 10 samples failed
+[2026-Dec-23 11:43:53 CST] WARNING -Complex ['C10048452'] Batch 1 Inference Iteration 18: 2 / 10 samples failed
+21it [13:14, 35.29s/it]22it [13:53, 36.52s/it]23it [14:31, 36.93s/it]24it [15:08, 36.83s/it]25it [15:42, 36.14s/it]26it [16:16, 35.42s/it]27it [16:49, 34.86s/it]28it [17:26, 35.35s/it][2026-Dec-23 11:48:14 CST] WARNING -Complex ['C15956250'] Batch 1 Inference Iteration 2: 1 / 10 samples failed
+[2026-Dec-23 11:48:16 CST] WARNING -Complex ['C15956250'] Batch 1 Inference Iteration 3: 1 / 10 samples failed
+[2026-Dec-23 11:48:18 CST] WARNING -Complex ['C15956250'] Batch 1 Inference Iteration 4: 1 / 10 samples failed
+[2026-Dec-23 11:48:20 CST] WARNING -Complex ['C15956250'] Batch 1 Inference Iteration 5: 1 / 10 samples failed
+[2026-Dec-23 11:48:21 CST] WARNING -Complex ['C15956250'] Batch 1 Inference Iteration 6: 1 / 10 samples failed
+[2026-Dec-23 11:48:23 CST] WARNING -Complex ['C15956250'] Batch 1 Inference Iteration 7: 1 / 10 samples failed
+[2026-Dec-23 11:48:25 CST] WARNING -Complex ['C15956250'] Batch 1 Inference Iteration 8: 1 / 10 samples failed
+[2026-Dec-23 11:48:26 CST] WARNING -Complex ['C15956250'] Batch 1 Inference Iteration 9: 1 / 10 samples failed
+[2026-Dec-23 11:48:28 CST] WARNING -Complex ['C15956250'] Batch 1 Inference Iteration 10: 1 / 10 samples failed
+[2026-Dec-23 11:48:30 CST] WARNING -Complex ['C15956250'] Batch 1 Inference Iteration 11: 1 / 10 samples failed
+[2026-Dec-23 11:48:31 CST] WARNING -Complex ['C15956250'] Batch 1 Inference Iteration 12: 1 / 10 samples failed
+[2026-Dec-23 11:48:33 CST] WARNING -Complex ['C15956250'] Batch 1 Inference Iteration 13: 1 / 10 samples failed
+[2026-Dec-23 11:48:35 CST] WARNING -Complex ['C15956250'] Batch 1 Inference Iteration 14: 1 / 10 samples failed
+[2026-Dec-23 11:48:37 CST] WARNING -Complex ['C15956250'] Batch 1 Inference Iteration 15: 1 / 10 samples failed
+[2026-Dec-23 11:48:38 CST] WARNING -Complex ['C15956250'] Batch 1 Inference Iteration 16: 1 / 10 samples failed
+[2026-Dec-23 11:48:40 CST] WARNING -Complex ['C15956250'] Batch 1 Inference Iteration 17: 1 / 10 samples failed
+[2026-Dec-23 11:48:41 CST] WARNING -Complex ['C15956250'] Batch 1 Inference Iteration 18: 1 / 10 samples failed
+29it [18:02, 35.72s/it][2026-Dec-23 11:48:47 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 1: 6 / 10 samples failed
+[2026-Dec-23 11:48:49 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 2: 7 / 10 samples failed
+[2026-Dec-23 11:48:49 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 3: 8 / 10 samples failed
+[2026-Dec-23 11:48:50 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 4: 8 / 10 samples failed
+[2026-Dec-23 11:48:51 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 5: 8 / 10 samples failed
+[2026-Dec-23 11:48:51 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 6: 8 / 10 samples failed
+[2026-Dec-23 11:48:52 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 7: 8 / 10 samples failed
+[2026-Dec-23 11:48:52 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 8: 8 / 10 samples failed
+[2026-Dec-23 11:48:53 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 9: 8 / 10 samples failed
+[2026-Dec-23 11:48:53 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 10: 8 / 10 samples failed
+[2026-Dec-23 11:48:54 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 11: 8 / 10 samples failed
+[2026-Dec-23 11:48:55 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 12: 8 / 10 samples failed
+[2026-Dec-23 11:48:55 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 13: 8 / 10 samples failed
+[2026-Dec-23 11:48:56 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 14: 8 / 10 samples failed
+[2026-Dec-23 11:48:56 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 15: 8 / 10 samples failed
+[2026-Dec-23 11:48:58 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 16: 8 / 10 samples failed
+[2026-Dec-23 11:48:59 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 17: 8 / 10 samples failed
+[2026-Dec-23 11:48:59 CST] WARNING -Complex ['C35447487'] Batch 1 Inference Iteration 18: 8 / 10 samples failed
+30it [18:20, 30.35s/it]31it [18:57, 32.15s/it][2026-Dec-23 11:49:43 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 1: 2 / 10 samples failed
+[2026-Dec-23 11:49:46 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 2: 2 / 10 samples failed
+[2026-Dec-23 11:49:47 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 3: 3 / 10 samples failed
+[2026-Dec-23 11:49:50 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 4: 3 / 10 samples failed
+[2026-Dec-23 11:49:52 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 5: 3 / 10 samples failed
+[2026-Dec-23 11:49:54 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 6: 3 / 10 samples failed
+[2026-Dec-23 11:49:55 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 7: 3 / 10 samples failed
+[2026-Dec-23 11:49:57 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 8: 3 / 10 samples failed
+[2026-Dec-23 11:49:58 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 9: 3 / 10 samples failed
+[2026-Dec-23 11:49:59 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 10: 3 / 10 samples failed
+[2026-Dec-23 11:50:00 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 11: 3 / 10 samples failed
+[2026-Dec-23 11:50:01 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 12: 3 / 10 samples failed
+[2026-Dec-23 11:50:02 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 13: 3 / 10 samples failed
+[2026-Dec-23 11:50:04 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 14: 3 / 10 samples failed
+[2026-Dec-23 11:50:05 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 15: 3 / 10 samples failed
+[2026-Dec-23 11:50:06 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 16: 3 / 10 samples failed
+[2026-Dec-23 11:50:07 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 17: 3 / 10 samples failed
+[2026-Dec-23 11:50:08 CST] WARNING -Complex ['C23486601'] Batch 1 Inference Iteration 18: 3 / 10 samples failed
+32it [19:30, 32.41s/it]33it [20:14, 35.97s/it]33it [20:14, 36.80s/it]
+END 2026-12-23 11:51:09 1797997869 RC=0

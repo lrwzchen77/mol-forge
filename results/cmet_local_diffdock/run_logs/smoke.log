@@ -1,0 +1,29 @@
+START 2026-12-23 11:13:39 1797995619
+/data/screening_work/pylibs/torch_geometric/typing.py:97: UserWarning: An issue occurred while importing 'torch-cluster'. Disabling its usage. Stacktrace: module 'torch_cluster' has no attribute 'knn'
+  warnings.warn(f"An issue occurred while importing 'torch-cluster'. "
+Generating ESM language model embeddings
+Processing 1 of 1 batches (3 sequences)
+/opt/conda/lib/python3.12/site-packages/apex/normalization/fused_layer_norm.py:186: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+0it [00:00, ?it/s]/data/screening_work/DiffDock/datasets/parse_chi.py:91: RuntimeWarning: invalid value encountered in cast
+  Y = indices.astype(int)
+[2026-Dec-23 11:19:46 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 1: 1 / 10 samples failed
+[2026-Dec-23 11:19:54 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 2: 1 / 10 samples failed
+[2026-Dec-23 11:20:02 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 3: 1 / 10 samples failed
+[2026-Dec-23 11:20:08 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 4: 1 / 10 samples failed
+[2026-Dec-23 11:20:15 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 5: 1 / 10 samples failed
+[2026-Dec-23 11:20:21 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 6: 1 / 10 samples failed
+[2026-Dec-23 11:20:27 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 7: 1 / 10 samples failed
+[2026-Dec-23 11:20:33 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 8: 1 / 10 samples failed
+[2026-Dec-23 11:20:39 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 9: 1 / 10 samples failed
+[2026-Dec-23 11:20:43 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 10: 1 / 10 samples failed
+[2026-Dec-23 11:20:49 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 11: 1 / 10 samples failed
+[2026-Dec-23 11:20:54 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 12: 1 / 10 samples failed
+[2026-Dec-23 11:20:59 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 13: 1 / 10 samples failed
+[2026-Dec-23 11:21:04 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 14: 1 / 10 samples failed
+[2026-Dec-23 11:21:09 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 15: 1 / 10 samples failed
+[2026-Dec-23 11:21:14 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 16: 1 / 10 samples failed
+[2026-Dec-23 11:21:19 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 17: 1 / 10 samples failed
+[2026-Dec-23 11:21:23 CST] WARNING -Complex ['lig_CHEMBL3402744_300_4'] Batch 1 Inference Iteration 18: 1 / 10 samples failed
+1it [03:03, 183.79s/it]2it [05:39, 167.31s/it]3it [06:08, 104.09s/it]3it [06:08, 122.81s/it]
+END 2026-12-23 11:25:10 1797996310 RC=0

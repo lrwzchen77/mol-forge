@@ -1,0 +1,158 @@
+{
+  "analysis": "CMet 69-compound local DiffDock (MetaX C550) confidence triage",
+  "generated": "2026-12-23 13:58:01",
+  "definition": {
+    "positive": "role == active (manifest.csv)",
+    "ranking": "best_confidence descending; ties broken by compound_id ascending; labels never used",
+    "roc_auc": "Mann-Whitney U with average ranks (tie handling)",
+    "bedroc_a20": "Truchon & Bayly alpha=20; RIE with ranks 1..N; RIE_max/RIE_min by exact sums",
+    "ef_x": "k = max(1, floor(frac * N)); EF = (hits@k / k) / (n_pos / N)",
+    "confidence_precision": "local DiffDock confidence stored to 2 decimals (file name)"
+  },
+  "n_total": 69,
+  "n_actives": 5,
+  "n_decoys": 64,
+  "integrity": {
+    "n_rows": 69,
+    "n_manifest": 69,
+    "n_status_ok": 69,
+    "unique_compound_ids": true,
+    "compound_ids_match_manifest": true,
+    "n_poses_out_of_1_to_10": 0,
+    "n_poses_not_equal_10": 0,
+    "n_missing_pose_files": 0,
+    "missing_pose_ids": [],
+    "n_pose_dirs_not_in_conf": 0,
+    "n_confidence_ties": 19,
+    "status_counts": {
+      "ok": 69
+    }
+  },
+  "ranking": {
+    "hits_top5": 2,
+    "hits_top10": 3,
+    "active_ranks": {
+      "lig_CHEMBL3402749_500_9": 2,
+      "lig_CHEMBL3402761_1_21": 4,
+      "lig_CHEMBL3402744_300_4": 7,
+      "lig_CHEMBL3402745_200_5": 26,
+      "lig_CHEMBL3402754_40_14": 41
+    },
+    "confidence_mean": -1.2991,
+    "confidence_std": 0.8781,
+    "active_confidence_mean": -0.482,
+    "decoy_confidence_mean": -1.363,
+    "top10_confidence_range": [
+      0.62,
+      -0.34
+    ]
+  },
+  "full_library": {
+    "roc_auc": 0.8031,
+    "bedroc_a20": 0.4419,
+    "ef_0.01": 0.0,
+    "hits_at_0.01": {
+      "k": 1,
+      "hits": 0
+    },
+    "ef_0.05": 4.6,
+    "hits_at_0.05": {
+      "k": 3,
+      "hits": 1
+    },
+    "ef_0.1": 4.6,
+    "hits_at_0.1": {
+      "k": 6,
+      "hits": 2
+    }
+  },
+  "top10_subset": {
+    "roc_auc": 0.7143,
+    "bedroc_a20": 0.1195,
+    "ef_0.01": 0.0,
+    "hits_at_0.01": {
+      "k": 1,
+      "hits": 0
+    },
+    "ef_0.05": 0.0,
+    "hits_at_0.05": {
+      "k": 1,
+      "hits": 0
+    },
+    "ef_0.1": 0.0,
+    "hits_at_0.1": {
+      "k": 1,
+      "hits": 0
+    }
+  },
+  "metric_sanity_check_official": {
+    "bedroc_a20_recomputed_from_official_ranks": 0.7144,
+    "bedroc_a20_reported_in_official_screening_metrics": 0.7144
+  },
+  "official_reference": {
+    "diffdock_full_library": {
+      "n": 69,
+      "n_active": 5,
+      "roc_auc": 0.9781,
+      "bedroc_a20": 0.7144,
+      "ef_0.01": 0.0,
+      "ef_0.05": 9.2,
+      "ef_0.1": 7.886
+    },
+    "active_rank_comparison": [
+      {
+        "compound_id": "lig_CHEMBL3402749_500_9",
+        "ic50_nm": 500.0,
+        "local_rank": 2,
+        "local_confidence": 0.23,
+        "official_rank": 2,
+        "official_confidence": 0.309629,
+        "rank_delta_local_minus_official": 0
+      },
+      {
+        "compound_id": "lig_CHEMBL3402744_300_4",
+        "ic50_nm": 300.0,
+        "local_rank": 7,
+        "local_confidence": -0.11,
+        "official_rank": 3,
+        "official_confidence": 0.229311,
+        "rank_delta_local_minus_official": 4
+      },
+      {
+        "compound_id": "lig_CHEMBL3402745_200_5",
+        "ic50_nm": 200.0,
+        "local_rank": 26,
+        "local_confidence": -1.07,
+        "official_rank": 4,
+        "official_confidence": 0.17732,
+        "rank_delta_local_minus_official": 22
+      },
+      {
+        "compound_id": "lig_CHEMBL3402754_40_14",
+        "ic50_nm": 40.0,
+        "local_rank": 41,
+        "local_confidence": -1.4,
+        "official_rank": 5,
+        "official_confidence": 0.061678,
+        "rank_delta_local_minus_official": 36
+      },
+      {
+        "compound_id": "lig_CHEMBL3402761_1_21",
+        "ic50_nm": 1.0,
+        "local_rank": 4,
+        "local_confidence": -0.06,
+        "official_rank": 8,
+        "official_confidence": -0.077213,
+        "rank_delta_local_minus_official": -4
+      }
+    ],
+    "spearman_rho_local_vs_official_n5": {
+      "rho": 0.4,
+      "n": 5,
+      "exact_two_sided_p": 0.45,
+      "exact_two_sided_p_inclusive": 0.51667,
+      "note": "exact permutation null over 5! = 120 rank orderings; n=5, directional only"
+    },
+    "official_top10_active_hits": 5
+  }
+}

@@ -2,7 +2,7 @@
 
 本仓库复现并分析「DiffDock 初排 → Top 10 冻结 → OpenMM MD → MM/GBSA 精排」的小分子虚拟筛选流程。基础案例使用 CMet 固定子集（5 活性 + 64 decoy，PDB 4R1Y），进阶案例使用 P38 固定子集（24 活性 + 120 decoy，PDB 1OUK）。
 
-> 当前状态：官方 CMet 已执行结果已整理为可核查 CSV 和图表；本轮未重新运行 C550。P38 全库对接与两条独立轨迹的精排待 MIM 服务可用后执行。
+> 当前状态：官方 CMet 参考运行已整理为可核查 CSV 和图表；2026-12-23 在 MetaX C550 上完成 CMet 69 分子**本地 DiffDock 初排**（非 MIM；69/69 成功，Top-5 活性 2/5、Top-10 活性 3/10，AUC 0.8031，BEDROC 0.4419，见 [`docs/cmet_local_diffdock_analysis.md`](docs/cmet_local_diffdock_analysis.md)）。MM/GBSA 精排与 P38 任务待 MIM 服务可用后执行。
 
 ## 研究问题与目标
 
@@ -55,10 +55,15 @@ python scripts/extract_reference_results.py
 │   ├── run_md_windows.py
 │   ├── rescore_and_report.py
 │   ├── cmet_screening_analysis.ipynb
-│   └── extract_reference_results.py
+│   ├── extract_reference_results.py
+│   ├── evaluate_cmet_local.py       # C550 本地 DiffDock 初排评估
+│   └── make_cmet_local_figures.py   # 纯 Python SVG 作图
 ├── results/                # 官方参考运行的关键 CSV、8 张图与分析摘要
+├── results/cmet_local_diffdock/     # C550 本地 DiffDock 初排（69 分子 × 10 pose、日志、评估产物）
 ├── docs/实验记录.md
+├── docs/cmet_local_diffdock_analysis.md
 ├── docs/环境与卡点记录.md
+├── .openscience/skills/    # OpenScience 项目技能（cmet-local-screening 等）
 └── THIRD_PARTY_NOTICES.md
 ```
 
@@ -113,13 +118,22 @@ python scripts/extract_reference_results.py
 
 详见 [`results/analysis_summary.md`](results/analysis_summary.md)、[`docs/实验记录.md`](docs/实验记录.md)。
 
+C550 本地 DiffDock 初排（2026-12-23，非 MIM，单次运行）：
+
+- MetaX C550 本地 DiffDock v1.1（`samples_per_complex=10`、`inference_steps=20`）完成 69/69 对接，每分子 10 poses。
+- 冻结规则仅按 `best_confidence` 降序（并列按 compound_id 升序）；本地 confidence 仅 2 位小数，出现 8 组共 19 分子并列（Top-5 边界 `-0.11` 三分子并列）。
+- Top-5 活性 2/5、Top-10 活性 3/10；全库 ROC-AUC 0.8031、BEDROC(α=20) 0.4419、EF@5% 4.6（官方参考：0.9781 / 0.7144 / 9.20）。
+- 5 个活性分子与官方秩次 Spearman ρ=0.40（n=5，精确置换 p=0.45，不显著）；单次本地运行随机性明显。
+- 未执行 MM/GBSA 精排与 P38；完整口径、对照与限制见 [`docs/cmet_local_diffdock_analysis.md`](docs/cmet_local_diffdock_analysis.md)。
+
 ### GPU 实测记录
 
 | 实验或配置 | GPU | 精度 | 输入规模 | 耗时 | 峰值显存 | 质量指标 | 日志 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 官方 CMet 参考运行 | 单卡 MetaX GPU | mixed | 69 分子对接；Top 10 × 3 × 2 ns | 全流程约 9.3 h，其中 MD 约 8.3 h | Notebook 未记录 | 初排 5/5 召回；可信 Top 5 5/5 活性 | 官方 Notebook |
+| C550 本地 DiffDock 初排 | MetaX C550（sGPU 25% / 16 GB） | 默认推理（未量化） | 69 分子 × 10 poses | 冒烟 11.5 min + 全量 21.1 min（2 进程并行，稳态 35–47 s/分子） | 未采集峰值（sGPU 配额 16 GB） | 69/69 成功；Top-5 2/5、Top-10 3/10；AUC 0.8031；BEDROC 0.4419 | `results/cmet_local_diffdock/run_logs/` |
 
-> 本轮未获取本机峰值显存或独立复现耗时，不填写推测值。
+> 官方参考运行未记录峰值显存；C550 本地初排未采集峰值显存（仅记录 sGPU 配额），不填写推测值。
 
 ### Agent 工具与调用记录
 
@@ -129,6 +143,8 @@ python scripts/extract_reference_results.py
 | MD | `run_md_windows.py` + OpenMM MIM | solvated PDB/XML → 窗口 PDB | 官方 Notebook | 断点续跑，核对 CUDA 平台 |
 | 重打分 | `compute_mmgbsa.py`、`pool_replicates.py` | 轨迹 → ΔG/排名 | 官方 Notebook | spread 超阈值暂扣 |
 | 证据整理 | `extract_reference_results.py` | Notebook → CSV/PNG | 本仓库 `results/` | 仅提取，不重算科学结果 |
+| 本地全库初排（C550） | 本地 DiffDock v1.1（SSH 到 C550，双进程） | `library.sdf`/`receptor.pdb` → 69×10 poses + confidence CSV | `results/cmet_local_diffdock/run_logs/` | `samples failed` 由 DiffDock 继续采样；最终 69/69、10 poses |
+| 初排评估与作图 | OpenScience 工作区（`.openscience/skills/cmet-local-screening`）+ `evaluate_cmet_local.py`、`make_cmet_local_figures.py` | confidence CSV + manifest + 官方参考 → triage/metrics/SVG | `results/cmet_local_diffdock/metrics.json` | OpenScience CLI 遇 Write 工具 Win32 error 5 与云端凭据同步 502，评估/报告由主会话直接落盘 |
 
 ### 组内复现与展示
 
@@ -141,7 +157,8 @@ python scripts/extract_reference_results.py
 - 当前结果是固定小样本的回顾性计算验证，不代表全量 DUD-E/DEKOIS 或前瞻药效。
 - MM/GBSA 未包含构象熵，绝对 ΔG 不等于实验结合自由能。
 - 官方参考运行不是本轮 C550 独立复现；需在 MIM 可用后补本机日志、峰值显存与 P38 结果。
-- 下一步优先完成 P38 全库初排与 Top 10 双重复精排，再考虑 Top-N 或介电常数敏感性分析。
+- C550 本地初排仅单次运行且未固定随机种子；confidence 只保留 2 位小数（19 分子并列），Top-5 活性在 2/5–3/5 间受 tie-break 影响；与官方秩一致性不显著（ρ=0.40, n=5, p≈0.45），不能作为复现官方排名的证据。
+- 下一步优先：固定种子重复本地初排并保存全精度 confidence；随后完成 Top-10 的 MM/GBSA 精排与 P38 全库初排，再考虑 Top-N 或介电常数敏感性分析。
 
 ## 许可证与引用
 

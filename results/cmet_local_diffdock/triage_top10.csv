@@ -1,0 +1,11 @@
+triage_rank,compound_id,role,ic50_nm,best_confidence,n_poses
+1,C38828909,decoy,,0.62,10
+2,lig_CHEMBL3402749_500_9,active,500.0,0.23,10
+3,C32906003,decoy,,0.08,10
+4,lig_CHEMBL3402761_1_21,active,1.0,-0.06,10
+5,C02960378,decoy,,-0.11,10
+6,C19354212,decoy,,-0.11,10
+7,lig_CHEMBL3402744_300_4,active,300.0,-0.11,10
+8,C21863890,decoy,,-0.16,10
+9,C09085405,decoy,,-0.21,10
+10,C07501294,decoy,,-0.34,10

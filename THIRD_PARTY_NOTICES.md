@@ -6,7 +6,7 @@
 
 | 材料／组件名称 | 类型与版本 | 官方来源链接 | 许可证／使用条款 | 使用方式及仓库位置 | 应保留的声明／引用 |
 | --- | --- | --- | --- | --- | --- |
-| MetaX LifeScience Toolkit | `hit-screening-diffdock-mmgbsa`、`mmgbsa-binding-affinity`、DiffDock/OpenMM MIM skills | https://github.com/MetaX-MACA/metax-lifescience-toolkit | 代码 Apache-2.0；skills/文档 CC-BY-4.0（以各目录 LICENSE 为准） | 运行脚本位于 `scripts/`，部分路径按本仓库布局调整 | 保留上游版权与 NOTICE；引用 MetaX-MACA/metax-lifescience-toolkit |
+| MetaX LifeScience Toolkit | `hit-screening-diffdock-mmgbsa`、`mmgbsa-binding-affinity`、DiffDock/OpenMM MIM skills | https://github.com/MetaX-MACA/metax-lifescience-toolkit | 代码 Apache-2.0；skills/文档 CC-BY-4.0（以各目录 LICENSE 为准） | 运行脚本位于 `scripts/`，部分路径按本仓库布局调整；项目 skills 原样收录于 `.openscience/skills/{diffdock-mim,hit-screening-diffdock-mmgbsa,mmgbsa-binding-affinity}/` | 保留上游版权与 NOTICE；引用 MetaX-MACA/metax-lifescience-toolkit |
 | CMet 活性分子与 4R1Y 受体 | 5 个 PLBenchmarks 活性分子；PDB 4R1Y | https://doi.org/10.1016/j.bmcl.2015.02.002 ；https://doi.org/10.2210/pdb4R1Y/pdb | 按论文、PDB 与 PLBenchmarks 原始条款使用 | `data/cmet/` | 引用 Dorsch et al. (2015) 与 PDB 4R1Y |
 | DUD-E `met` decoy | Zenodo 14865257 镜像，固定抽取 64 个 | https://zenodo.org/records/14865257 | CC-BY-4.0；仅研究使用，具体以来源条款为准 | `data/cmet/decoys/`、`library.sdf` | 引用 Mysinger et al. (2012), DOI 10.1021/jm300687e；保留抽样日志 |
 | DEKOIS 2.0 P38 | 24 活性 + 120 decoy 固定子集；PDB 1OUK | https://uni-tuebingen.de/.../dekois/ ；https://zenodo.org/records/8131256 | 按 DEKOIS 官方与 Zenodo 原始条款使用；公开再分发前需复核 | `data/p38/` | 引用 DEKOIS 2.0 与原始 PDB 1OUK；保留抽样日志 |
