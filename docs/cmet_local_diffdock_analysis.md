@@ -60,7 +60,7 @@
 - **5 个活性分子的全库秩次**：`2749` #2；`2761` #4；`2744` **#5–#7 并列**（按规则 #7）；`2745` **#24–#26 并列**（按规则 #26）；`2754` #41。
 - confidence 分布：全库均值 −1.2991、标准差 0.8781、范围 −4.10～0.62；活性均值 −0.482，decoy 均值 −1.363；Top-10 区间 [0.62, −0.34]。
 
-![confidence 与标签](results/cmet_local_diffdock/figures/confidence_by_role.svg)
+![confidence 与标签](../results/cmet_local_diffdock/figures/confidence_by_role.svg)
 
 ### 3.2 日志中的采样警告
 
@@ -99,7 +99,7 @@
 - 4 个活性分子本地排名比官方差（+4 到 +36），仅 `2749` 与官方同为第 2、`2761` 由官方 #8 提前到 #4。
 - `2744`、`2745` 的“精确名次”受 2 位小数并列影响，本报告以并列区间表述。
 
-![活性分子排名对照](results/cmet_local_diffdock/figures/active_rank_comparison.svg)
+![活性分子排名对照](../results/cmet_local_diffdock/figures/active_rank_comparison.svg)
 
 ### 5.2 差异来源（口径与限制）
 
