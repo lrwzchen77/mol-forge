@@ -1,0 +1,193 @@
+lig_CHEMBL3402745_200_5
+     RDKit          3D
+
+ 28 30  0  0  1  0  0  0  0  0999 V2000
+  -16.9413   25.0957  100.8308 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -18.0084   25.8822  100.5657 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -18.6938   25.7471   99.2887 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -19.8771   26.5568   98.9015 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -20.2122   27.7200   99.6284 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -21.3405   28.4760   99.2566 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -21.6474   29.6057   99.9368 F   0  0  0  0  0  0  0  0  0  0  0  0
+  -22.1337   28.0706   98.1643 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -21.7983   26.9124   97.4350 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -22.5527   26.5264   96.3793 F   0  0  0  0  0  0  0  0  0  0  0  0
+  -20.6745   26.1514   97.8039 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -18.2581   24.8789   98.4341 N   0  0  0  0  0  0  0  0  0  0  0  0
+  -17.1542   24.0930   98.7002 N   0  0  0  0  0  0  0  0  0  0  0  0
+  -16.7942   23.1844   97.6086 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -17.5707   21.8816   97.6617 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -16.9862   20.7291   98.2210 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -17.7172   19.5287   98.2826 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -19.0343   19.4807   97.7899 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -19.6345   20.6338   97.2324 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -20.9753   20.6867   96.7663 N   0  0  0  0  0  0  0  0  0  0  0  0
+  -21.9128   19.6662   96.7066 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -21.7192   18.4570   96.8359 O   0  0  0  0  0  0  0  0  0  0  0  0
+  -23.1034   20.2197   96.4560 O   0  0  0  0  0  0  0  0  0  0  0  0
+  -24.2744   19.4175   96.4336 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -25.4530   20.2494   96.9447 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -18.8933   21.8301   97.1762 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -16.4254   24.1419   99.8512 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -15.4191   23.4555  100.0348 O   0  0  0  0  0  0  0  0  0  0  0  0
+  1 27  1  0
+  1  2  2  0
+  2  3  1  0
+  3  4  1  0
+  3 12  2  0
+  4 11  1  0
+  4  5  2  0
+  5  6  1  0
+  6  7  1  0
+  6  8  2  0
+  8  9  1  0
+  9 10  1  0
+  9 11  2  0
+ 12 13  1  0
+ 13 14  1  0
+ 13 27  1  0
+ 14 15  1  0
+ 15 26  1  0
+ 15 16  2  0
+ 16 17  1  0
+ 17 18  2  0
+ 18 19  1  0
+ 19 20  1  0
+ 19 26  2  0
+ 20 21  1  0
+ 21 22  2  0
+ 21 23  1  0
+ 23 24  1  0
+ 24 25  1  0
+ 27 28  2  0
+M  END
+>  <s_m_source_file>  (1) 
+ligprep_cmet.smi
+
+>  <i_m_source_file_index>  (1) 
+2
+
+>  <i_lp_mmshare_version>  (1) 
+53161
+
+>  <i_f3d_flags>  (1) 
+0
+
+>  <s_epik_input>  (1) 
+RmMoW2NIXTEpW2NIXWMoRilbY0hdYzEtYzJbY0hdW2NIXWMoPU8pbihuMilbQ0gyXWMzW2NIXVtjSF1bY0hdYyhbY0hdMylbTkhdQyg9TylPW0NIMl1bQ0gzXQ==
+
+>  <s_epik_cmdline>  (1) 
+J2VwaWtfcHl0aG9uJywgJy1waHQnLCAnMC4wJywgJy1waCcsICc3LjQnLCAnLXRuJywgJzgnLCAnLW1hJywgJzUwMCcsICctaW1hZScsICc8aW5maWxlLm1hZT4nLCAnLW9tYWUnLCAnPG91dGZpbGUubWFlPic=
+
+>  <r_lp_tautomer_probability>  (1) 
+1
+
+>  <r_epik_Ionization_Penalty>  (1) 
+  0.0000
+
+>  <r_epik_Ionization_Penalty_Charging>  (1) 
+  0.0000
+
+>  <r_epik_Ionization_Penalty_Neutral>  (1) 
+  0.0000
+
+>  <r_epik_State_Penalty>  (1) 
+ -0.0000
+
+>  <r_epik_Charging_Adjusted_Penalty>  (1) 
+1.65007e-08
+
+>  <i_epik_Tot_Q>  (1) 
+0
+
+>  <i_epik_Tot_abs_Q>  (1) 
+0
+
+>  <s_epik_Chemistry_Notes>  (1) 
+This compound has an ester and may undergo hydrolysis at high or low pH.
+
+>  <s_lp_Force_Field>  (1) 
+S-OPLS
+
+>  <r_lp_Energy>  (1) 
+49.7099
+
+>  <b_lp_Chiralities_Consistent>  (1) 
+1
+
+>  <s_lp_Variant>  (1) 
+lig_CHEMBL3402745_200_5-1
+
+>  <s_i_glide_gridfile>  (1) 
+glide-grid_cMET-4R1Y
+
+>  <i_i_glide_lignum>  (1) 
+2
+
+>  <i_i_glide_rotatable_bonds>  (1) 
+7
+
+>  <r_i_docking_score>  (1) 
+-10.9137733390078
+
+>  <r_i_glide_ligand_efficiency>  (1) 
+-0.389777619250279
+
+>  <r_i_glide_ligand_efficiency_sa>  (1) 
+-1.18359441878469
+
+>  <r_i_glide_ligand_efficiency_ln>  (1) 
+-2.51921932895232
+
+>  <r_i_glide_gscore>  (1) 
+-10.9137733390078
+
+>  <r_i_glide_lipo>  (1) 
+-4.05145791885411
+
+>  <r_i_glide_hbond>  (1) 
+-0.763449289347061
+
+>  <r_i_glide_metal>  (1) 
+-0
+
+>  <r_i_glide_rewards>  (1) 
+-2.39973218796629
+
+>  <r_i_glide_evdw>  (1) 
+-58.2625503540039
+
+>  <r_i_glide_ecoul>  (1) 
+-10.9745826721191
+
+>  <r_i_glide_erotb>  (1) 
+0.916906915363001
+
+>  <r_i_glide_esite>  (1) 
+-0.0567259396852696
+
+>  <r_i_glide_emodel>  (1) 
+-114.177113987074
+
+>  <r_i_glide_energy>  (1) 
+-69.237133026123
+
+>  <r_i_glide_einternal>  (1) 
+13.4736356735229
+
+>  <i_i_glide_confnum>  (1) 
+622
+
+>  <i_i_glide_posenum>  (1) 
+137
+
+>  <r_i_glide_eff_state_penalty>  (1) 
+-0
+
+>  <r_i_glide_rmsd>  (1) 
+0.101222433437279
+
+>  <s_glide_core_constrain_type>  (1) 
+snapped_core_restrain
+
+$$$$

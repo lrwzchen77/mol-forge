@@ -1,0 +1,11 @@
+compound_id,role,ic50_nm,diffdock_rank,best_confidence,mmgbsa_rank,dG_pooled_mean_kcal_mol,replicate_sem_kcal_mol,replicate_spread_kcal_mol,trusted
+lig_CHEMBL3402761_1_21,活性,1.0,8,-0.077,1,-46.90,0.66,2.23,True
+lig_CHEMBL3402754_40_14,活性,40.0,5,0.062,2,-40.21,0.41,1.39,True
+lig_CHEMBL3402745_200_5,活性,200.0,4,0.177,4,-39.35,0.42,1.42,True
+lig_CHEMBL3402749_500_9,活性,500.0,2,0.310,5,-39.07,0.19,0.65,True
+lig_CHEMBL3402744_300_4,活性,300.0,3,0.229,6,-38.37,0.29,0.99,True
+C62900207,decoy,NaN,10,-0.201,7,-33.64,0.57,1.95,True
+C38828909,decoy,NaN,1,0.560,9,-32.51,0.83,2.68,True
+C59302282,decoy,NaN,7,-0.043,10,-23.28,0.29,1.00,True
+C01334236,decoy,NaN,9,-0.169,3,-40.19,4.58,14.23,False
+C21863890,decoy,NaN,6,0.016,8,-32.66,3.18,10.84,False

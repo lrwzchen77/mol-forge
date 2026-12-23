@@ -1,0 +1,193 @@
+lig_CHEMBL3402754_40_14
+     RDKit          3D
+
+ 29 32  0  0  1  0  0  0  0  0999 V2000
+  -17.0533   25.1909  100.7869 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -18.1177   25.9872  100.5385 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -18.8269   25.8657   99.2733 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -20.0072   26.6898   98.9069 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -20.3108   27.8620   99.6339 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -21.4234   28.6435   99.2686 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -21.6992   29.7815   99.9475 F   0  0  0  0  0  0  0  0  0  0  0  0
+  -22.2382   28.2529   98.1879 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -21.9359   27.0841   97.4628 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -22.7073   26.7129   96.4141 F   0  0  0  0  0  0  0  0  0  0  0  0
+  -20.8236   26.3002   97.8199 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -18.4085   25.0028   98.4053 N   0  0  0  0  0  0  0  0  0  0  0  0
+  -17.3013   24.2146   98.6492 N   0  0  0  0  0  0  0  0  0  0  0  0
+  -16.9443   23.3352   97.5352 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -17.6352   21.9890   97.6390 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -16.9745   20.9249   98.2889 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -17.5877   19.6636   98.3852 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -18.8769   19.4873   97.8692 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -19.5661   20.5449   97.2271 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -20.8867   20.2085   96.6701 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -21.3089   20.9691   95.6827 N   0  0  0  0  0  0  0  0  0  0  0  0
+  -22.6461   21.0691   95.5473 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -23.5258   20.1367   96.1103 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -25.0097   20.1446   95.8205 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -22.9188   19.1603   96.9108 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -21.6101   19.2305   97.2352 N   0  0  0  0  0  0  0  0  0  0  0  0
+  -18.9341   21.8034   97.1093 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -16.5701   24.2267   99.8008 C   0  0  0  0  0  0  0  0  0  0  0  0
+  -15.5935   23.4957   99.9811 O   0  0  0  0  0  0  0  0  0  0  0  0
+  1 28  1  0
+  1  2  2  0
+  2  3  1  0
+  3  4  1  0
+  3 12  2  0
+  4 11  1  0
+  4  5  2  0
+  5  6  1  0
+  6  7  1  0
+  6  8  2  0
+  8  9  1  0
+  9 10  1  0
+  9 11  2  0
+ 12 13  1  0
+ 13 14  1  0
+ 13 28  1  0
+ 14 15  1  0
+ 15 27  1  0
+ 15 16  2  0
+ 16 17  1  0
+ 17 18  2  0
+ 18 19  1  0
+ 19 20  1  0
+ 19 27  2  0
+ 20 26  1  0
+ 20 21  2  0
+ 21 22  1  0
+ 22 23  2  0
+ 23 24  1  0
+ 23 25  1  0
+ 25 26  2  0
+ 28 29  2  0
+M  END
+>  <s_m_source_file>  (1) 
+ligprep_cmet.smi
+
+>  <i_m_source_file_index>  (1) 
+10
+
+>  <i_lp_mmshare_version>  (1) 
+53161
+
+>  <i_f3d_flags>  (1) 
+0
+
+>  <s_epik_input>  (1) 
+RmMoW2NIXTEpW2NIXWMoRilbY0hdYzEtYzJbY0hdW2NIXWMoPU8pbihuMilbQ0gyXWMzW2NIXVtjSF1bY0hdYyhbY0hdMyktYzRuW2NIXWMoW0NIM10pW2NIXW40
+
+>  <s_epik_cmdline>  (1) 
+J2VwaWtfcHl0aG9uJywgJy1waHQnLCAnMC4wJywgJy1waCcsICc3LjQnLCAnLXRuJywgJzgnLCAnLW1hJywgJzUwMCcsICctaW1hZScsICc8aW5maWxlLm1hZT4nLCAnLW9tYWUnLCAnPG91dGZpbGUubWFlPic=
+
+>  <r_lp_tautomer_probability>  (1) 
+1
+
+>  <r_epik_Ionization_Penalty>  (1) 
+  0.0000
+
+>  <r_epik_Ionization_Penalty_Charging>  (1) 
+  0.0000
+
+>  <r_epik_Ionization_Penalty_Neutral>  (1) 
+  0.0000
+
+>  <r_epik_State_Penalty>  (1) 
+ -0.0000
+
+>  <r_epik_Charging_Adjusted_Penalty>  (1) 
+1.65007e-08
+
+>  <i_epik_Tot_Q>  (1) 
+0
+
+>  <i_epik_Tot_abs_Q>  (1) 
+0
+
+>  <s_lp_Force_Field>  (1) 
+S-OPLS
+
+>  <r_lp_Energy>  (1) 
+61.4146
+
+>  <b_lp_Chiralities_Consistent>  (1) 
+1
+
+>  <s_lp_Variant>  (1) 
+lig_CHEMBL3402754_40_14-1
+
+>  <s_i_glide_gridfile>  (1) 
+glide-grid_cMET-4R1Y
+
+>  <i_i_glide_lignum>  (1) 
+10
+
+>  <i_i_glide_rotatable_bonds>  (1) 
+4
+
+>  <r_i_docking_score>  (1) 
+-8.99431741028149
+
+>  <r_i_glide_ligand_efficiency>  (1) 
+-0.310148876216603
+
+>  <r_i_glide_ligand_efficiency_sa>  (1) 
+-0.952875609798289
+
+>  <r_i_glide_ligand_efficiency_ln>  (1) 
+-2.05947061074389
+
+>  <r_i_glide_gscore>  (1) 
+-8.99431741028149
+
+>  <r_i_glide_lipo>  (1) 
+-4.3214235510944
+
+>  <r_i_glide_hbond>  (1) 
+-0.274857919110459
+
+>  <r_i_glide_metal>  (1) 
+-0
+
+>  <r_i_glide_rewards>  (1) 
+-2.53636593927382
+
+>  <r_i_glide_evdw>  (1) 
+-30.6704521179199
+
+>  <r_i_glide_ecoul>  (1) 
+-5.41065740585327
+
+>  <r_i_glide_erotb>  (1) 
+0.51191149877136
+
+>  <r_i_glide_esite>  (1) 
+-0.0284602828001848
+
+>  <r_i_glide_emodel>  (1) 
+-69.0451276873263
+
+>  <r_i_glide_energy>  (1) 
+-36.0811095237732
+
+>  <r_i_glide_einternal>  (1) 
+2.50893378257751
+
+>  <i_i_glide_confnum>  (1) 
+230
+
+>  <i_i_glide_posenum>  (1) 
+11
+
+>  <r_i_glide_eff_state_penalty>  (1) 
+-0
+
+>  <r_i_glide_rmsd>  (1) 
+0.114037678522601
+
+>  <s_glide_core_constrain_type>  (1) 
+snapped_core_restrain
+
+$$$$
