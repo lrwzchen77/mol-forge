@@ -1,0 +1,16 @@
+{"stage":"setup","event":"start","ts":"2026-12-30 07:47:17 CST","epoch":1798588037}
+[2026-12-30 07:47:17] pipeline start name=BT02 dataset=/data/p38_work/blind_ds/BT02 run=/data/p38_work/runs/BT02 scripts=examples_v2
+{"stage":"dock","event":"start","ts":"2026-12-30 07:47:17 CST","epoch":1798588037}
+{"stage":"dock","event":"end","ts":"2026-12-30 07:55:41 CST","epoch":1798588541}
+{"stage":"select_top20","event":"start","ts":"2026-12-30 07:55:41 CST","epoch":1798588541}
+{"stage":"select_top20","event":"end","ts":"2026-12-30 07:55:41 CST","epoch":1798588541}
+{"stage":"prep","event":"start","ts":"2026-12-30 07:55:41 CST","epoch":1798588541}
+{"stage":"prep","event":"end","ts":"2026-12-30 08:14:04 CST","epoch":1798589644}
+{"stage":"md","event":"start","ts":"2026-12-30 08:14:04 CST","epoch":1798589644}
+{"stage":"md","event":"end","ts":"2026-12-30 12:38:27 CST","epoch":1798605507}
+{"stage":"pool","event":"start","ts":"2026-12-30 12:38:27 CST","epoch":1798605507}
+{"stage":"pool","event":"end","ts":"2026-12-30 12:38:27 CST","epoch":1798605507}
+{"stage":"submission","event":"start","ts":"2026-12-30 12:38:27 CST","epoch":1798605507}
+{"stage":"submission","event":"end","ts":"2026-12-30 12:38:27 CST","epoch":1798605507}
+{"stage":"pipeline","event":"end","ts":"2026-12-30 12:38:27 CST","epoch":1798605507}
+[2026-12-30 12:38:27] PIPELINE_DONE BT02

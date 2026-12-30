@@ -1,0 +1,19 @@
+{"stage":"setup","event":"start","ts":"2026-12-28 15:21:40 CST","epoch":1798442500}
+[2026-12-28 15:21:40] pipeline start name=p38 dataset=/data/p38_work/topics/02-molecular-screening/materials/p38 run=/data/p38_work/runs/p38_baseline analysis=1
+{"stage":"dock","event":"start","ts":"2026-12-28 15:21:40 CST","epoch":1798442500}
+{"stage":"dock","event":"end","ts":"2026-12-28 15:21:40 CST","epoch":1798442500}
+{"stage":"select_top20","event":"start","ts":"2026-12-28 15:21:40 CST","epoch":1798442500}
+{"stage":"select_top20","event":"end","ts":"2026-12-28 15:21:40 CST","epoch":1798442500}
+{"stage":"prep","event":"start","ts":"2026-12-28 15:21:40 CST","epoch":1798442500}
+{"stage":"prep","event":"end","ts":"2026-12-28 15:45:17 CST","epoch":1798443917}
+{"stage":"md","event":"start","ts":"2026-12-28 15:45:17 CST","epoch":1798443917}
+{"stage":"resume","event":"start","ts":"2026-12-29 14:36:24 CST","epoch":1798526184}
+[2026-12-29 14:36:24] resume from MD stage; existing mmgbsa_summary=12/60
+{"stage":"md_resume","event":"start","ts":"2026-12-29 14:36:24 CST","epoch":1798526184}
+{"stage":"md_resume","event":"end","ts":"2026-12-30 00:45:52 CST","epoch":1798562752}
+{"stage":"pool","event":"start","ts":"2026-12-30 00:45:52 CST","epoch":1798562752}
+{"stage":"pool","event":"end","ts":"2026-12-30 00:45:52 CST","epoch":1798562752}
+{"stage":"analysis","event":"start","ts":"2026-12-30 00:45:52 CST","epoch":1798562752}
+{"stage":"analysis","event":"end","ts":"2026-12-30 00:45:57 CST","epoch":1798562757}
+{"stage":"pipeline","event":"end","ts":"2026-12-30 00:45:57 CST","epoch":1798562757}
+[2026-12-30 00:45:57] PIPELINE_DONE p38

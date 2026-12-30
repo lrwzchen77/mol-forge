@@ -1,0 +1,1420 @@
+[queue] waiting for p38_base at 2026-12-28 15:08:16
+[queue] waiting for p38_base at 2026-12-28 15:21:43
+[queue] waiting for p38_base at 2026-12-29 14:36:27
+[queue] waiting for p38_base at 2026-12-29 16:11:32 (blind scripts=examples_v2)
+[queue] P38 done at 2026-12-30 00:46:06; starting BT01 (examples_v2)
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+Receptor ATOM-only 345219 chars; 144 compounds; workers=8; num_poses=10; time_divisions=20; steps=18; timeout=900.0s; service=http://112.65.216.110:30081/v1
+[1/144] BT01-0005: ok conf=-0.07892999053001404 18s elapsed=18s
+[2/144] BT01-0004: ok conf=-0.44583120942115784 19s elapsed=19s
+[3/144] BT01-0006: ok conf=-2.0975513458251953 22s elapsed=22s
+[4/144] BT01-0009: ok conf=0.24348774552345276 18s elapsed=36s
+[5/144] BT01-0007: ok conf=-0.2436838448047638 40s elapsed=40s
+[6/144] BT01-0001: ok conf=-0.014115232974290848 41s elapsed=41s
+[7/144] BT01-0003: ok conf=0.5507404208183289 42s elapsed=42s
+[8/144] BT01-0011: ok conf=-0.6063170433044434 36s elapsed=57s
+[9/144] BT01-0002: ok conf=-0.4903676211833954 58s elapsed=58s
+[10/144] BT01-0008: ok conf=-0.26101773977279663 58s elapsed=58s
+[11/144] BT01-0012: ok conf=0.5987837910652161 36s elapsed=73s
+[12/144] BT01-0010: ok conf=-0.3218408524990082 56s elapsed=75s
+[13/144] BT01-0016: ok conf=-1.1001635789871216 18s elapsed=75s
+[14/144] BT01-0013: ok conf=-0.26999562978744507 47s elapsed=87s
+[15/144] BT01-0017: ok conf=-0.013341180980205536 35s elapsed=92s
+[16/144] BT01-0014: ok conf=-1.2587132453918457 53s elapsed=94s
+[17/144] BT01-0021: ok conf=-0.9394510984420776 34s elapsed=110s
+[18/144] BT01-0024: ok conf=-0.4817092716693878 16s elapsed=110s
+[19/144] BT01-0015: ok conf=-1.0426957607269287 69s elapsed=111s
+[20/144] BT01-0023: ok conf=0.4574335515499115 33s elapsed=125s
+[21/144] BT01-0027: ok conf=0.10219407826662064 15s elapsed=126s
+[22/144] BT01-0018: ok conf=-1.306272029876709 71s elapsed=128s
+[23/144] BT01-0025: ok conf=0.009578824043273926 30s elapsed=140s
+[24/144] BT01-0029: ok conf=0.05590581148862839 16s elapsed=142s
+[25/144] BT01-0019: ok conf=-1.149610161781311 74s elapsed=146s
+[26/144] BT01-0026: ok conf=0.01958177238702774 45s elapsed=155s
+[27/144] BT01-0028: ok conf=0.33785563707351685 34s elapsed=160s
+[28/144] BT01-0020: ok conf=-0.1734253466129303 86s elapsed=161s
+[29/144] BT01-0034: ok conf=-0.5587184429168701 18s elapsed=173s
+[30/144] BT01-0035: ok conf=0.36805087327957153 16s elapsed=176s
+[31/144] BT01-0022: ok conf=-0.39897477626800537 91s elapsed=178s
+[32/144] BT01-0031: ok conf=-1.1551673412322998 39s elapsed=178s
+[33/144] BT01-0038: ok conf=0.014880172908306122 14s elapsed=190s
+[34/144] BT01-0030: ok conf=0.01836426556110382 66s elapsed=194s
+[35/144] BT01-0033: ok conf=0.6344171166419983 49s elapsed=196s
+[36/144] BT01-0039: ok conf=-1.3439719676971436 29s elapsed=207s
+[37/144] BT01-0032: ok conf=-0.10495103150606155 67s elapsed=209s
+[38/144] BT01-0042: ok conf=-0.6497969627380371 16s elapsed=210s
+[39/144] BT01-0037: ok conf=0.21255820989608765 39s elapsed=212s
+[40/144] BT01-0036: ok conf=-0.4775857627391815 62s elapsed=224s
+[41/144] BT01-0041: ok conf=-0.27856093645095825 37s elapsed=227s
+[42/144] BT01-0046: ok conf=0.3913789987564087 17s elapsed=227s
+[43/144] BT01-0040: ok conf=-0.786045491695404 62s elapsed=241s
+[44/144] BT01-0043: ok conf=-0.6811349987983704 47s elapsed=242s
+[45/144] BT01-0049: ok conf=-0.38176479935646057 17s elapsed=243s
+[46/144] BT01-0052: ok conf=0.17202919721603394 15s elapsed=257s
+[47/144] BT01-0045: ok conf=-0.6714483499526978 49s elapsed=258s
+[48/144] BT01-0044: ok conf=-0.49053290486335754 53s elapsed=260s
+[49/144] BT01-0050: ok conf=-0.18527716398239136 34s elapsed=261s
+[50/144] BT01-0054: ok conf=0.2113182544708252 16s elapsed=273s
+[51/144] BT01-0047: ok conf=-0.8710309863090515 63s elapsed=275s
+[52/144] BT01-0051: ok conf=0.5859673619270325 36s elapsed=276s
+[53/144] BT01-0059: ok conf=0.2904268503189087 15s elapsed=290s
+[54/144] BT01-0048: ok conf=0.4736498296260834 68s elapsed=291s
+[55/144] BT01-0057: ok conf=-0.36906546354293823 31s elapsed=292s
+[56/144] BT01-0061: ok conf=-0.8560094237327576 16s elapsed=306s
+[57/144] BT01-0058: ok conf=0.07009599357843399 33s elapsed=306s
+[58/144] BT01-0053: ok conf=0.07102429121732712 63s elapsed=306s
+[59/144] BT01-0066: ok conf=-0.13293719291687012 15s elapsed=322s
+[60/144] BT01-0055: ok conf=-0.015263117849826813 65s elapsed=323s
+[61/144] BT01-0062: ok conf=-0.1095421239733696 32s elapsed=323s
+[62/144] BT01-0067: ok conf=0.49810072779655457 16s elapsed=337s
+[63/144] BT01-0064: ok conf=0.21873435378074646 32s elapsed=338s
+[64/144] BT01-0056: ok conf=0.0429002121090889 79s elapsed=339s
+[65/144] BT01-0065: ok conf=-0.22410091757774353 47s elapsed=353s
+[66/144] BT01-0060: ok conf=-0.02909582480788231 78s elapsed=354s
+[67/144] BT01-0071: ok conf=0.6514318585395813 16s elapsed=355s
+[68/144] BT01-0068: ok conf=0.04274880141019821 46s elapsed=369s
+[69/144] BT01-0072: ok conf=-0.654204249382019 33s elapsed=372s
+[70/144] BT01-0063: ok conf=-1.1762241125106812 81s elapsed=373s
+[71/144] BT01-0070: ok conf=-1.0237789154052734 47s elapsed=385s
+[72/144] BT01-0073: ok conf=-0.05272475630044937 35s elapsed=388s
+[73/144] BT01-0077: ok conf=0.33008873462677 17s elapsed=388s
+[74/144] BT01-0074: ok conf=-0.794796884059906 36s elapsed=390s
+[75/144] BT01-0076: ok conf=-0.9470833539962769 31s elapsed=399s
+[76/144] BT01-0075: ok conf=-0.134307399392128 48s elapsed=402s
+[77/144] BT01-0080: ok conf=0.7199547290802002 16s elapsed=404s
+[78/144] BT01-0078: ok conf=-0.1781655251979828 34s elapsed=407s
+[79/144] BT01-0083: ok conf=0.2523159086704254 17s elapsed=417s
+[80/144] BT01-0085: ok conf=-0.9681679606437683 17s elapsed=421s
+[81/144] BT01-0079: ok conf=-0.26755768060684204 38s elapsed=423s
+[82/144] BT01-0086: ok conf=0.8770536184310913 17s elapsed=423s
+[83/144] BT01-0087: ok conf=0.31488752365112305 16s elapsed=433s
+[84/144] BT01-0088: ok conf=0.9173493981361389 16s elapsed=437s
+[85/144] BT01-0081: ok conf=0.17263907194137573 50s elapsed=438s
+[86/144] BT01-0090: ok conf=-0.5534865856170654 18s elapsed=441s
+[87/144] BT01-0093: ok conf=-0.13861720263957977 15s elapsed=454s
+[88/144] BT01-0089: ok conf=-1.2993415594100952 31s elapsed=454s
+[89/144] BT01-0082: ok conf=0.3919273912906647 65s elapsed=455s
+[90/144] BT01-0091: ok conf=0.3104780614376068 23s elapsed=455s
+[91/144] BT01-0092: ok conf=-0.5018428564071655 32s elapsed=468s
+[92/144] BT01-0095: ok conf=-0.10430499166250229 17s elapsed=471s
+[93/144] BT01-0094: ok conf=-0.8598800301551819 30s elapsed=471s
+[94/144] BT01-0084: ok conf=-0.5282044410705566 69s elapsed=471s
+[95/144] BT01-0097: ok conf=-0.7928944826126099 30s elapsed=485s
+[96/144] BT01-0098: ok conf=-0.8181280493736267 31s elapsed=486s
+[97/144] BT01-0096: ok conf=-0.30240383744239807 34s elapsed=488s
+[98/144] BT01-0099: ok conf=-0.894446074962616 23s elapsed=491s
+[99/144] BT01-0100: ok conf=0.4253779351711273 27s elapsed=498s
+[100/144] BT01-0101: ok conf=0.014346502721309662 30s elapsed=501s
+[101/144] BT01-0102: ok conf=0.25095027685165405 43s elapsed=514s
+[102/144] BT01-0105: ok conf=-0.21720293164253235 29s elapsed=517s
+[103/144] BT01-0103: ok conf=-0.27633902430534363 44s elapsed=529s
+[104/144] BT01-0110: ok conf=-0.27712205052375793 16s elapsed=533s
+[105/144] BT01-0107: ok conf=-0.9533120393753052 37s elapsed=535s
+[106/144] BT01-0104: ok conf=-0.6283243298530579 60s elapsed=545s
+[107/144] BT01-0112: ok conf=-0.23986926674842834 15s elapsed=548s
+[108/144] BT01-0108: ok conf=0.09994105249643326 50s elapsed=551s
+[109/144] BT01-0114: ok conf=0.1993575394153595 16s elapsed=561s
+[110/144] BT01-0106: ok conf=-1.0100469589233398 74s elapsed=565s
+[111/144] BT01-0115: ok conf=-0.7410231828689575 17s elapsed=565s
+[112/144] BT01-0113: ok conf=-0.21009162068367004 33s elapsed=568s
+[113/144] BT01-0116: ok conf=-0.16867250204086304 26s elapsed=577s
+[114/144] BT01-0118: ok conf=-0.5800387859344482 17s elapsed=581s
+[115/144] BT01-0109: ok conf=0.4584687054157257 67s elapsed=581s
+[116/144] BT01-0117: ok conf=-0.09298935532569885 33s elapsed=595s
+[117/144] BT01-0123: ok conf=-0.029972560703754425 14s elapsed=595s
+[118/144] BT01-0111: ok conf=0.4701114594936371 69s elapsed=598s
+[119/144] BT01-0120: ok conf=0.09853199869394302 45s elapsed=613s
+[120/144] BT01-0119: ok conf=-1.5564898252487183 48s elapsed=613s
+[121/144] BT01-0125: ok conf=-0.3719230592250824 19s elapsed=614s
+[122/144] BT01-0121: ok conf=-0.2008330076932907 53s elapsed=631s
+[123/144] BT01-0128: ok conf=-0.6634376645088196 20s elapsed=633s
+[124/144] BT01-0131: ok conf=0.8074536919593811 13s elapsed=646s
+[125/144] BT01-0122: ok conf=0.04973948746919632 65s elapsed=646s
+[126/144] BT01-0133: ok conf=0.3206811249256134 17s elapsed=663s
+[127/144] BT01-0124: ok conf=-0.20883828401565552 69s elapsed=663s
+[128/144] BT01-0132: ok conf=0.28272220492362976 19s elapsed=665s
+[129/144] BT01-0134: ok conf=-0.561400294303894 17s elapsed=680s
+[130/144] BT01-0135: ok conf=-0.7438905239105225 17s elapsed=680s
+[131/144] BT01-0126: ok conf=-0.10059686750173569 83s elapsed=682s
+[132/144] BT01-0138: ok conf=-0.8982357978820801 15s elapsed=695s
+[133/144] BT01-0136: ok conf=-0.6758240461349487 31s elapsed=696s
+[134/144] BT01-0127: ok conf=0.3960820436477661 84s elapsed=697s
+[135/144] BT01-0139: ok conf=-0.22354745864868164 17s elapsed=698s
+[136/144] BT01-0137: ok conf=0.12740644812583923 32s elapsed=711s
+[137/144] BT01-0129: ok conf=0.2387850284576416 97s elapsed=712s
+[138/144] BT01-0142: ok conf=0.186971515417099 18s elapsed=715s
+[139/144] BT01-0143: ok conf=-0.901864230632782 18s elapsed=717s
+[140/144] BT01-0130: ok conf=-0.07773742824792862 96s elapsed=726s
+[141/144] BT01-0140: ok conf=-0.19664059579372406 33s elapsed=727s
+[142/144] BT01-0141: ok conf=-0.5187076926231384 47s elapsed=742s
+[143/144] BT01-0144: ok conf=-0.1405317485332489 35s elapsed=747s
+[144/144] BT01-0069: ok conf=-2.386525869369507 20s elapsed=1246s
+Done: 144 rows; failed=[]; wrote /data/p38_work/runs/BT01/poses.csv; total 1246s
+docked ok: 144, failed: 0
+ 1. BT01-0088            conf=+0.9173
+ 2. BT01-0086            conf=+0.8771
+ 3. BT01-0131            conf=+0.8075
+ 4. BT01-0080            conf=+0.7200
+ 5. BT01-0071            conf=+0.6514
+ 6. BT01-0033            conf=+0.6344
+ 7. BT01-0012            conf=+0.5988
+ 8. BT01-0051            conf=+0.5860
+ 9. BT01-0003            conf=+0.5507
+10. BT01-0067            conf=+0.4981
+11. BT01-0048            conf=+0.4736
+12. BT01-0111            conf=+0.4701
+13. BT01-0109            conf=+0.4585
+14. BT01-0023            conf=+0.4574
+15. BT01-0100            conf=+0.4254
+16. BT01-0127            conf=+0.3961
+17. BT01-0082            conf=+0.3919
+18. BT01-0046            conf=+0.3914
+19. BT01-0035            conf=+0.3681
+20. BT01-0028            conf=+0.3379
+ids: BT01-0088,BT01-0086,BT01-0131,BT01-0080,BT01-0071,BT01-0033,BT01-0012,BT01-0051,BT01-0003,BT01-0067,BT01-0048,BT01-0111,BT01-0109,BT01-0023,BT01-0100,BT01-0127,BT01-0082,BT01-0046,BT01-0035,BT01-0028
+[prep] BT01-0080: OK
+[prep] BT01-0131: OK
+[prep] BT01-0086: OK
+[prep] BT01-0088: OK
+[prep] BT01-0033: OK
+[prep] BT01-0071: OK
+[prep] BT01-0012: OK
+[prep] BT01-0003: OK
+[prep] BT01-0067: OK
+[prep] BT01-0048: OK
+[prep] BT01-0051: OK
+[prep] BT01-0109: OK
+[prep] BT01-0023: OK
+[prep] BT01-0111: OK
+[prep] BT01-0100: OK
+[prep] BT01-0127: OK
+[prep] BT01-0082: OK
+[prep] BT01-0035: OK
+[prep] BT01-0046: OK
+[prep] BT01-0028: OK
+PREP_DONE all ok
+[2026-12-30 01:21:23] Total tasks: 60; already done: 0; top_csv=top20.csv; reps=3; ns=2.0; skip_ns=0.2; backends=4; max_inflight=8; poll_burst=4; download_burst=4; postproc_workers=2; job_timeout_s=disabled; starting
+[2026-12-30 01:21:39] SUBMIT BT01-0088_r1 a0 -> job-27fdb8329406
+[2026-12-30 01:21:39] SUBMIT BT01-0088_r2 a0 -> job-d1d28f318ec2
+[2026-12-30 01:21:39] SUBMIT BT01-0088_r3 a0 -> job-df4d66f019f1
+[2026-12-30 01:21:40] SUBMIT BT01-0086_r1 a0 -> job-d2c6499e9a7a
+[2026-12-30 01:21:40] SUBMIT BT01-0086_r2 a0 -> job-0b7b84d89f27
+[2026-12-30 01:21:41] SUBMIT BT01-0086_r3 a0 -> job-e82047d99339
+[2026-12-30 01:21:41] SUBMIT BT01-0131_r1 a0 -> job-94f17386aa05
+[2026-12-30 01:21:41] SUBMIT BT01-0131_r2 a0 -> job-a36e619d7bd1
+[2026-12-30 01:21:41] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 01:23:42] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 01:25:43] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 01:27:44] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 01:29:44] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 01:31:45] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 01:33:46] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 01:35:47] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 01:37:49] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 01:39:50] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 01:41:50] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 01:42:10] JOB completed BT01-0086_r3 (job-e82047d99339); starting postprocess
+[2026-12-30 01:42:11] MD done BT01-0086 rep3 (a0): steps=1000000 139.4452464104308 ns/day T=299.14626028165947 K box=391.82360079786974 nm3
+[2026-12-30 01:42:31] SUBMIT BT01-0131_r3 a0 -> job-244698975e3a
+[2026-12-30 01:42:52] JOB completed BT01-0088_r2 (job-d1d28f318ec2); starting postprocess
+[2026-12-30 01:42:52] JOB completed BT01-0086_r2 (job-0b7b84d89f27); starting postprocess
+[2026-12-30 01:42:52] JOB completed BT01-0131_r1 (job-94f17386aa05); starting postprocess
+[2026-12-30 01:42:53] MD done BT01-0088 rep2 (a0): steps=1000000 135.36681394984765 ns/day T=302.75996169828136 K box=390.65717593919993 nm3
+[2026-12-30 01:43:13] SUBMIT BT01-0080_r1 a0 -> job-4d91a16fbe9f
+[2026-12-30 01:43:13] SUBMIT BT01-0080_r2 a0 -> job-6f0622f77538
+[2026-12-30 01:43:28] SUBMIT BT01-0080_r3 a0 -> job-88f3b89d6349
+[2026-12-30 01:44:08] STATUS done=0/60 inflight=8 postproc=4 failed=0
+[2026-12-30 01:46:09] STATUS done=0/60 inflight=8 postproc=4 failed=0
+[2026-12-30 01:47:16] FINISHED BT01-0086 rep3: dG=-30.85 +- 0.37 frames=36
+[2026-12-30 01:47:17] MD done BT01-0086 rep2 (a0): steps=1000000 135.6469394718856 ns/day T=300.43917961921477 K box=391.60126328439156 nm3
+[2026-12-30 01:47:29] DONE BT01-0086_r3
+[2026-12-30 01:47:55] FINISHED BT01-0088 rep2: dG=-31.49 +- 0.43 frames=36
+[2026-12-30 01:47:55] MD done BT01-0131 rep1 (a0): steps=1000000 136.12762764389853 ns/day T=302.69334980464953 K box=391.1281930333529 nm3
+[2026-12-30 01:48:09] DONE BT01-0088_r2
+[2026-12-30 01:48:09] STATUS done=2/60 inflight=8 postproc=2 failed=0
+[2026-12-30 01:50:09] STATUS done=2/60 inflight=8 postproc=2 failed=0
+[2026-12-30 01:52:10] STATUS done=2/60 inflight=8 postproc=2 failed=0
+[2026-12-30 01:52:24] FINISHED BT01-0086 rep2: dG=-32.03 +- 0.42 frames=36
+[2026-12-30 01:52:30] DONE BT01-0086_r2
+[2026-12-30 01:52:59] FINISHED BT01-0131 rep1: dG=-29.22 +- 0.39 frames=36
+[2026-12-30 01:53:10] DONE BT01-0131_r1
+[2026-12-30 01:54:11] STATUS done=4/60 inflight=8 postproc=0 failed=0
+[2026-12-30 01:56:11] STATUS done=4/60 inflight=8 postproc=0 failed=0
+[2026-12-30 01:58:12] STATUS done=4/60 inflight=8 postproc=0 failed=0
+[2026-12-30 02:00:12] STATUS done=4/60 inflight=8 postproc=0 failed=0
+[2026-12-30 02:02:13] STATUS done=4/60 inflight=8 postproc=0 failed=0
+[2026-12-30 02:03:53] JOB completed BT01-0088_r1 (job-27fdb8329406); starting postprocess
+[2026-12-30 02:03:53] JOB completed BT01-0088_r3 (job-df4d66f019f1); starting postprocess
+[2026-12-30 02:03:53] JOB completed BT01-0131_r2 (job-a36e619d7bd1); starting postprocess
+[2026-12-30 02:04:08] MD done BT01-0088 rep1 (a0): steps=1000000 138.00542835377442 ns/day T=299.7893271909586 K box=390.41469088843564 nm3
+[2026-12-30 02:04:08] MD done BT01-0088 rep3 (a0): steps=1000000 135.0311065288695 ns/day T=298.6100314328358 K box=390.6943762694835 nm3
+[2026-12-30 02:04:14] SUBMIT BT01-0071_r1 a0 -> job-791a6e29a0fa
+[2026-12-30 02:04:14] SUBMIT BT01-0071_r2 a0 -> job-4ae36df9ae57
+[2026-12-30 02:04:14] SUBMIT BT01-0071_r3 a0 -> job-82f3f9e1984b
+[2026-12-30 02:04:14] JOB completed BT01-0080_r3 (job-88f3b89d6349); starting postprocess
+[2026-12-30 02:04:14] STATUS done=4/60 inflight=7 postproc=4 failed=0
+[2026-12-30 02:04:35] SUBMIT BT01-0033_r1 a0 -> job-a1aff6664b83
+[2026-12-30 02:06:16] STATUS done=4/60 inflight=8 postproc=4 failed=0
+[2026-12-30 02:08:17] STATUS done=4/60 inflight=8 postproc=4 failed=0
+[2026-12-30 02:09:12] FINISHED BT01-0088 rep1: dG=-29.51 +- 0.35 frames=36
+[2026-12-30 02:09:12] FINISHED BT01-0088 rep3: dG=-30.3 +- 0.78 frames=36
+[2026-12-30 02:09:12] MD done BT01-0131 rep2 (a0): steps=1000000 137.3164472935876 ns/day T=300.46279206507035 K box=390.5879827978143 nm3
+[2026-12-30 02:09:12] MD done BT01-0080 rep3 (a0): steps=1000000 136.97419199128905 ns/day T=301.24936110566415 K box=392.13638584243705 nm3
+[2026-12-30 02:09:17] DONE BT01-0088_r1
+[2026-12-30 02:09:17] DONE BT01-0088_r3
+[2026-12-30 02:10:17] STATUS done=6/60 inflight=8 postproc=2 failed=0
+[2026-12-30 02:12:18] STATUS done=6/60 inflight=8 postproc=2 failed=0
+[2026-12-30 02:14:14] FINISHED BT01-0131 rep2: dG=-27.04 +- 0.52 frames=36
+[2026-12-30 02:14:17] FINISHED BT01-0080 rep3: dG=-32.65 +- 0.38 frames=36
+[2026-12-30 02:14:19] DONE BT01-0131_r2
+[2026-12-30 02:14:19] DONE BT01-0080_r3
+[2026-12-30 02:14:19] STATUS done=8/60 inflight=8 postproc=0 failed=0
+[2026-12-30 02:16:19] STATUS done=8/60 inflight=8 postproc=0 failed=0
+[2026-12-30 02:18:19] STATUS done=8/60 inflight=8 postproc=0 failed=0
+[2026-12-30 02:20:30] STATUS done=8/60 inflight=8 postproc=0 failed=0
+[2026-12-30 02:22:31] STATUS done=8/60 inflight=8 postproc=0 failed=0
+[2026-12-30 02:24:40] JOB completed BT01-0086_r1 (job-d2c6499e9a7a); starting postprocess
+[2026-12-30 02:24:40] JOB completed BT01-0131_r3 (job-244698975e3a); starting postprocess
+[2026-12-30 02:24:40] STATUS done=8/60 inflight=6 postproc=2 failed=0
+[2026-12-30 02:24:41] MD done BT01-0131 rep3 (a0): steps=1000000 138.6574824083466 ns/day T=299.3499627337542 K box=391.4884394579983 nm3
+[2026-12-30 02:24:41] MD done BT01-0086 rep1 (a0): steps=1000000 138.35693532464703 ns/day T=297.49169007550825 K box=391.2881417014573 nm3
+[2026-12-30 02:25:01] SUBMIT BT01-0033_r2 a0 -> job-fac00a6112d3
+[2026-12-30 02:25:17] SUBMIT BT01-0033_r3 a0 -> job-0858cb922b78
+[2026-12-30 02:25:17] JOB completed BT01-0080_r2 (job-6f0622f77538); starting postprocess
+[2026-12-30 02:25:17] JOB completed BT01-0071_r2 (job-4ae36df9ae57); starting postprocess
+[2026-12-30 02:25:52] SUBMIT BT01-0012_r1 a0 -> job-8a89c3322ffb
+[2026-12-30 02:25:52] SUBMIT BT01-0012_r2 a0 -> job-97bc7e3faa36
+[2026-12-30 02:26:53] STATUS done=8/60 inflight=8 postproc=4 failed=0
+[2026-12-30 02:28:53] STATUS done=8/60 inflight=8 postproc=4 failed=0
+[2026-12-30 02:29:43] FINISHED BT01-0131 rep3: dG=-29.6 +- 0.54 frames=36
+[2026-12-30 02:29:44] MD done BT01-0080 rep2 (a0): steps=1000000 134.9900601600314 ns/day T=299.90106919744215 K box=391.20161590405615 nm3
+[2026-12-30 02:29:44] FINISHED BT01-0086 rep1: dG=-28.04 +- 0.49 frames=36
+[2026-12-30 02:29:45] MD done BT01-0071 rep2 (a0): steps=1000000 138.9848761136535 ns/day T=298.1277529984556 K box=392.5352102576753 nm3
+[2026-12-30 02:29:54] DONE BT01-0086_r1
+[2026-12-30 02:29:54] DONE BT01-0131_r3
+[2026-12-30 02:30:54] STATUS done=10/60 inflight=8 postproc=2 failed=0
+[2026-12-30 02:32:54] STATUS done=10/60 inflight=8 postproc=2 failed=0
+[2026-12-30 02:34:46] FINISHED BT01-0080 rep2: dG=-36.54 +- 0.37 frames=36
+[2026-12-30 02:34:48] FINISHED BT01-0071 rep2: dG=-35.82 +- 0.45 frames=36
+[2026-12-30 02:34:55] DONE BT01-0080_r2
+[2026-12-30 02:34:55] DONE BT01-0071_r2
+[2026-12-30 02:34:55] STATUS done=12/60 inflight=8 postproc=0 failed=0
+[2026-12-30 02:36:55] STATUS done=12/60 inflight=8 postproc=0 failed=0
+[2026-12-30 02:38:56] STATUS done=12/60 inflight=8 postproc=0 failed=0
+[2026-12-30 02:40:56] STATUS done=12/60 inflight=8 postproc=0 failed=0
+[2026-12-30 02:42:58] STATUS done=12/60 inflight=8 postproc=0 failed=0
+[2026-12-30 02:44:58] STATUS done=12/60 inflight=8 postproc=0 failed=0
+[2026-12-30 02:45:39] JOB completed BT01-0071_r3 (job-82f3f9e1984b); starting postprocess
+[2026-12-30 02:45:39] MD done BT01-0071 rep3 (a0): steps=1000000 136.26867492356024 ns/day T=298.9508253257358 K box=392.1646732266106 nm3
+[2026-12-30 02:46:09] SUBMIT BT01-0012_r3 a0 -> job-b1910d904c85
+[2026-12-30 02:46:09] JOB completed BT01-0080_r1 (job-4d91a16fbe9f); starting postprocess
+[2026-12-30 02:46:09] JOB completed BT01-0033_r3 (job-0858cb922b78); starting postprocess
+[2026-12-30 02:46:10] MD done BT01-0080 rep1 (a0): steps=1000000 134.17244527273073 ns/day T=300.60082495340976 K box=392.5320787686867 nm3
+[2026-12-30 02:46:30] SUBMIT BT01-0051_r1 a0 -> job-5a4c1bbb5262
+[2026-12-30 02:46:31] SUBMIT BT01-0051_r2 a0 -> job-887d4d3d2435
+[2026-12-30 02:46:51] JOB completed BT01-0012_r1 (job-8a89c3322ffb); starting postprocess
+[2026-12-30 02:47:27] SUBMIT BT01-0051_r3 a0 -> job-4927b9770a69
+[2026-12-30 02:47:27] STATUS done=12/60 inflight=8 postproc=4 failed=0
+[2026-12-30 02:49:27] STATUS done=12/60 inflight=8 postproc=4 failed=0
+[2026-12-30 02:50:44] FINISHED BT01-0071 rep3: dG=-36.12 +- 0.58 frames=36
+[2026-12-30 02:50:45] MD done BT01-0033 rep3 (a0): steps=1000000 139.58435096567726 ns/day T=299.4111966373263 K box=392.6027451554939 nm3
+[2026-12-30 02:50:48] DONE BT01-0071_r3
+[2026-12-30 02:51:12] FINISHED BT01-0080 rep1: dG=-34.07 +- 0.35 frames=36
+[2026-12-30 02:51:13] MD done BT01-0012 rep1 (a0): steps=1000000 135.91877285852755 ns/day T=301.3911322380809 K box=392.2506992008562 nm3
+[2026-12-30 02:51:28] DONE BT01-0080_r1
+[2026-12-30 02:51:28] STATUS done=14/60 inflight=8 postproc=2 failed=0
+[2026-12-30 02:53:29] STATUS done=14/60 inflight=8 postproc=2 failed=0
+[2026-12-30 02:55:30] STATUS done=14/60 inflight=8 postproc=2 failed=0
+[2026-12-30 02:55:48] FINISHED BT01-0033 rep3: dG=-42.03 +- 0.46 frames=36
+[2026-12-30 02:55:50] DONE BT01-0033_r3
+[2026-12-30 02:56:18] FINISHED BT01-0012 rep1: dG=-36.2 +- 0.69 frames=36
+[2026-12-30 02:56:30] DONE BT01-0012_r1
+[2026-12-30 02:57:30] STATUS done=16/60 inflight=8 postproc=0 failed=0
+[2026-12-30 02:59:31] STATUS done=16/60 inflight=8 postproc=0 failed=0
+[2026-12-30 03:01:32] STATUS done=16/60 inflight=8 postproc=0 failed=0
+[2026-12-30 03:03:33] STATUS done=16/60 inflight=8 postproc=0 failed=0
+[2026-12-30 03:05:33] STATUS done=16/60 inflight=8 postproc=0 failed=0
+[2026-12-30 03:06:13] JOB completed BT01-0071_r1 (job-791a6e29a0fa); starting postprocess
+[2026-12-30 03:06:27] MD done BT01-0071 rep1 (a0): steps=1000000 139.02990242784966 ns/day T=298.65046181478994 K box=392.19886021663524 nm3
+[2026-12-30 03:06:34] SUBMIT BT01-0003_r1 a0 -> job-5ad99e105f91
+[2026-12-30 03:07:14] JOB completed BT01-0033_r1 (job-a1aff6664b83); starting postprocess
+[2026-12-30 03:07:15] MD done BT01-0033 rep1 (a0): steps=1000000 135.8059182564428 ns/day T=298.7450027425917 K box=392.4078271891131 nm3
+[2026-12-30 03:07:50] SUBMIT BT01-0003_r2 a0 -> job-8d48551be652
+[2026-12-30 03:07:50] STATUS done=16/60 inflight=8 postproc=2 failed=0
+[2026-12-30 03:08:30] JOB completed BT01-0051_r3 (job-4927b9770a69); starting postprocess
+[2026-12-30 03:08:50] SUBMIT BT01-0003_r3 a0 -> job-5090713ff002
+[2026-12-30 03:09:51] STATUS done=16/60 inflight=8 postproc=3 failed=0
+[2026-12-30 03:11:29] FINISHED BT01-0071 rep1: dG=-34.18 +- 0.42 frames=36
+[2026-12-30 03:11:30] MD done BT01-0051 rep3 (a0): steps=1000000 136.20827026430112 ns/day T=297.5476709957184 K box=390.93097114879447 nm3
+[2026-12-30 03:11:32] DONE BT01-0071_r1
+[2026-12-30 03:11:52] STATUS done=17/60 inflight=8 postproc=2 failed=0
+[2026-12-30 03:12:18] FINISHED BT01-0033 rep1: dG=-40.09 +- 0.62 frames=36
+[2026-12-30 03:12:32] DONE BT01-0033_r1
+[2026-12-30 03:13:52] STATUS done=18/60 inflight=8 postproc=1 failed=0
+[2026-12-30 03:15:53] STATUS done=18/60 inflight=8 postproc=1 failed=0
+[2026-12-30 03:16:34] FINISHED BT01-0051 rep3: dG=-36.65 +- 0.4 frames=36
+[2026-12-30 03:16:53] DONE BT01-0051_r3
+[2026-12-30 03:17:53] STATUS done=19/60 inflight=8 postproc=0 failed=0
+[2026-12-30 03:19:53] STATUS done=19/60 inflight=8 postproc=0 failed=0
+[2026-12-30 03:21:54] STATUS done=19/60 inflight=8 postproc=0 failed=0
+[2026-12-30 03:23:54] STATUS done=19/60 inflight=8 postproc=0 failed=0
+[2026-12-30 03:25:56] STATUS done=19/60 inflight=8 postproc=0 failed=0
+[2026-12-30 03:27:16] JOB completed BT01-0051_r1 (job-5a4c1bbb5262); starting postprocess
+[2026-12-30 03:27:17] MD done BT01-0051 rep1 (a0): steps=1000000 136.9390112730123 ns/day T=299.61136504775226 K box=390.789456051834 nm3
+[2026-12-30 03:27:51] SUBMIT BT01-0067_r1 a0 -> job-8eee5ff44314
+[2026-12-30 03:28:12] JOB completed BT01-0033_r2 (job-fac00a6112d3); starting postprocess
+[2026-12-30 03:28:12] STATUS done=19/60 inflight=7 postproc=2 failed=0
+[2026-12-30 03:28:12] MD done BT01-0033 rep2 (a0): steps=1000000 138.23486152598767 ns/day T=299.2910588843098 K box=392.00084470386224 nm3
+[2026-12-30 03:28:47] SUBMIT BT01-0067_r2 a0 -> job-478c738779f5
+[2026-12-30 03:28:47] JOB completed BT01-0003_r2 (job-8d48551be652); starting postprocess
+[2026-12-30 03:29:08] SUBMIT BT01-0067_r3 a0 -> job-b8df43301b9a
+[2026-12-30 03:30:28] STATUS done=19/60 inflight=8 postproc=3 failed=0
+[2026-12-30 03:32:21] FINISHED BT01-0051 rep1: dG=-36.78 +- 0.41 frames=36
+[2026-12-30 03:32:22] MD done BT01-0003 rep2 (a0): steps=1000000 139.25890383312228 ns/day T=301.06317104507036 K box=390.9210361761067 nm3
+[2026-12-30 03:32:29] DONE BT01-0051_r1
+[2026-12-30 03:32:29] STATUS done=20/60 inflight=8 postproc=2 failed=0
+[2026-12-30 03:33:17] FINISHED BT01-0033 rep2: dG=-41.08 +- 0.49 frames=36
+[2026-12-30 03:33:29] DONE BT01-0033_r2
+[2026-12-30 03:34:29] STATUS done=21/60 inflight=8 postproc=1 failed=0
+[2026-12-30 03:36:30] STATUS done=21/60 inflight=8 postproc=1 failed=0
+[2026-12-30 03:37:25] FINISHED BT01-0003 rep2: dG=-28.94 +- 0.4 frames=36
+[2026-12-30 03:37:30] DONE BT01-0003_r2
+[2026-12-30 03:38:30] STATUS done=22/60 inflight=8 postproc=0 failed=0
+[2026-12-30 03:40:31] STATUS done=22/60 inflight=8 postproc=0 failed=0
+[2026-12-30 03:42:31] STATUS done=22/60 inflight=8 postproc=0 failed=0
+[2026-12-30 03:44:32] STATUS done=22/60 inflight=8 postproc=0 failed=0
+[2026-12-30 03:46:32] STATUS done=22/60 inflight=8 postproc=0 failed=0
+[2026-12-30 03:48:33] STATUS done=22/60 inflight=8 postproc=0 failed=0
+[2026-12-30 03:48:53] JOB completed BT01-0067_r1 (job-8eee5ff44314); starting postprocess
+[2026-12-30 03:48:54] MD done BT01-0067 rep1 (a0): steps=1000000 136.31223481178534 ns/day T=298.44207252682156 K box=391.57966858736006 nm3
+[2026-12-30 03:49:13] SUBMIT BT01-0048_r1 a0 -> job-37a18f1316b3
+[2026-12-30 03:49:34] JOB completed BT01-0012_r2 (job-97bc7e3faa36); starting postprocess
+[2026-12-30 03:49:34] JOB completed BT01-0067_r2 (job-478c738779f5); starting postprocess
+[2026-12-30 03:49:48] MD done BT01-0012 rep2 (a0): steps=1000000 135.27221815102695 ns/day T=300.0131873833558 K box=391.2213520577809 nm3
+[2026-12-30 03:50:04] SUBMIT BT01-0048_r2 a0 -> job-3b5c04cfc103
+[2026-12-30 03:50:04] SUBMIT BT01-0048_r3 a0 -> job-a250c33d46fd
+[2026-12-30 03:50:44] STATUS done=22/60 inflight=8 postproc=3 failed=0
+[2026-12-30 03:52:45] STATUS done=22/60 inflight=8 postproc=3 failed=0
+[2026-12-30 03:53:57] FINISHED BT01-0067 rep1: dG=-22.76 +- 0.26 frames=36
+[2026-12-30 03:53:58] MD done BT01-0067 rep2 (a0): steps=1000000 137.05475559821016 ns/day T=299.26695250483425 K box=392.06535369754704 nm3
+[2026-12-30 03:54:05] DONE BT01-0067_r1
+[2026-12-30 03:54:46] STATUS done=23/60 inflight=8 postproc=2 failed=0
+[2026-12-30 03:54:49] FINISHED BT01-0012 rep2: dG=-31.37 +- 0.39 frames=36
+[2026-12-30 03:55:06] DONE BT01-0012_r2
+[2026-12-30 03:56:46] STATUS done=24/60 inflight=8 postproc=1 failed=0
+[2026-12-30 03:58:46] STATUS done=24/60 inflight=8 postproc=1 failed=0
+[2026-12-30 03:59:01] FINISHED BT01-0067 rep2: dG=-24.25 +- 0.39 frames=36
+[2026-12-30 03:59:06] DONE BT01-0067_r2
+[2026-12-30 04:00:47] STATUS done=25/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:02:47] STATUS done=25/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:04:49] STATUS done=25/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:06:49] STATUS done=25/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:08:50] STATUS done=25/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:10:10] JOB completed BT01-0012_r3 (job-b1910d904c85); starting postprocess
+[2026-12-30 04:10:11] MD done BT01-0012 rep3 (a0): steps=1000000 137.7859372466872 ns/day T=299.3625664473114 K box=390.332886009924 nm3
+[2026-12-30 04:10:31] SUBMIT BT01-0111_r1 a0 -> job-8a216f1d5678
+[2026-12-30 04:10:51] JOB completed BT01-0048_r1 (job-37a18f1316b3); starting postprocess
+[2026-12-30 04:10:51] STATUS done=25/60 inflight=7 postproc=2 failed=0
+[2026-12-30 04:10:51] MD done BT01-0048 rep1 (a0): steps=1000000 135.30714601063934 ns/day T=301.5807525332709 K box=391.4460515740368 nm3
+[2026-12-30 04:11:12] SUBMIT BT01-0111_r2 a0 -> job-77dc5c2316bb
+[2026-12-30 04:11:12] JOB completed BT01-0048_r2 (job-3b5c04cfc103); starting postprocess
+[2026-12-30 04:11:33] SUBMIT BT01-0111_r3 a0 -> job-48c6e39f3ef6
+[2026-12-30 04:12:53] STATUS done=25/60 inflight=8 postproc=3 failed=0
+[2026-12-30 04:14:53] STATUS done=25/60 inflight=8 postproc=3 failed=0
+[2026-12-30 04:15:14] FINISHED BT01-0012 rep3: dG=-32.1 +- 0.77 frames=36
+[2026-12-30 04:15:14] MD done BT01-0048 rep2 (a0): steps=1000000 136.91216211516272 ns/day T=300.88663773100103 K box=392.583807073605 nm3
+[2026-12-30 04:15:34] DONE BT01-0012_r3
+[2026-12-30 04:15:57] FINISHED BT01-0048 rep1: dG=-33.89 +- 0.46 frames=36
+[2026-12-30 04:16:14] DONE BT01-0048_r1
+[2026-12-30 04:16:54] STATUS done=27/60 inflight=8 postproc=1 failed=0
+[2026-12-30 04:18:54] STATUS done=27/60 inflight=8 postproc=1 failed=0
+[2026-12-30 04:20:18] FINISHED BT01-0048 rep2: dG=-35.16 +- 0.59 frames=36
+[2026-12-30 04:20:35] DONE BT01-0048_r2
+[2026-12-30 04:20:55] STATUS done=28/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:22:55] STATUS done=28/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:24:56] STATUS done=28/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:26:56] STATUS done=28/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:28:56] STATUS done=28/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:30:57] STATUS done=28/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:31:40] JOB completed BT01-0051_r2 (job-887d4d3d2435); starting postprocess
+[2026-12-30 04:31:41] MD done BT01-0051 rep2 (a0): steps=1000000 135.33594128279114 ns/day T=297.1460187864908 K box=390.9396492312067 nm3
+[2026-12-30 04:32:16] SUBMIT BT01-0109_r1 a0 -> job-b44016b9e509
+[2026-12-30 04:32:16] JOB completed BT01-0111_r1 (job-8a216f1d5678); starting postprocess
+[2026-12-30 04:32:16] MD done BT01-0111 rep1 (a0): steps=1000000 136.3154745586949 ns/day T=301.6464776795852 K box=391.106862012024 nm3
+[2026-12-30 04:32:51] SUBMIT BT01-0109_r2 a0 -> job-db3fdb1dbe35
+[2026-12-30 04:33:12] STATUS done=28/60 inflight=8 postproc=2 failed=0
+[2026-12-30 04:35:12] STATUS done=28/60 inflight=8 postproc=2 failed=0
+[2026-12-30 04:36:44] FINISHED BT01-0051 rep2: dG=-36.8 +- 0.61 frames=36
+[2026-12-30 04:36:53] DONE BT01-0051_r2
+[2026-12-30 04:37:13] STATUS done=29/60 inflight=8 postproc=1 failed=0
+[2026-12-30 04:37:19] FINISHED BT01-0111 rep1: dG=-39.23 +- 0.47 frames=36
+[2026-12-30 04:37:33] DONE BT01-0111_r1
+[2026-12-30 04:39:13] STATUS done=30/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:41:14] STATUS done=30/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:43:24] STATUS done=30/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:45:24] STATUS done=30/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:47:25] STATUS done=30/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:49:25] STATUS done=30/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:51:26] STATUS done=30/60 inflight=8 postproc=0 failed=0
+[2026-12-30 04:52:46] JOB completed BT01-0003_r1 (job-5ad99e105f91); starting postprocess
+[2026-12-30 04:52:47] MD done BT01-0003 rep1 (a0): steps=1000000 135.57389401696162 ns/day T=300.94099126077623 K box=391.85687440331765 nm3
+[2026-12-30 04:53:06] SUBMIT BT01-0109_r3 a0 -> job-7ef1c27f400c
+[2026-12-30 04:53:06] JOB completed BT01-0111_r2 (job-77dc5c2316bb); starting postprocess
+[2026-12-30 04:53:06] JOB completed BT01-0109_r1 (job-b44016b9e509); starting postprocess
+[2026-12-30 04:53:07] MD done BT01-0111 rep2 (a0): steps=1000000 138.56508939925172 ns/day T=298.95031623131933 K box=392.4752662283568 nm3
+[2026-12-30 04:53:27] SUBMIT BT01-0023_r1 a0 -> job-dff880ce6a15
+[2026-12-30 04:53:42] SUBMIT BT01-0023_r2 a0 -> job-7b7e8142b75a
+[2026-12-30 04:53:42] JOB completed BT01-0109_r2 (job-db3fdb1dbe35); starting postprocess
+[2026-12-30 04:53:42] STATUS done=30/60 inflight=7 postproc=4 failed=0
+[2026-12-30 04:54:02] SUBMIT BT01-0023_r3 a0 -> job-828259c7e582
+[2026-12-30 04:55:43] STATUS done=30/60 inflight=8 postproc=4 failed=0
+[2026-12-30 04:57:43] STATUS done=30/60 inflight=8 postproc=4 failed=0
+[2026-12-30 04:57:50] FINISHED BT01-0003 rep1: dG=-29.86 +- 0.46 frames=36
+[2026-12-30 04:57:51] MD done BT01-0109 rep1 (a0): steps=1000000 136.64505611721947 ns/day T=299.2579921119933 K box=393.33604677188237 nm3
+[2026-12-30 04:58:03] DONE BT01-0003_r1
+[2026-12-30 04:58:11] FINISHED BT01-0111 rep2: dG=-36.31 +- 0.49 frames=36
+[2026-12-30 04:58:12] MD done BT01-0109 rep2 (a0): steps=1000000 139.33423804359086 ns/day T=300.6500163254407 K box=392.845736241666 nm3
+[2026-12-30 04:58:23] DONE BT01-0111_r2
+[2026-12-30 04:59:53] STATUS done=32/60 inflight=8 postproc=2 failed=0
+[2026-12-30 05:01:54] STATUS done=32/60 inflight=8 postproc=2 failed=0
+[2026-12-30 05:02:54] FINISHED BT01-0109 rep1: dG=-36.31 +- 0.36 frames=36
+[2026-12-30 05:02:54] DONE BT01-0109_r1
+[2026-12-30 05:03:15] FINISHED BT01-0109 rep2: dG=-37.53 +- 0.5 frames=36
+[2026-12-30 05:03:34] DONE BT01-0109_r2
+[2026-12-30 05:03:54] STATUS done=34/60 inflight=8 postproc=0 failed=0
+[2026-12-30 05:05:55] STATUS done=34/60 inflight=8 postproc=0 failed=0
+[2026-12-30 05:07:55] STATUS done=34/60 inflight=8 postproc=0 failed=0
+[2026-12-30 05:09:55] STATUS done=34/60 inflight=8 postproc=0 failed=0
+[2026-12-30 05:11:56] STATUS done=34/60 inflight=8 postproc=0 failed=0
+[2026-12-30 05:13:49] JOB completed BT01-0003_r3 (job-5090713ff002); starting postprocess
+[2026-12-30 05:13:49] JOB completed BT01-0111_r3 (job-48c6e39f3ef6); starting postprocess
+[2026-12-30 05:13:49] JOB completed BT01-0109_r3 (job-7ef1c27f400c); starting postprocess
+[2026-12-30 05:13:49] MD done BT01-0003 rep3 (a0): steps=1000000 137.9986665654992 ns/day T=300.2803341785515 K box=391.06888971993743 nm3
+[2026-12-30 05:13:49] MD done BT01-0111 rep3 (a0): steps=1000000 139.2234310147484 ns/day T=301.94511507811154 K box=391.15901763103295 nm3
+[2026-12-30 05:14:09] SUBMIT BT01-0100_r1 a0 -> job-3c1b70ed3090
+[2026-12-30 05:14:09] SUBMIT BT01-0100_r2 a0 -> job-39415d1b62d5
+[2026-12-30 05:14:09] SUBMIT BT01-0100_r3 a0 -> job-cd2c0a29de10
+[2026-12-30 05:14:09] STATUS done=34/60 inflight=8 postproc=3 failed=0
+[2026-12-30 05:14:52] JOB completed BT01-0023_r2 (job-7b7e8142b75a); starting postprocess
+[2026-12-30 05:15:12] SUBMIT BT01-0127_r1 a0 -> job-6f1ecd4ca40a
+[2026-12-30 05:16:12] STATUS done=34/60 inflight=8 postproc=4 failed=0
+[2026-12-30 05:18:13] STATUS done=34/60 inflight=8 postproc=4 failed=0
+[2026-12-30 05:18:52] FINISHED BT01-0111 rep3: dG=-38.02 +- 0.65 frames=36
+[2026-12-30 05:18:52] MD done BT01-0109 rep3 (a0): steps=1000000 142.02739426609529 ns/day T=300.94442774370003 K box=393.231802328817 nm3
+[2026-12-30 05:18:52] FINISHED BT01-0003 rep3: dG=-26.79 +- 0.51 frames=36
+[2026-12-30 05:18:53] MD done BT01-0023 rep2 (a0): steps=1000000 136.03009580814143 ns/day T=300.34217829836234 K box=391.8462865393194 nm3
+[2026-12-30 05:18:53] DONE BT01-0003_r3
+[2026-12-30 05:18:53] DONE BT01-0111_r3
+[2026-12-30 05:20:23] STATUS done=36/60 inflight=8 postproc=2 failed=0
+[2026-12-30 05:22:24] STATUS done=36/60 inflight=8 postproc=2 failed=0
+[2026-12-30 05:23:55] FINISHED BT01-0109 rep3: dG=-36.7 +- 0.46 frames=36
+[2026-12-30 05:23:55] FINISHED BT01-0023 rep2: dG=-28.59 +- 0.4 frames=36
+[2026-12-30 05:24:04] DONE BT01-0109_r3
+[2026-12-30 05:24:04] DONE BT01-0023_r2
+[2026-12-30 05:24:24] STATUS done=38/60 inflight=8 postproc=0 failed=0
+[2026-12-30 05:26:24] STATUS done=38/60 inflight=8 postproc=0 failed=0
+[2026-12-30 05:28:25] STATUS done=38/60 inflight=8 postproc=0 failed=0
+[2026-12-30 05:30:25] STATUS done=38/60 inflight=8 postproc=0 failed=0
+[2026-12-30 05:32:26] STATUS done=38/60 inflight=8 postproc=0 failed=0
+[2026-12-30 05:34:26] JOB completed BT01-0023_r1 (job-dff880ce6a15); starting postprocess
+[2026-12-30 05:34:26] STATUS done=38/60 inflight=7 postproc=1 failed=0
+[2026-12-30 05:34:26] MD done BT01-0023 rep1 (a0): steps=1000000 138.58824245971775 ns/day T=301.2725371666326 K box=391.4454372255876 nm3
+[2026-12-30 05:34:59] SUBMIT BT01-0127_r2 a0 -> job-7a224b060456
+[2026-12-30 05:35:00] JOB completed BT01-0067_r3 (job-b8df43301b9a); starting postprocess
+[2026-12-30 05:35:00] JOB completed BT01-0023_r3 (job-828259c7e582); starting postprocess
+[2026-12-30 05:35:01] MD done BT01-0067 rep3 (a0): steps=1000000 136.0577692610598 ns/day T=300.36725257644673 K box=392.67085462319983 nm3
+[2026-12-30 05:35:21] SUBMIT BT01-0127_r3 a0 -> job-20d49adfec98
+[2026-12-30 05:35:21] SUBMIT BT01-0082_r1 a0 -> job-947734dd9137
+[2026-12-30 05:36:10] JOB completed BT01-0100_r3 (job-cd2c0a29de10); starting postprocess
+[2026-12-30 05:36:30] SUBMIT BT01-0082_r2 a0 -> job-8f32e6f5aeb7
+[2026-12-30 05:36:31] STATUS done=38/60 inflight=8 postproc=4 failed=0
+[2026-12-30 05:38:31] STATUS done=38/60 inflight=8 postproc=4 failed=0
+[2026-12-30 05:39:28] FINISHED BT01-0023 rep1: dG=-28.94 +- 0.34 frames=36
+[2026-12-30 05:39:28] MD done BT01-0023 rep3 (a0): steps=1000000 135.949759693045 ns/day T=298.76753624653304 K box=390.02383210935926 nm3
+[2026-12-30 05:39:31] DONE BT01-0023_r1
+[2026-12-30 05:40:04] FINISHED BT01-0067 rep3: dG=-29.1 +- 0.5 frames=36
+[2026-12-30 05:40:05] MD done BT01-0100 rep3 (a0): steps=1000000 135.23779780868855 ns/day T=300.56914437740795 K box=391.13160342745846 nm3
+[2026-12-30 05:40:11] DONE BT01-0067_r3
+[2026-12-30 05:40:31] STATUS done=40/60 inflight=8 postproc=2 failed=0
+[2026-12-30 05:42:32] STATUS done=40/60 inflight=8 postproc=2 failed=0
+[2026-12-30 05:44:30] FINISHED BT01-0023 rep3: dG=-29.78 +- 0.44 frames=36
+[2026-12-30 05:44:32] DONE BT01-0023_r3
+[2026-12-30 05:44:32] STATUS done=41/60 inflight=8 postproc=1 failed=0
+[2026-12-30 05:45:07] FINISHED BT01-0100 rep3: dG=-30.02 +- 0.43 frames=36
+[2026-12-30 05:45:12] DONE BT01-0100_r3
+[2026-12-30 05:46:33] STATUS done=42/60 inflight=8 postproc=0 failed=0
+[2026-12-30 05:48:33] STATUS done=42/60 inflight=8 postproc=0 failed=0
+[2026-12-30 05:50:33] STATUS done=42/60 inflight=8 postproc=0 failed=0
+[2026-12-30 05:52:34] STATUS done=42/60 inflight=8 postproc=0 failed=0
+[2026-12-30 05:54:44] STATUS done=42/60 inflight=8 postproc=0 failed=0
+[2026-12-30 05:56:25] JOB completed BT01-0048_r3 (job-a250c33d46fd); starting postprocess
+[2026-12-30 05:56:25] JOB completed BT01-0100_r2 (job-39415d1b62d5); starting postprocess
+[2026-12-30 05:56:25] MD done BT01-0100 rep2 (a0): steps=1000000 134.86718710702428 ns/day T=298.43677043403966 K box=391.0182505941028 nm3
+[2026-12-30 05:56:25] MD done BT01-0048 rep3 (a0): steps=1000000 134.71857377735313 ns/day T=303.49762306591185 K box=391.4650508254625 nm3
+[2026-12-30 05:57:00] SUBMIT BT01-0082_r3 a0 -> job-8fa41d9fbef0
+[2026-12-30 05:57:00] SUBMIT BT01-0046_r1 a0 -> job-3e1b6e7d7cb6
+[2026-12-30 05:57:00] STATUS done=42/60 inflight=8 postproc=2 failed=0
+[2026-12-30 05:57:20] JOB completed BT01-0127_r3 (job-20d49adfec98); starting postprocess
+[2026-12-30 05:57:40] SUBMIT BT01-0046_r2 a0 -> job-ce3b51f03050
+[2026-12-30 05:59:01] STATUS done=42/60 inflight=8 postproc=3 failed=0
+[2026-12-30 06:01:01] STATUS done=42/60 inflight=8 postproc=3 failed=0
+[2026-12-30 06:01:27] FINISHED BT01-0100 rep2: dG=-29.84 +- 0.43 frames=36
+[2026-12-30 06:01:28] MD done BT01-0127 rep3 (a0): steps=1000000 135.50625995076425 ns/day T=296.7711145173827 K box=391.16896719606655 nm3
+[2026-12-30 06:01:28] FINISHED BT01-0048 rep3: dG=-38.31 +- 0.54 frames=36
+[2026-12-30 06:01:41] DONE BT01-0048_r3
+[2026-12-30 06:01:41] DONE BT01-0100_r2
+[2026-12-30 06:03:01] STATUS done=44/60 inflight=8 postproc=1 failed=0
+[2026-12-30 06:05:02] STATUS done=44/60 inflight=8 postproc=1 failed=0
+[2026-12-30 06:06:29] FINISHED BT01-0127 rep3: dG=-26.93 +- 0.27 frames=36
+[2026-12-30 06:06:42] DONE BT01-0127_r3
+[2026-12-30 06:07:02] STATUS done=45/60 inflight=8 postproc=0 failed=0
+[2026-12-30 06:09:03] STATUS done=45/60 inflight=8 postproc=0 failed=0
+[2026-12-30 06:11:03] STATUS done=45/60 inflight=8 postproc=0 failed=0
+[2026-12-30 06:13:03] STATUS done=45/60 inflight=8 postproc=0 failed=0
+[2026-12-30 06:15:04] STATUS done=45/60 inflight=8 postproc=0 failed=0
+[2026-12-30 06:17:04] STATUS done=45/60 inflight=8 postproc=0 failed=0
+[2026-12-30 06:17:24] JOB completed BT01-0100_r1 (job-3c1b70ed3090); starting postprocess
+[2026-12-30 06:17:25] MD done BT01-0100 rep1 (a0): steps=1000000 137.31958144622956 ns/day T=299.3499129044782 K box=391.57790548009643 nm3
+[2026-12-30 06:17:47] SUBMIT BT01-0046_r3 a0 -> job-f965c071f177
+[2026-12-30 06:17:53] JOB completed BT01-0127_r2 (job-7a224b060456); starting postprocess
+[2026-12-30 06:17:53] JOB completed BT01-0046_r1 (job-3e1b6e7d7cb6); starting postprocess
+[2026-12-30 06:17:54] MD done BT01-0127 rep2 (a0): steps=1000000 134.42097759693306 ns/day T=301.6228736524925 K box=390.7195924195899 nm3
+[2026-12-30 06:18:13] SUBMIT BT01-0035_r1 a0 -> job-fe60d53a2a25
+[2026-12-30 06:18:13] SUBMIT BT01-0035_r2 a0 -> job-1a95f115888d
+[2026-12-30 06:19:14] STATUS done=45/60 inflight=8 postproc=3 failed=0
+[2026-12-30 06:21:14] STATUS done=45/60 inflight=8 postproc=3 failed=0
+[2026-12-30 06:22:26] FINISHED BT01-0100 rep1: dG=-27.53 +- 0.41 frames=36
+[2026-12-30 06:22:27] MD done BT01-0046 rep1 (a0): steps=1000000 137.91065421480667 ns/day T=301.95718897130706 K box=398.33353859570724 nm3
+[2026-12-30 06:22:34] DONE BT01-0100_r1
+[2026-12-30 06:23:01] FINISHED BT01-0127 rep2: dG=-25.92 +- 0.33 frames=36
+[2026-12-30 06:23:14] DONE BT01-0127_r2
+[2026-12-30 06:23:14] STATUS done=47/60 inflight=8 postproc=1 failed=0
+[2026-12-30 06:25:15] STATUS done=47/60 inflight=8 postproc=1 failed=0
+[2026-12-30 06:27:15] STATUS done=47/60 inflight=8 postproc=1 failed=0
+[2026-12-30 06:27:29] FINISHED BT01-0046 rep1: dG=-37.05 +- 0.35 frames=36
+[2026-12-30 06:27:35] DONE BT01-0046_r1
+[2026-12-30 06:29:16] STATUS done=48/60 inflight=8 postproc=0 failed=0
+[2026-12-30 06:31:16] STATUS done=48/60 inflight=8 postproc=0 failed=0
+[2026-12-30 06:33:17] STATUS done=48/60 inflight=8 postproc=0 failed=0
+[2026-12-30 06:35:17] STATUS done=48/60 inflight=8 postproc=0 failed=0
+[2026-12-30 06:37:17] STATUS done=48/60 inflight=8 postproc=0 failed=0
+[2026-12-30 06:38:30] JOB completed BT01-0082_r3 (job-8fa41d9fbef0); starting postprocess
+[2026-12-30 06:38:38] MD done BT01-0082 rep3 (a0): steps=1000000 139.72590582384657 ns/day T=303.8617051387815 K box=389.99758172449856 nm3
+[2026-12-30 06:38:50] SUBMIT BT01-0035_r3 a0 -> job-fd8ac3f79a70
+[2026-12-30 06:38:50] JOB completed BT01-0127_r1 (job-6f1ecd4ca40a); starting postprocess
+[2026-12-30 06:38:51] MD done BT01-0127 rep1 (a0): steps=1000000 135.363120124061 ns/day T=305.00120753830964 K box=391.54754708577497 nm3
+[2026-12-30 06:39:10] SUBMIT BT01-0028_r1 a0 -> job-7594031ad65b
+[2026-12-30 06:39:10] JOB completed BT01-0046_r2 (job-ce3b51f03050); starting postprocess
+[2026-12-30 06:39:40] SUBMIT BT01-0028_r2 a0 -> job-8636fd10a9d2
+[2026-12-30 06:39:41] STATUS done=48/60 inflight=8 postproc=3 failed=0
+[2026-12-30 06:41:41] STATUS done=48/60 inflight=8 postproc=3 failed=0
+[2026-12-30 06:43:40] FINISHED BT01-0082 rep3: dG=-32.15 +- 0.39 frames=36
+[2026-12-30 06:43:41] MD done BT01-0046 rep2 (a0): steps=1000000 134.92747939991065 ns/day T=299.6110426552442 K box=399.16163267321673 nm3
+[2026-12-30 06:43:41] DONE BT01-0082_r3
+[2026-12-30 06:43:41] STATUS done=49/60 inflight=8 postproc=2 failed=0
+[2026-12-30 06:43:52] FINISHED BT01-0127 rep1: dG=-22.98 +- 0.6 frames=36
+[2026-12-30 06:44:01] DONE BT01-0127_r1
+[2026-12-30 06:45:42] STATUS done=50/60 inflight=8 postproc=1 failed=0
+[2026-12-30 06:47:42] STATUS done=50/60 inflight=8 postproc=1 failed=0
+[2026-12-30 06:48:43] FINISHED BT01-0046 rep2: dG=-37.92 +- 0.47 frames=36
+[2026-12-30 06:49:02] DONE BT01-0046_r2
+[2026-12-30 06:49:43] STATUS done=51/60 inflight=8 postproc=0 failed=0
+[2026-12-30 06:51:43] STATUS done=51/60 inflight=8 postproc=0 failed=0
+[2026-12-30 06:53:43] STATUS done=51/60 inflight=8 postproc=0 failed=0
+[2026-12-30 06:55:44] STATUS done=51/60 inflight=8 postproc=0 failed=0
+[2026-12-30 06:57:54] STATUS done=51/60 inflight=8 postproc=0 failed=0
+[2026-12-30 06:59:14] JOB completed BT01-0035_r1 (job-fe60d53a2a25); starting postprocess
+[2026-12-30 06:59:15] MD done BT01-0035 rep1 (a0): steps=1000000 138.4296978039321 ns/day T=301.96081666327706 K box=393.00212046097135 nm3
+[2026-12-30 06:59:35] SUBMIT BT01-0028_r3 a0 -> job-390149278de5
+[2026-12-30 06:59:35] JOB completed BT01-0082_r1 (job-947734dd9137); starting postprocess
+[2026-12-30 06:59:35] MD done BT01-0082 rep1 (a0): steps=1000000 136.6375955280999 ns/day T=299.85656316417794 K box=390.88580666966806 nm3
+[2026-12-30 07:00:01] JOB completed BT01-0046_r3 (job-f965c071f177); starting postprocess
+[2026-12-30 07:00:01] STATUS done=51/60 inflight=6 postproc=3 failed=0
+[2026-12-30 07:00:41] JOB completed BT01-0028_r2 (job-8636fd10a9d2); starting postprocess
+[2026-12-30 07:02:02] STATUS done=51/60 inflight=5 postproc=4 failed=0
+[2026-12-30 07:04:02] STATUS done=51/60 inflight=5 postproc=4 failed=0
+[2026-12-30 07:04:16] FINISHED BT01-0035 rep1: dG=-30.5 +- 0.62 frames=36
+[2026-12-30 07:04:17] MD done BT01-0046 rep3 (a0): steps=1000000 137.3690606917807 ns/day T=301.0787823336165 K box=396.52730395487464 nm3
+[2026-12-30 07:04:22] DONE BT01-0035_r1
+[2026-12-30 07:04:38] FINISHED BT01-0082 rep1: dG=-32.73 +- 0.45 frames=36
+[2026-12-30 07:04:39] MD done BT01-0028 rep2 (a0): steps=1000000 138.19330602466835 ns/day T=298.7200727420743 K box=390.2933946472433 nm3
+[2026-12-30 07:04:42] DONE BT01-0082_r1
+[2026-12-30 07:06:02] STATUS done=53/60 inflight=5 postproc=2 failed=0
+[2026-12-30 07:08:03] STATUS done=53/60 inflight=5 postproc=2 failed=0
+[2026-12-30 07:09:20] FINISHED BT01-0046 rep3: dG=-36.3 +- 0.45 frames=36
+[2026-12-30 07:09:23] DONE BT01-0046_r3
+[2026-12-30 07:10:01] FINISHED BT01-0028 rep2: dG=-37.53 +- 0.65 frames=36
+[2026-12-30 07:10:03] DONE BT01-0028_r2
+[2026-12-30 07:10:03] STATUS done=55/60 inflight=5 postproc=0 failed=0
+[2026-12-30 07:12:03] STATUS done=55/60 inflight=5 postproc=0 failed=0
+[2026-12-30 07:14:03] STATUS done=55/60 inflight=5 postproc=0 failed=0
+[2026-12-30 07:16:04] STATUS done=55/60 inflight=5 postproc=0 failed=0
+[2026-12-30 07:18:04] STATUS done=55/60 inflight=5 postproc=0 failed=0
+[2026-12-30 07:19:44] JOB completed BT01-0035_r3 (job-fd8ac3f79a70); starting postprocess
+[2026-12-30 07:19:45] MD done BT01-0035 rep3 (a0): steps=1000000 141.4423799417214 ns/day T=296.1044496975538 K box=394.73610893512455 nm3
+[2026-12-30 07:20:04] STATUS done=55/60 inflight=4 postproc=1 failed=0
+[2026-12-30 07:20:24] JOB completed BT01-0082_r2 (job-8f32e6f5aeb7); starting postprocess
+[2026-12-30 07:20:25] MD done BT01-0082 rep2 (a0): steps=1000000 139.45712990008676 ns/day T=299.70825417556745 K box=392.06780260013755 nm3
+[2026-12-30 07:20:44] JOB completed BT01-0028_r1 (job-7594031ad65b); starting postprocess
+[2026-12-30 07:21:05] JOB completed BT01-0028_r3 (job-390149278de5); starting postprocess
+[2026-12-30 07:22:05] STATUS done=55/60 inflight=1 postproc=4 failed=0
+[2026-12-30 07:24:05] STATUS done=55/60 inflight=1 postproc=4 failed=0
+[2026-12-30 07:24:48] FINISHED BT01-0035 rep3: dG=-38.44 +- 0.5 frames=36
+[2026-12-30 07:24:48] MD done BT01-0028 rep1 (a0): steps=1000000 138.10271226531862 ns/day T=301.2687005665282 K box=390.25794757352037 nm3
+[2026-12-30 07:25:05] DONE BT01-0035_r3
+[2026-12-30 07:25:29] FINISHED BT01-0082 rep2: dG=-31.99 +- 0.41 frames=36
+[2026-12-30 07:25:29] MD done BT01-0028 rep3 (a0): steps=1000000 139.24159282265606 ns/day T=301.45883447675095 K box=392.0477698304352 nm3
+[2026-12-30 07:25:45] DONE BT01-0082_r2
+[2026-12-30 07:26:05] STATUS done=57/60 inflight=1 postproc=2 failed=0
+[2026-12-30 07:28:05] STATUS done=57/60 inflight=1 postproc=2 failed=0
+[2026-12-30 07:29:52] FINISHED BT01-0028 rep1: dG=-38.95 +- 0.47 frames=36
+[2026-12-30 07:30:05] DONE BT01-0028_r1
+[2026-12-30 07:30:05] STATUS done=58/60 inflight=1 postproc=1 failed=0
+[2026-12-30 07:30:33] FINISHED BT01-0028 rep3: dG=-37.79 +- 0.77 frames=36
+[2026-12-30 07:30:46] DONE BT01-0028_r3
+[2026-12-30 07:32:06] STATUS done=59/60 inflight=1 postproc=0 failed=0
+[2026-12-30 07:34:16] STATUS done=59/60 inflight=1 postproc=0 failed=0
+[2026-12-30 07:36:16] STATUS done=59/60 inflight=1 postproc=0 failed=0
+[2026-12-30 07:38:16] STATUS done=59/60 inflight=1 postproc=0 failed=0
+[2026-12-30 07:40:16] STATUS done=59/60 inflight=1 postproc=0 failed=0
+[2026-12-30 07:41:37] JOB completed BT01-0035_r2 (job-1a95f115888d); starting postprocess
+[2026-12-30 07:41:37] MD done BT01-0035 rep2 (a0): steps=1000000 135.90679790153794 ns/day T=299.16381987573465 K box=393.54392263286036 nm3
+[2026-12-30 07:42:17] STATUS done=59/60 inflight=0 postproc=1 failed=0
+[2026-12-30 07:44:17] STATUS done=59/60 inflight=0 postproc=1 failed=0
+[2026-12-30 07:46:17] STATUS done=59/60 inflight=0 postproc=1 failed=0
+[2026-12-30 07:46:39] FINISHED BT01-0035 rep2: dG=-30.05 +- 0.46 frames=36
+[2026-12-30 07:46:57] DONE BT01-0035_r2
+[2026-12-30 07:47:17] All tasks processed: done=60/60 failed=0
+Wrote ranking: /data/p38_work/runs/BT01/ranking.csv
+
+--- Pooled MM-GBSA ranking (more negative = stronger) ---
+  BT01-0033: dG = -41.07 +/- +0.56 kcal/mol over 3 replicates
+  BT01-0028: dG = -38.09 +/- +0.44 kcal/mol over 3 replicates
+  BT01-0111: dG = -37.85 +/- +0.85 kcal/mol over 3 replicates
+  BT01-0046: dG = -37.09 +/- +0.47 kcal/mol over 3 replicates
+  BT01-0109: dG = -36.85 +/- +0.36 kcal/mol over 3 replicates
+  BT01-0051: dG = -36.74 +/- +0.05 kcal/mol over 3 replicates
+  BT01-0048: dG = -35.79 +/- +1.31 kcal/mol over 3 replicates
+  BT01-0071: dG = -35.37 +/- +0.60 kcal/mol over 3 replicates
+  BT01-0080: dG = -34.42 +/- +1.14 kcal/mol over 3 replicates
+  BT01-0012: dG = -33.22 +/- +1.50 kcal/mol over 3 replicates
+  BT01-0082: dG = -32.29 +/- +0.22 kcal/mol over 3 replicates
+  BT01-0088: dG = -30.43 +/- +0.58 kcal/mol over 3 replicates
+  BT01-0086: dG = -30.31 +/- +1.18 kcal/mol over 3 replicates
+  BT01-0100: dG = -29.13 +/- +0.80 kcal/mol over 3 replicates
+  BT01-0023: dG = -29.10 +/- +0.35 kcal/mol over 3 replicates
+  BT01-0131: dG = -28.62 +/- +0.80 kcal/mol over 3 replicates
+  BT01-0003: dG = -28.53 +/- +0.91 kcal/mol over 3 replicates
+  BT01-0127: dG = -25.28 +/- +1.18 kcal/mol over 3 replicates
+  BT01-0035: dG = -33.00 +/- +2.72 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+  BT01-0067: dG = -25.37 +/- +1.91 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+
+2 compound(s) held back: replicate spread exceeds 5.0 kcal/mol. Extend MD or add replicates before ranking them; see references/validation.md.
+[2026-12-30 07:47:17] pool_replicates rc=0
+Wrote ranking: /data/p38_work/runs/BT01/ranking.csv
+
+--- Pooled MM-GBSA ranking (more negative = stronger) ---
+  BT01-0033: dG = -41.07 +/- +0.56 kcal/mol over 3 replicates
+  BT01-0028: dG = -38.09 +/- +0.44 kcal/mol over 3 replicates
+  BT01-0111: dG = -37.85 +/- +0.85 kcal/mol over 3 replicates
+  BT01-0046: dG = -37.09 +/- +0.47 kcal/mol over 3 replicates
+  BT01-0109: dG = -36.85 +/- +0.36 kcal/mol over 3 replicates
+  BT01-0051: dG = -36.74 +/- +0.05 kcal/mol over 3 replicates
+  BT01-0048: dG = -35.79 +/- +1.31 kcal/mol over 3 replicates
+  BT01-0071: dG = -35.37 +/- +0.60 kcal/mol over 3 replicates
+  BT01-0080: dG = -34.42 +/- +1.14 kcal/mol over 3 replicates
+  BT01-0012: dG = -33.22 +/- +1.50 kcal/mol over 3 replicates
+  BT01-0082: dG = -32.29 +/- +0.22 kcal/mol over 3 replicates
+  BT01-0088: dG = -30.43 +/- +0.58 kcal/mol over 3 replicates
+  BT01-0086: dG = -30.31 +/- +1.18 kcal/mol over 3 replicates
+  BT01-0100: dG = -29.13 +/- +0.80 kcal/mol over 3 replicates
+  BT01-0023: dG = -29.10 +/- +0.35 kcal/mol over 3 replicates
+  BT01-0131: dG = -28.62 +/- +0.80 kcal/mol over 3 replicates
+  BT01-0003: dG = -28.53 +/- +0.91 kcal/mol over 3 replicates
+  BT01-0127: dG = -25.28 +/- +1.18 kcal/mol over 3 replicates
+  BT01-0035: dG = -33.00 +/- +2.72 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+  BT01-0067: dG = -25.37 +/- +1.91 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+
+2 compound(s) held back: replicate spread exceeds 5.0 kcal/mol. Extend MD or add replicates before ranking them; see references/validation.md.
+wrote submission csvs for /data/p38_work/runs/BT01
+[queue] BT01 finished rc=0 at 2026-12-30 07:47:17
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+Receptor ATOM-only 114279 chars; 144 compounds; workers=8; num_poses=10; time_divisions=20; steps=18; timeout=900.0s; service=http://112.65.216.110:30081/v1
+[1/144] BT02-0004: ok conf=-1.7800840139389038 11s elapsed=11s
+[2/144] BT02-0003: ok conf=-0.6378645300865173 11s elapsed=11s
+[3/144] BT02-0006: ok conf=-1.4094589948654175 12s elapsed=12s
+[4/144] BT02-0002: ok conf=-1.090328335762024 12s elapsed=12s
+[5/144] BT02-0005: ok conf=-1.3417644500732422 24s elapsed=24s
+[6/144] BT02-0009: ok conf=-0.10525686293840408 19s elapsed=30s
+[7/144] BT02-0010: ok conf=-0.6980443000793457 19s elapsed=30s
+[8/144] BT02-0007: ok conf=-1.5031417608261108 33s elapsed=33s
+[9/144] BT02-0008: ok conf=-1.4936968088150024 35s elapsed=35s
+[10/144] BT02-0015: ok conf=-0.33062127232551575 10s elapsed=40s
+[11/144] BT02-0013: ok conf=-1.1927056312561035 18s elapsed=42s
+[12/144] BT02-0001: ok conf=-1.5084232091903687 45s elapsed=45s
+[13/144] BT02-0012: ok conf=-1.6541911363601685 36s elapsed=48s
+[14/144] BT02-0017: ok conf=-1.4361306428909302 18s elapsed=54s
+[15/144] BT02-0011: ok conf=-1.7988702058792114 44s elapsed=56s
+[16/144] BT02-0018: ok conf=-1.6713435649871826 21s elapsed=61s
+[17/144] BT02-0019: ok conf=-0.8643089532852173 23s elapsed=65s
+[18/144] BT02-0014: ok conf=-1.331286907196045 39s elapsed=69s
+[19/144] BT02-0020: ok conf=-1.653708577156067 29s elapsed=74s
+[20/144] BT02-0021: ok conf=-1.4927366971969604 28s elapsed=76s
+[21/144] BT02-0016: ok conf=-0.7563170790672302 46s elapsed=79s
+[22/144] BT02-0027: ok conf=-0.7434554696083069 12s elapsed=85s
+[23/144] BT02-0022: ok conf=-1.2965713739395142 32s elapsed=85s
+[24/144] BT02-0025: ok conf=-1.700765609741211 22s elapsed=87s
+[25/144] BT02-0023: ok conf=-1.0243663787841797 35s elapsed=91s
+[26/144] BT02-0030: ok conf=0.19269558787345886 11s elapsed=97s
+[27/144] BT02-0032: ok conf=-1.0841377973556519 11s elapsed=98s
+[28/144] BT02-0024: ok conf=-0.8266652226448059 38s elapsed=99s
+[29/144] BT02-0026: ok conf=-2.1448304653167725 34s elapsed=103s
+[30/144] BT02-0031: ok conf=-1.3377609252929688 24s elapsed=110s
+[31/144] BT02-0028: ok conf=-1.8194911479949951 36s elapsed=113s
+[32/144] BT02-0037: ok conf=-0.8971685767173767 11s elapsed=113s
+[33/144] BT02-0033: ok conf=-1.0675504207611084 24s elapsed=115s
+[34/144] BT02-0036: ok conf=-2.8691723346710205 22s elapsed=122s
+[35/144] BT02-0039: ok conf=-1.1663388013839722 10s elapsed=123s
+[36/144] BT02-0029: ok conf=-1.2503390312194824 46s elapsed=125s
+[37/144] BT02-0034: ok conf=-0.48575666546821594 29s elapsed=125s
+[38/144] BT02-0042: ok conf=-1.5370938777923584 12s elapsed=134s
+[39/144] BT02-0040: ok conf=-1.704769492149353 21s elapsed=134s
+[40/144] BT02-0041: ok conf=-1.76458740234375 21s elapsed=136s
+[41/144] BT02-0035: ok conf=-1.3616100549697876 40s elapsed=138s
+[42/144] BT02-0043: ok conf=-0.8497735261917114 21s elapsed=144s
+[43/144] BT02-0044: ok conf=-2.260971784591675 24s elapsed=149s
+[44/144] BT02-0038: ok conf=-1.4937186241149902 39s elapsed=149s
+[45/144] BT02-0049: ok conf=-0.8983393311500549 11s elapsed=149s
+[46/144] BT02-0045: ok conf=-1.1290397644042969 31s elapsed=156s
+[47/144] BT02-0048: ok conf=-1.0604162216186523 26s elapsed=162s
+[48/144] BT02-0046: ok conf=-2.195474147796631 35s elapsed=169s
+[49/144] BT02-0054: ok conf=-1.5733789205551147 13s elapsed=170s
+[50/144] BT02-0051: ok conf=-0.9868858456611633 24s elapsed=173s
+[51/144] BT02-0055: ok conf=-1.2470039129257202 12s elapsed=173s
+[52/144] BT02-0047: ok conf=-1.8350085020065308 46s elapsed=180s
+[53/144] BT02-0057: ok conf=-1.2350335121154785 11s elapsed=181s
+[54/144] BT02-0052: ok conf=-1.1798537969589233 37s elapsed=186s
+[55/144] BT02-0050: ok conf=-1.3782480955123901 47s elapsed=191s
+[56/144] BT02-0060: ok conf=-0.9837809205055237 11s elapsed=192s
+[57/144] BT02-0058: ok conf=-2.0624091625213623 28s elapsed=200s
+[58/144] BT02-0053: ok conf=-0.8587339520454407 53s elapsed=203s
+[59/144] BT02-0064: ok conf=-1.0919675827026367 13s elapsed=204s
+[60/144] BT02-0059: ok conf=-0.8774121999740601 39s elapsed=213s
+[61/144] BT02-0056: ok conf=-1.3450276851654053 49s elapsed=217s
+[62/144] BT02-0065: ok conf=-1.6508572101593018 17s elapsed=217s
+[63/144] BT02-0061: ok conf=-2.121063709259033 44s elapsed=225s
+[64/144] BT02-0067: ok conf=-1.1876879930496216 24s elapsed=229s
+[65/144] BT02-0063: ok conf=-1.5372289419174194 37s elapsed=229s
+[66/144] BT02-0062: ok conf=-1.7568811178207397 51s elapsed=237s
+[67/144] BT02-0071: ok conf=-1.6546082496643066 13s elapsed=238s
+[68/144] BT02-0066: ok conf=-0.7283533811569214 37s elapsed=240s
+[69/144] BT02-0072: ok conf=-1.262898564338684 12s elapsed=241s
+[70/144] BT02-0069: ok conf=-1.5696560144424438 30s elapsed=247s
+[71/144] BT02-0068: ok conf=-1.4259281158447266 39s elapsed=251s
+[72/144] BT02-0076: ok conf=-1.1863611936569214 12s elapsed=252s
+[73/144] BT02-0073: ok conf=-0.689915120601654 24s elapsed=252s
+[74/144] BT02-0074: ok conf=-1.2989184856414795 20s elapsed=257s
+[75/144] BT02-0070: ok conf=-0.3258398473262787 45s elapsed=263s
+[76/144] BT02-0079: ok conf=-1.5882726907730103 13s elapsed=264s
+[77/144] BT02-0077: ok conf=-1.2587090730667114 24s elapsed=265s
+[78/144] BT02-0075: ok conf=-0.4035179316997528 36s elapsed=274s
+[79/144] BT02-0081: ok conf=-1.5197221040725708 23s elapsed=276s
+[80/144] BT02-0080: ok conf=-0.3521555960178375 25s elapsed=276s
+[81/144] BT02-0086: ok conf=-1.075576663017273 11s elapsed=285s
+[82/144] BT02-0078: ok conf=-0.4664376378059387 38s elapsed=285s
+[83/144] BT02-0083: ok conf=-0.8153948187828064 24s elapsed=287s
+[84/144] BT02-0082: ok conf=-0.6626558899879456 31s elapsed=287s
+[85/144] BT02-0084: ok conf=-1.4493849277496338 32s elapsed=296s
+[86/144] BT02-0087: ok conf=-0.5647187232971191 24s elapsed=300s
+[87/144] BT02-0089: ok conf=-1.1428296566009521 15s elapsed=300s
+[88/144] BT02-0088: ok conf=-1.3251872062683105 32s elapsed=308s
+[89/144] BT02-0094: ok conf=-1.7170751094818115 11s elapsed=311s
+[90/144] BT02-0092: ok conf=-2.141838312149048 25s elapsed=312s
+[91/144] BT02-0090: ok conf=-0.688755214214325 34s elapsed=319s
+[92/144] BT02-0096: ok conf=-1.2290794849395752 14s elapsed=322s
+[93/144] BT02-0093: ok conf=-1.3748164176940918 27s elapsed=324s
+[94/144] BT02-0091: ok conf=-1.058586835861206 45s elapsed=332s
+[95/144] BT02-0099: ok conf=-1.034908413887024 13s elapsed=332s
+[96/144] BT02-0095: ok conf=-2.709299087524414 34s elapsed=334s
+[97/144] BT02-0100: ok conf=-0.5957404375076294 21s elapsed=343s
+[98/144] BT02-0085: ok conf=-0.9751530885696411 51s elapsed=343s
+[99/144] BT02-0103: ok conf=-0.5806452035903931 11s elapsed=344s
+[100/144] BT02-0101: ok conf=-1.1922842264175415 22s elapsed=345s
+[101/144] BT02-0102: ok conf=-1.4387388229370117 22s elapsed=354s
+[102/144] BT02-0097: ok conf=-1.0424635410308838 43s elapsed=354s
+[103/144] BT02-0105: ok conf=-1.485417127609253 13s elapsed=356s
+[104/144] BT02-0104: ok conf=-0.6172163486480713 24s elapsed=358s
+[105/144] BT02-0106: ok conf=-2.0937886238098145 22s elapsed=365s
+[106/144] BT02-0098: ok conf=0.3666847050189972 53s elapsed=366s
+[107/144] BT02-0111: ok conf=-1.2349525690078735 13s elapsed=369s
+[108/144] BT02-0110: ok conf=-0.8384872674942017 15s elapsed=369s
+[109/144] BT02-0109: ok conf=-1.3293895721435547 22s elapsed=376s
+[110/144] BT02-0107: ok conf=-1.4283393621444702 33s elapsed=376s
+[111/144] BT02-0113: ok conf=-2.0258572101593018 22s elapsed=387s
+[112/144] BT02-0118: ok conf=-1.1565816402435303 11s elapsed=387s
+[113/144] BT02-0108: ok conf=-1.716935396194458 45s elapsed=390s
+[114/144] BT02-0115: ok conf=-1.1527040004730225 29s elapsed=398s
+[115/144] BT02-0112: ok conf=-1.2244216203689575 44s elapsed=402s
+[116/144] BT02-0116: ok conf=-0.7748323678970337 40s elapsed=410s
+[117/144] BT02-0123: ok conf=-0.8686836957931519 11s elapsed=413s
+[118/144] BT02-0114: ok conf=-1.0618642568588257 48s elapsed=414s
+[119/144] BT02-0119: ok conf=-1.181201457977295 35s elapsed=422s
+[120/144] BT02-0117: ok conf=-1.1795564889907837 50s elapsed=426s
+[121/144] BT02-0125: ok conf=-1.0065410137176514 13s elapsed=426s
+[122/144] BT02-0124: ok conf=-1.9165102243423462 22s elapsed=432s
+[123/144] BT02-0128: ok conf=-1.3482087850570679 10s elapsed=436s
+[124/144] BT02-0120: ok conf=-1.4707964658737183 49s elapsed=436s
+[125/144] BT02-0126: ok conf=-1.3380284309387207 32s elapsed=446s
+[126/144] BT02-0131: ok conf=-1.1655184030532837 11s elapsed=447s
+[127/144] BT02-0121: ok conf=-1.9863296747207642 58s elapsed=448s
+[128/144] BT02-0127: ok conf=-1.7152979373931885 36s elapsed=457s
+[129/144] BT02-0134: ok conf=-1.917169451713562 11s elapsed=458s
+[130/144] BT02-0132: ok conf=-1.4058021306991577 22s elapsed=459s
+[131/144] BT02-0122: ok conf=-1.8677277565002441 62s elapsed=460s
+[132/144] BT02-0129: ok conf=-1.492592215538025 43s elapsed=468s
+[133/144] BT02-0135: ok conf=-1.2643903493881226 22s elapsed=470s
+[134/144] BT02-0136: ok conf=-1.4303439855575562 14s elapsed=471s
+[135/144] BT02-0130: ok conf=-0.9381963610649109 41s elapsed=473s
+[136/144] BT02-0133: ok conf=-1.0790339708328247 33s elapsed=479s
+[137/144] BT02-0137: ok conf=-0.5227314233779907 23s elapsed=481s
+[138/144] BT02-0140: ok conf=-1.5824503898620605 14s elapsed=483s
+[139/144] BT02-0138: ok conf=-1.7017875909805298 25s elapsed=484s
+[140/144] BT02-0143: ok conf=-1.5834823846817017 17s elapsed=490s
+[141/144] BT02-0141: ok conf=-0.9600096940994263 21s elapsed=491s
+[142/144] BT02-0139: ok conf=-1.7951834201812744 33s elapsed=494s
+[143/144] BT02-0142: ok conf=-1.289750576019287 25s elapsed=496s
+[144/144] BT02-0144: ok conf=-2.105653762817383 25s elapsed=504s
+Done: 144 rows; failed=[]; wrote /data/p38_work/runs/BT02/poses.csv; total 504s
+docked ok: 144, failed: 0
+ 1. BT02-0098            conf=+0.3667
+ 2. BT02-0030            conf=+0.1927
+ 3. BT02-0009            conf=-0.1053
+ 4. BT02-0070            conf=-0.3258
+ 5. BT02-0015            conf=-0.3306
+ 6. BT02-0080            conf=-0.3522
+ 7. BT02-0075            conf=-0.4035
+ 8. BT02-0078            conf=-0.4664
+ 9. BT02-0034            conf=-0.4858
+10. BT02-0137            conf=-0.5227
+11. BT02-0087            conf=-0.5647
+12. BT02-0103            conf=-0.5806
+13. BT02-0100            conf=-0.5957
+14. BT02-0104            conf=-0.6172
+15. BT02-0003            conf=-0.6379
+16. BT02-0082            conf=-0.6627
+17. BT02-0090            conf=-0.6888
+18. BT02-0073            conf=-0.6899
+19. BT02-0010            conf=-0.6980
+20. BT02-0066            conf=-0.7284
+ids: BT02-0098,BT02-0030,BT02-0009,BT02-0070,BT02-0015,BT02-0080,BT02-0075,BT02-0078,BT02-0034,BT02-0137,BT02-0087,BT02-0103,BT02-0100,BT02-0104,BT02-0003,BT02-0082,BT02-0090,BT02-0073,BT02-0010,BT02-0066
+[prep] BT02-0098: OK
+[prep] BT02-0030: OK
+[prep] BT02-0009: OK
+[prep] BT02-0080: OK
+[prep] BT02-0070: OK
+[prep] BT02-0015: OK
+[prep] BT02-0078: OK
+[prep] BT02-0137: OK
+[prep] BT02-0034: OK
+[prep] BT02-0075: OK
+[prep] BT02-0100: OK
+[prep] BT02-0087: OK
+[prep] BT02-0104: OK
+[prep] BT02-0003: OK
+[prep] BT02-0103: OK
+[prep] BT02-0082: OK
+[prep] BT02-0073: OK
+[prep] BT02-0090: OK
+[prep] BT02-0010: OK
+[prep] BT02-0066: OK
+PREP_DONE all ok
+[2026-12-30 08:14:04] Total tasks: 60; already done: 0; top_csv=top20.csv; reps=3; ns=2.0; skip_ns=0.2; backends=4; max_inflight=8; poll_burst=4; download_burst=4; postproc_workers=2; job_timeout_s=disabled; starting
+[2026-12-30 08:14:18] SUBMIT BT02-0098_r1 a0 -> job-d0aee69757ee
+[2026-12-30 08:14:18] SUBMIT BT02-0098_r2 a0 -> job-f7951ca79029
+[2026-12-30 08:14:18] SUBMIT BT02-0098_r3 a0 -> job-38bc1af561c6
+[2026-12-30 08:14:18] SUBMIT BT02-0030_r1 a0 -> job-439240f7b3ef
+[2026-12-30 08:14:18] SUBMIT BT02-0030_r2 a0 -> job-5e8ae1ded959
+[2026-12-30 08:14:18] SUBMIT BT02-0030_r3 a0 -> job-ea66610aac4e
+[2026-12-30 08:14:18] SUBMIT BT02-0009_r1 a0 -> job-4b9566e4f88a
+[2026-12-30 08:14:18] SUBMIT BT02-0009_r2 a0 -> job-13f1a38ada70
+[2026-12-30 08:14:19] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:16:19] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:18:19] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:20:20] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:22:20] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:24:21] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:26:21] STATUS done=0/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:28:11] JOB completed BT02-0030_r1 (job-439240f7b3ef); starting postprocess
+[2026-12-30 08:28:12] MD done BT02-0030 rep1 (a0): steps=1000000 207.2922287913211 ns/day T=304.15047334547006 K box=161.94046595764448 nm3
+[2026-12-30 08:28:32] SUBMIT BT02-0009_r3 a0 -> job-445c673d837f
+[2026-12-30 08:28:32] STATUS done=0/60 inflight=8 postproc=1 failed=0
+[2026-12-30 08:28:52] JOB completed BT02-0098_r3 (job-38bc1af561c6); starting postprocess
+[2026-12-30 08:28:52] FINISHED BT02-0030 rep1: dG=-34.91 +- 0.42 frames=36
+[2026-12-30 08:28:52] MD done BT02-0098 rep3 (a0): steps=1000000 197.5913665717314 ns/day T=298.1633832231056 K box=162.02430634073644 nm3
+[2026-12-30 08:29:12] SUBMIT BT02-0070_r1 a0 -> job-3c5e7b8ee150
+[2026-12-30 08:29:12] DONE BT02-0030_r1
+[2026-12-30 08:29:32] JOB completed BT02-0009_r1 (job-4b9566e4f88a); starting postprocess
+[2026-12-30 08:29:33] FINISHED BT02-0098 rep3: dG=-39.6 +- 0.45 frames=36
+[2026-12-30 08:29:33] MD done BT02-0009 rep1 (a0): steps=1000000 189.87379207439946 ns/day T=299.6116440859755 K box=163.09579478363722 nm3
+[2026-12-30 08:29:53] SUBMIT BT02-0070_r2 a0 -> job-b8cc8be416d3
+[2026-12-30 08:29:53] DONE BT02-0098_r3
+[2026-12-30 08:30:13] FINISHED BT02-0009 rep1: dG=-23.05 +- 0.5 frames=36
+[2026-12-30 08:30:33] DONE BT02-0009_r1
+[2026-12-30 08:30:33] STATUS done=3/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:32:33] STATUS done=3/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:34:34] STATUS done=3/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:36:34] STATUS done=3/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:38:34] STATUS done=3/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:40:35] STATUS done=3/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:42:35] STATUS done=3/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:43:05] JOB completed BT02-0098_r1 (job-d0aee69757ee); starting postprocess
+[2026-12-30 08:43:05] JOB completed BT02-0009_r2 (job-13f1a38ada70); starting postprocess
+[2026-12-30 08:43:05] MD done BT02-0098 rep1 (a0): steps=1000000 202.74103719723794 ns/day T=301.8986468123051 K box=161.2347621631677 nm3
+[2026-12-30 08:43:05] MD done BT02-0009 rep2 (a0): steps=1000000 192.87847233890713 ns/day T=301.89917187888557 K box=162.33601767593584 nm3
+[2026-12-30 08:43:25] SUBMIT BT02-0070_r3 a0 -> job-8f753da4a892
+[2026-12-30 08:43:25] SUBMIT BT02-0015_r1 a0 -> job-295a1220b40e
+[2026-12-30 08:43:46] FINISHED BT02-0098 rep1: dG=-27.88 +- 0.34 frames=36
+[2026-12-30 08:43:46] FINISHED BT02-0009 rep2: dG=-23.1 +- 0.42 frames=36
+[2026-12-30 08:44:05] JOB completed BT02-0098_r2 (job-f7951ca79029); starting postprocess
+[2026-12-30 08:44:05] DONE BT02-0098_r1
+[2026-12-30 08:44:05] DONE BT02-0009_r2
+[2026-12-30 08:44:06] MD done BT02-0098 rep2 (a0): steps=1000000 197.75771001555606 ns/day T=297.7519503284184 K box=161.26417256230602 nm3
+[2026-12-30 08:44:26] SUBMIT BT02-0015_r2 a0 -> job-3e21809a88ac
+[2026-12-30 08:44:46] STATUS done=6/60 inflight=8 postproc=1 failed=0
+[2026-12-30 08:44:46] FINISHED BT02-0098 rep2: dG=-28.04 +- 0.65 frames=36
+[2026-12-30 08:45:06] DONE BT02-0098_r2
+[2026-12-30 08:46:46] STATUS done=6/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:48:47] STATUS done=6/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:50:47] STATUS done=6/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:52:57] STATUS done=6/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:54:58] STATUS done=6/60 inflight=8 postproc=0 failed=0
+[2026-12-30 08:56:58] JOB completed BT02-0030_r3 (job-ea66610aac4e); starting postprocess
+[2026-12-30 08:56:58] STATUS done=6/60 inflight=7 postproc=1 failed=0
+[2026-12-30 08:56:59] MD done BT02-0030 rep3 (a0): steps=1000000 208.47636297646736 ns/day T=300.2014669371655 K box=161.9363062135221 nm3
+[2026-12-30 08:57:19] SUBMIT BT02-0015_r3 a0 -> job-7e24e9ed7a68
+[2026-12-30 08:57:39] FINISHED BT02-0030 rep3: dG=-33.98 +- 0.49 frames=36
+[2026-12-30 08:57:59] JOB completed BT02-0030_r2 (job-5e8ae1ded959); starting postprocess
+[2026-12-30 08:57:59] DONE BT02-0030_r3
+[2026-12-30 08:57:59] MD done BT02-0030 rep2 (a0): steps=1000000 204.2294034375561 ns/day T=299.3167092931476 K box=161.5187065964549 nm3
+[2026-12-30 08:58:19] SUBMIT BT02-0080_r1 a0 -> job-3cc5d192c1e4
+[2026-12-30 08:58:19] JOB completed BT02-0009_r3 (job-445c673d837f); starting postprocess
+[2026-12-30 08:58:20] MD done BT02-0009 rep3 (a0): steps=1000000 189.65175137190352 ns/day T=305.4933852980092 K box=162.38644277015445 nm3
+[2026-12-30 08:58:40] FINISHED BT02-0030 rep2: dG=-30.88 +- 0.53 frames=36
+[2026-12-30 08:58:52] SUBMIT BT02-0080_r2 a0 -> job-be995bf4773a
+[2026-12-30 08:58:52] DONE BT02-0030_r2
+[2026-12-30 08:59:00] FINISHED BT02-0009 rep3: dG=-24.82 +- 0.32 frames=36
+[2026-12-30 08:59:12] DONE BT02-0009_r3
+[2026-12-30 08:59:12] STATUS done=9/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:01:13] STATUS done=9/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:03:13] STATUS done=9/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:05:14] STATUS done=9/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:07:14] STATUS done=9/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:09:14] STATUS done=9/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:11:25] JOB completed BT02-0015_r1 (job-295a1220b40e); starting postprocess
+[2026-12-30 09:11:25] STATUS done=9/60 inflight=7 postproc=1 failed=0
+[2026-12-30 09:11:25] MD done BT02-0015 rep1 (a0): steps=1000000 205.66887310394884 ns/day T=297.7758067941974 K box=161.10019621093753 nm3
+[2026-12-30 09:11:45] SUBMIT BT02-0080_r3 a0 -> job-c0a664187f53
+[2026-12-30 09:12:05] FINISHED BT02-0015 rep1: dG=-28.58 +- 0.44 frames=36
+[2026-12-30 09:12:25] DONE BT02-0015_r1
+[2026-12-30 09:12:45] JOB completed BT02-0070_r1 (job-3c5e7b8ee150); starting postprocess
+[2026-12-30 09:12:46] MD done BT02-0070 rep1 (a0): steps=1000000 198.0709156709272 ns/day T=298.815549469441 K box=161.0077919214639 nm3
+[2026-12-30 09:13:19] SUBMIT BT02-0075_r1 a0 -> job-f2b057eac3a9
+[2026-12-30 09:13:19] JOB completed BT02-0080_r2 (job-be995bf4773a); starting postprocess
+[2026-12-30 09:13:19] MD done BT02-0080 rep2 (a0): steps=1000000 198.81362138008458 ns/day T=299.43674805829744 K box=162.42726207405104 nm3
+[2026-12-30 09:13:27] FINISHED BT02-0070 rep1: dG=-31.11 +- 0.38 frames=36
+[2026-12-30 09:13:39] SUBMIT BT02-0075_r2 a0 -> job-05986781f82c
+[2026-12-30 09:13:40] DONE BT02-0070_r1
+[2026-12-30 09:13:40] STATUS done=11/60 inflight=8 postproc=1 failed=0
+[2026-12-30 09:14:00] FINISHED BT02-0080 rep2: dG=-30.0 +- 0.45 frames=36
+[2026-12-30 09:14:20] DONE BT02-0080_r2
+[2026-12-30 09:15:40] STATUS done=12/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:17:40] STATUS done=12/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:19:41] STATUS done=12/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:21:51] STATUS done=12/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:23:51] STATUS done=12/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:25:12] JOB completed BT02-0070_r3 (job-8f753da4a892); starting postprocess
+[2026-12-30 09:25:12] MD done BT02-0070 rep3 (a0): steps=1000000 200.3961656557914 ns/day T=297.77365900936303 K box=160.78436232488048 nm3
+[2026-12-30 09:25:32] SUBMIT BT02-0075_r3 a0 -> job-8d400a7cb4e1
+[2026-12-30 09:25:52] STATUS done=12/60 inflight=8 postproc=1 failed=0
+[2026-12-30 09:25:53] FINISHED BT02-0070 rep3: dG=-29.33 +- 0.67 frames=36
+[2026-12-30 09:26:12] DONE BT02-0070_r3
+[2026-12-30 09:26:58] JOB completed BT02-0070_r2 (job-b8cc8be416d3); starting postprocess
+[2026-12-30 09:26:59] MD done BT02-0070 rep2 (a0): steps=1000000 203.3536520388745 ns/day T=299.0163977219357 K box=161.7874509266196 nm3
+[2026-12-30 09:27:19] SUBMIT BT02-0078_r1 a0 -> job-b7fea338f9e7
+[2026-12-30 09:27:19] JOB completed BT02-0080_r3 (job-c0a664187f53); starting postprocess
+[2026-12-30 09:27:19] MD done BT02-0080 rep3 (a0): steps=1000000 204.52984483205574 ns/day T=301.0700250568027 K box=162.9581539990477 nm3
+[2026-12-30 09:27:40] FINISHED BT02-0070 rep2: dG=-32.62 +- 0.33 frames=36
+[2026-12-30 09:27:52] SUBMIT BT02-0078_r2 a0 -> job-1f5582566073
+[2026-12-30 09:27:53] JOB completed BT02-0075_r1 (job-f2b057eac3a9); starting postprocess
+[2026-12-30 09:27:53] DONE BT02-0070_r2
+[2026-12-30 09:27:53] STATUS done=14/60 inflight=7 postproc=2 failed=0
+[2026-12-30 09:27:53] MD done BT02-0075 rep1 (a0): steps=1000000 198.52057747727704 ns/day T=297.6044814618426 K box=161.03207532633039 nm3
+[2026-12-30 09:28:00] FINISHED BT02-0080 rep3: dG=-28.64 +- 0.5 frames=36
+[2026-12-30 09:28:13] SUBMIT BT02-0078_r3 a0 -> job-0e2d31850136
+[2026-12-30 09:28:13] DONE BT02-0080_r3
+[2026-12-30 09:28:33] FINISHED BT02-0075 rep1: dG=-30.34 +- 0.41 frames=36
+[2026-12-30 09:28:53] DONE BT02-0075_r1
+[2026-12-30 09:29:53] STATUS done=16/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:31:54] STATUS done=16/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:33:54] STATUS done=16/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:35:55] STATUS done=16/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:37:55] STATUS done=16/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:39:00] JOB completed BT02-0015_r2 (job-3e21809a88ac); starting postprocess
+[2026-12-30 09:39:01] MD done BT02-0015 rep2 (a0): steps=1000000 210.61632561137503 ns/day T=301.09422336630627 K box=161.34312849443717 nm3
+[2026-12-30 09:39:20] SUBMIT BT02-0034_r1 a0 -> job-6c938e0c0106
+[2026-12-30 09:39:41] FINISHED BT02-0015 rep2: dG=-28.82 +- 0.35 frames=36
+[2026-12-30 09:40:01] DONE BT02-0015_r2
+[2026-12-30 09:40:01] STATUS done=17/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:41:21] JOB completed BT02-0015_r3 (job-7e24e9ed7a68); starting postprocess
+[2026-12-30 09:41:21] MD done BT02-0015 rep3 (a0): steps=1000000 201.37907663030558 ns/day T=299.8015240237714 K box=161.62577906851655 nm3
+[2026-12-30 09:41:41] SUBMIT BT02-0034_r2 a0 -> job-9001d4da6f34
+[2026-12-30 09:42:01] JOB completed BT02-0075_r2 (job-05986781f82c); starting postprocess
+[2026-12-30 09:42:01] STATUS done=18/60 inflight=7 postproc=2 failed=0
+[2026-12-30 09:42:01] FINISHED BT02-0015 rep3: dG=-28.79 +- 0.35 frames=36
+[2026-12-30 09:42:02] MD done BT02-0075 rep2 (a0): steps=1000000 203.2075635694207 ns/day T=301.185778523542 K box=161.34989586989414 nm3
+[2026-12-30 09:42:35] SUBMIT BT02-0034_r3 a0 -> job-db56cb93ae32
+[2026-12-30 09:42:36] JOB completed BT02-0078_r2 (job-1f5582566073); starting postprocess
+[2026-12-30 09:42:36] DONE BT02-0015_r3
+[2026-12-30 09:42:36] MD done BT02-0078 rep2 (a0): steps=1000000 198.80165295476752 ns/day T=300.95220854385866 K box=162.07437233750628 nm3
+[2026-12-30 09:42:42] FINISHED BT02-0075 rep2: dG=-27.38 +- 0.47 frames=36
+[2026-12-30 09:42:56] SUBMIT BT02-0137_r1 a0 -> job-0aa9e4787d34
+[2026-12-30 09:42:56] DONE BT02-0075_r2
+[2026-12-30 09:43:16] FINISHED BT02-0078 rep2: dG=-26.91 +- 0.51 frames=36
+[2026-12-30 09:43:36] DONE BT02-0078_r2
+[2026-12-30 09:44:16] STATUS done=20/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:46:16] STATUS done=20/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:48:17] STATUS done=20/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:50:17] STATUS done=20/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:52:18] STATUS done=20/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:53:18] JOB completed BT02-0080_r1 (job-3cc5d192c1e4); starting postprocess
+[2026-12-30 09:53:18] MD done BT02-0080 rep1 (a0): steps=1000000 201.4956473203572 ns/day T=300.62578243278756 K box=163.17580455802533 nm3
+[2026-12-30 09:53:38] SUBMIT BT02-0137_r2 a0 -> job-cd8b56d6f23e
+[2026-12-30 09:53:59] FINISHED BT02-0080 rep1: dG=-31.64 +- 0.44 frames=36
+[2026-12-30 09:54:19] DONE BT02-0080_r1
+[2026-12-30 09:54:19] STATUS done=21/60 inflight=8 postproc=0 failed=0
+[2026-12-30 09:56:29] JOB completed BT02-0078_r3 (job-0e2d31850136); starting postprocess
+[2026-12-30 09:56:29] STATUS done=21/60 inflight=7 postproc=1 failed=0
+[2026-12-30 09:56:30] MD done BT02-0078 rep3 (a0): steps=1000000 198.86644416300163 ns/day T=301.1377414953945 K box=161.29642980517778 nm3
+[2026-12-30 09:56:50] SUBMIT BT02-0137_r3 a0 -> job-c42d1494907e
+[2026-12-30 09:56:50] JOB completed BT02-0034_r2 (job-9001d4da6f34); starting postprocess
+[2026-12-30 09:56:50] MD done BT02-0034 rep2 (a0): steps=1000000 197.80384226046718 ns/day T=301.31814472860407 K box=161.3923603902397 nm3
+[2026-12-30 09:57:10] FINISHED BT02-0078 rep3: dG=-28.1 +- 0.39 frames=36
+[2026-12-30 09:57:18] SUBMIT BT02-0087_r1 a0 -> job-ff436cf95a1c
+[2026-12-30 09:57:18] JOB completed BT02-0034_r3 (job-db56cb93ae32); starting postprocess
+[2026-12-30 09:57:18] DONE BT02-0078_r3
+[2026-12-30 09:57:19] MD done BT02-0034 rep3 (a0): steps=1000000 197.64028942176589 ns/day T=299.44225425881285 K box=162.52558280876968 nm3
+[2026-12-30 09:57:31] FINISHED BT02-0034 rep2: dG=-36.01 +- 0.51 frames=36
+[2026-12-30 09:57:39] SUBMIT BT02-0087_r2 a0 -> job-4df21f85da57
+[2026-12-30 09:57:39] DONE BT02-0034_r2
+[2026-12-30 09:58:00] FINISHED BT02-0034 rep3: dG=-35.26 +- 0.45 frames=36
+[2026-12-30 09:58:19] DONE BT02-0034_r3
+[2026-12-30 09:58:39] STATUS done=24/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:00:39] STATUS done=24/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:02:40] STATUS done=24/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:04:40] STATUS done=24/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:06:41] STATUS done=24/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:07:41] JOB completed BT02-0075_r3 (job-8d400a7cb4e1); starting postprocess
+[2026-12-30 10:07:41] MD done BT02-0075 rep3 (a0): steps=1000000 201.48342931458532 ns/day T=300.9389285320757 K box=160.91749388238168 nm3
+[2026-12-30 10:08:01] SUBMIT BT02-0087_r3 a0 -> job-0af223482292
+[2026-12-30 10:08:22] FINISHED BT02-0075 rep3: dG=-26.76 +- 0.43 frames=36
+[2026-12-30 10:08:41] DONE BT02-0075_r3
+[2026-12-30 10:08:41] STATUS done=25/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:10:42] STATUS done=25/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:11:02] JOB completed BT02-0034_r1 (job-6c938e0c0106); starting postprocess
+[2026-12-30 10:11:02] MD done BT02-0034 rep1 (a0): steps=1000000 198.6253176366584 ns/day T=299.31825159557195 K box=161.6055347929093 nm3
+[2026-12-30 10:11:36] SUBMIT BT02-0103_r1 a0 -> job-3a48cf232847
+[2026-12-30 10:11:36] JOB completed BT02-0087_r1 (job-ff436cf95a1c); starting postprocess
+[2026-12-30 10:11:36] MD done BT02-0087 rep1 (a0): steps=1000000 201.16586774123644 ns/day T=302.7071121340958 K box=161.34430720609342 nm3
+[2026-12-30 10:11:43] FINISHED BT02-0034 rep1: dG=-37.21 +- 0.36 frames=36
+[2026-12-30 10:11:56] SUBMIT BT02-0103_r2 a0 -> job-6195116d9174
+[2026-12-30 10:11:56] DONE BT02-0034_r1
+[2026-12-30 10:12:17] FINISHED BT02-0087 rep1: dG=-26.48 +- 0.45 frames=36
+[2026-12-30 10:12:36] DONE BT02-0087_r1
+[2026-12-30 10:12:56] STATUS done=27/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:14:57] STATUS done=27/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:16:57] STATUS done=27/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:18:57] STATUS done=27/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:20:58] STATUS done=27/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:21:58] JOB completed BT02-0078_r1 (job-b7fea338f9e7); starting postprocess
+[2026-12-30 10:21:59] MD done BT02-0078 rep1 (a0): steps=1000000 201.68552519958504 ns/day T=302.40773912605846 K box=161.65475735271346 nm3
+[2026-12-30 10:22:18] SUBMIT BT02-0103_r3 a0 -> job-d27a521e7624
+[2026-12-30 10:22:39] FINISHED BT02-0078 rep1: dG=-29.01 +- 0.43 frames=36
+[2026-12-30 10:22:59] DONE BT02-0078_r1
+[2026-12-30 10:22:59] STATUS done=28/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:24:59] JOB completed BT02-0137_r1 (job-0aa9e4787d34); starting postprocess
+[2026-12-30 10:24:59] STATUS done=28/60 inflight=7 postproc=1 failed=0
+[2026-12-30 10:24:59] MD done BT02-0137 rep1 (a0): steps=1000000 203.7187695301087 ns/day T=303.5275789037793 K box=160.758590398956 nm3
+[2026-12-30 10:25:19] SUBMIT BT02-0100_r1 a0 -> job-f745785f666b
+[2026-12-30 10:25:40] FINISHED BT02-0137 rep1: dG=-25.34 +- 0.46 frames=36
+[2026-12-30 10:25:44] JOB completed BT02-0087_r2 (job-4df21f85da57); starting postprocess
+[2026-12-30 10:25:44] DONE BT02-0137_r1
+[2026-12-30 10:25:45] MD done BT02-0087 rep2 (a0): steps=1000000 205.21644672926388 ns/day T=295.4616811677076 K box=160.50618036235917 nm3
+[2026-12-30 10:26:04] SUBMIT BT02-0100_r2 a0 -> job-51ac8de0fefd
+[2026-12-30 10:26:05] JOB completed BT02-0103_r1 (job-3a48cf232847); starting postprocess
+[2026-12-30 10:26:05] MD done BT02-0103 rep1 (a0): steps=1000000 200.51670620615104 ns/day T=301.8732313781584 K box=161.75272572299082 nm3
+[2026-12-30 10:26:25] SUBMIT BT02-0100_r3 a0 -> job-b3de74a2af79
+[2026-12-30 10:26:26] FINISHED BT02-0087 rep2: dG=-26.13 +- 0.42 frames=36
+[2026-12-30 10:26:45] DONE BT02-0087_r2
+[2026-12-30 10:26:46] FINISHED BT02-0103 rep1: dG=-38.47 +- 0.5 frames=36
+[2026-12-30 10:27:05] DONE BT02-0103_r1
+[2026-12-30 10:27:05] STATUS done=31/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:29:05] STATUS done=31/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:31:06] STATUS done=31/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:33:06] STATUS done=31/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:35:07] STATUS done=31/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:35:47] JOB completed BT02-0137_r2 (job-cd8b56d6f23e); starting postprocess
+[2026-12-30 10:35:47] MD done BT02-0137 rep2 (a0): steps=1000000 207.49909367159108 ns/day T=304.35821915239904 K box=162.21137497216716 nm3
+[2026-12-30 10:36:07] SUBMIT BT02-0104_r1 a0 -> job-bcbc392fc228
+[2026-12-30 10:36:28] FINISHED BT02-0137 rep2: dG=-26.49 +- 0.31 frames=36
+[2026-12-30 10:36:47] DONE BT02-0137_r2
+[2026-12-30 10:37:07] STATUS done=32/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:39:08] JOB completed BT02-0137_r3 (job-c42d1494907e); starting postprocess
+[2026-12-30 10:39:08] STATUS done=32/60 inflight=7 postproc=1 failed=0
+[2026-12-30 10:39:08] MD done BT02-0137 rep3 (a0): steps=1000000 206.19947781819747 ns/day T=302.1922477863515 K box=161.1832048889676 nm3
+[2026-12-30 10:39:28] SUBMIT BT02-0104_r2 a0 -> job-2b46338e5ff8
+[2026-12-30 10:39:49] FINISHED BT02-0137 rep3: dG=-25.68 +- 0.48 frames=36
+[2026-12-30 10:40:08] JOB completed BT02-0103_r3 (job-d27a521e7624); starting postprocess
+[2026-12-30 10:40:08] DONE BT02-0137_r3
+[2026-12-30 10:40:09] MD done BT02-0103 rep3 (a0): steps=1000000 200.34200403355985 ns/day T=299.09965017518607 K box=161.93814987987312 nm3
+[2026-12-30 10:40:29] SUBMIT BT02-0104_r3 a0 -> job-76c60cd5709e
+[2026-12-30 10:40:29] JOB completed BT02-0100_r1 (job-f745785f666b); starting postprocess
+[2026-12-30 10:40:29] MD done BT02-0100 rep1 (a0): steps=1000000 199.5503104741169 ns/day T=301.4128562884983 K box=161.87106308425663 nm3
+[2026-12-30 10:40:50] FINISHED BT02-0103 rep3: dG=-30.09 +- 0.39 frames=36
+[2026-12-30 10:41:03] SUBMIT BT02-0003_r1 a0 -> job-7937575644ad
+[2026-12-30 10:41:03] DONE BT02-0103_r3
+[2026-12-30 10:41:10] FINISHED BT02-0100 rep1: dG=-25.37 +- 0.42 frames=36
+[2026-12-30 10:41:23] DONE BT02-0100_r1
+[2026-12-30 10:41:23] STATUS done=35/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:43:23] STATUS done=35/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:45:24] STATUS done=35/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:47:24] STATUS done=35/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:49:25] STATUS done=35/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:49:57] JOB completed BT02-0087_r3 (job-0af223482292); starting postprocess
+[2026-12-30 10:49:57] MD done BT02-0087 rep3 (a0): steps=1000000 203.09016908683057 ns/day T=293.78926604788074 K box=161.40385453345144 nm3
+[2026-12-30 10:50:17] SUBMIT BT02-0003_r2 a0 -> job-b42e4b8a2631
+[2026-12-30 10:50:38] FINISHED BT02-0087 rep3: dG=-19.76 +- 0.46 frames=36
+[2026-12-30 10:50:57] DONE BT02-0087_r3
+[2026-12-30 10:51:37] STATUS done=36/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:53:39] STATUS done=36/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:54:29] JOB completed BT02-0100_r3 (job-b3de74a2af79); starting postprocess
+[2026-12-30 10:54:36] MD done BT02-0100 rep3 (a0): steps=1000000 204.28704453113244 ns/day T=302.8592676987788 K box=160.9993821658901 nm3
+[2026-12-30 10:54:50] SUBMIT BT02-0003_r3 a0 -> job-5ba6962de5c0
+[2026-12-30 10:54:50] JOB completed BT02-0100_r2 (job-51ac8de0fefd); starting postprocess
+[2026-12-30 10:54:50] MD done BT02-0100 rep2 (a0): steps=1000000 198.91610818700457 ns/day T=298.8395844703766 K box=162.36938034935974 nm3
+[2026-12-30 10:55:10] SUBMIT BT02-0082_r1 a0 -> job-a8ac40b8d65d
+[2026-12-30 10:55:17] FINISHED BT02-0100 rep3: dG=-24.29 +- 0.42 frames=36
+[2026-12-30 10:55:30] JOB completed BT02-0003_r1 (job-7937575644ad); starting postprocess
+[2026-12-30 10:55:30] DONE BT02-0100_r3
+[2026-12-30 10:55:31] MD done BT02-0003 rep1 (a0): steps=1000000 200.2837687052925 ns/day T=296.5298247225671 K box=161.08833449028646 nm3
+[2026-12-30 10:55:31] FINISHED BT02-0100 rep2: dG=-27.12 +- 0.47 frames=36
+[2026-12-30 10:55:51] SUBMIT BT02-0082_r2 a0 -> job-39fa8dd3994a
+[2026-12-30 10:55:51] DONE BT02-0100_r2
+[2026-12-30 10:55:51] STATUS done=38/60 inflight=8 postproc=1 failed=0
+[2026-12-30 10:56:12] FINISHED BT02-0003 rep1: dG=-29.79 +- 0.52 frames=36
+[2026-12-30 10:56:31] DONE BT02-0003_r1
+[2026-12-30 10:57:51] STATUS done=39/60 inflight=8 postproc=0 failed=0
+[2026-12-30 10:59:51] STATUS done=39/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:01:52] STATUS done=39/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:03:52] STATUS done=39/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:04:12] JOB completed BT02-0103_r2 (job-6195116d9174); starting postprocess
+[2026-12-30 11:04:13] MD done BT02-0103 rep2 (a0): steps=1000000 202.80064406935986 ns/day T=301.1857469041379 K box=160.73746544877423 nm3
+[2026-12-30 11:04:33] SUBMIT BT02-0082_r3 a0 -> job-f502dd8167de
+[2026-12-30 11:04:54] FINISHED BT02-0103 rep2: dG=-31.64 +- 0.46 frames=36
+[2026-12-30 11:05:13] DONE BT02-0103_r2
+[2026-12-30 11:05:53] STATUS done=40/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:07:53] STATUS done=40/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:08:54] JOB completed BT02-0104_r1 (job-bcbc392fc228); starting postprocess
+[2026-12-30 11:08:54] MD done BT02-0104 rep1 (a0): steps=1000000 199.93953118912978 ns/day T=299.6017158907642 K box=161.15838986992915 nm3
+[2026-12-30 11:09:21] SUBMIT BT02-0090_r1 a0 -> job-92adca564cd3
+[2026-12-30 11:09:21] JOB completed BT02-0104_r3 (job-76c60cd5709e); starting postprocess
+[2026-12-30 11:09:21] MD done BT02-0104 rep3 (a0): steps=1000000 194.08561714030236 ns/day T=303.90320336709175 K box=160.87259946601537 nm3
+[2026-12-30 11:09:35] FINISHED BT02-0104 rep1: dG=-39.82 +- 0.49 frames=36
+[2026-12-30 11:09:41] SUBMIT BT02-0090_r2 a0 -> job-da697ae08f42
+[2026-12-30 11:09:41] DONE BT02-0104_r1
+[2026-12-30 11:10:01] STATUS done=41/60 inflight=8 postproc=1 failed=0
+[2026-12-30 11:10:03] FINISHED BT02-0104 rep3: dG=-47.91 +- 0.7 frames=36
+[2026-12-30 11:10:21] DONE BT02-0104_r3
+[2026-12-30 11:12:32] STATUS done=42/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:14:32] STATUS done=42/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:16:32] STATUS done=42/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:18:13] JOB completed BT02-0003_r2 (job-b42e4b8a2631); starting postprocess
+[2026-12-30 11:18:13] MD done BT02-0003 rep2 (a0): steps=1000000 204.02978691853596 ns/day T=304.0137978162355 K box=161.5052457806634 nm3
+[2026-12-30 11:18:33] SUBMIT BT02-0090_r3 a0 -> job-f30ae191dfd2
+[2026-12-30 11:18:33] STATUS done=42/60 inflight=8 postproc=1 failed=0
+[2026-12-30 11:18:54] FINISHED BT02-0003 rep2: dG=-34.4 +- 0.58 frames=36
+[2026-12-30 11:19:13] DONE BT02-0003_r2
+[2026-12-30 11:20:34] STATUS done=43/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:22:34] STATUS done=43/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:22:54] JOB completed BT02-0104_r2 (job-2b46338e5ff8); starting postprocess
+[2026-12-30 11:22:54] MD done BT02-0104 rep2 (a0): steps=1000000 204.71088151700138 ns/day T=298.99229899102687 K box=160.89576352666296 nm3
+[2026-12-30 11:23:23] SUBMIT BT02-0073_r1 a0 -> job-75daf558a0e6
+[2026-12-30 11:23:36] FINISHED BT02-0104 rep2: dG=-42.17 +- 0.67 frames=36
+[2026-12-30 11:23:43] DONE BT02-0104_r2
+[2026-12-30 11:24:11] JOB completed BT02-0082_r2 (job-39fa8dd3994a); starting postprocess
+[2026-12-30 11:24:11] MD done BT02-0082 rep2 (a0): steps=1000000 195.22907106459135 ns/day T=299.7656953487527 K box=161.88870873237985 nm3
+[2026-12-30 11:24:31] SUBMIT BT02-0073_r2 a0 -> job-362a2e99b5b4
+[2026-12-30 11:24:52] STATUS done=45/60 inflight=8 postproc=1 failed=0
+[2026-12-30 11:24:52] FINISHED BT02-0082 rep2: dG=-28.61 +- 0.72 frames=36
+[2026-12-30 11:25:12] DONE BT02-0082_r2
+[2026-12-30 11:26:52] STATUS done=45/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:28:52] STATUS done=45/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:30:53] STATUS done=45/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:31:53] JOB completed BT02-0003_r3 (job-5ba6962de5c0); starting postprocess
+[2026-12-30 11:31:53] MD done BT02-0003 rep3 (a0): steps=1000000 208.69111455021817 ns/day T=297.63657427855867 K box=162.4715748300852 nm3
+[2026-12-30 11:32:21] SUBMIT BT02-0073_r3 a0 -> job-ec760899c6cb
+[2026-12-30 11:32:34] FINISHED BT02-0003 rep3: dG=-28.66 +- 0.49 frames=36
+[2026-12-30 11:32:41] DONE BT02-0003_r3
+[2026-12-30 11:33:01] STATUS done=46/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:35:02] STATUS done=46/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:37:02] STATUS done=46/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:37:22] JOB completed BT02-0082_r1 (job-a8ac40b8d65d); starting postprocess
+[2026-12-30 11:37:23] MD done BT02-0082 rep1 (a0): steps=1000000 201.26929441550678 ns/day T=301.1877920957981 K box=161.55250332172938 nm3
+[2026-12-30 11:37:43] SUBMIT BT02-0010_r1 a0 -> job-a45a3c0bd7d4
+[2026-12-30 11:37:43] JOB completed BT02-0073_r1 (job-75daf558a0e6); starting postprocess
+[2026-12-30 11:37:43] MD done BT02-0073 rep1 (a0): steps=1000000 202.95422937607094 ns/day T=297.0197425412603 K box=160.80418921570114 nm3
+[2026-12-30 11:38:03] SUBMIT BT02-0010_r2 a0 -> job-d2fd79b875ff
+[2026-12-30 11:38:04] FINISHED BT02-0082 rep1: dG=-28.46 +- 0.33 frames=36
+[2026-12-30 11:38:23] DONE BT02-0082_r1
+[2026-12-30 11:38:24] FINISHED BT02-0073 rep1: dG=-32.01 +- 0.42 frames=36
+[2026-12-30 11:38:43] DONE BT02-0073_r1
+[2026-12-30 11:39:03] JOB completed BT02-0090_r1 (job-92adca564cd3); starting postprocess
+[2026-12-30 11:39:03] STATUS done=48/60 inflight=7 postproc=1 failed=0
+[2026-12-30 11:39:04] MD done BT02-0090 rep1 (a0): steps=1000000 193.6963607752925 ns/day T=300.3237667449742 K box=161.31615036571984 nm3
+[2026-12-30 11:39:24] SUBMIT BT02-0010_r3 a0 -> job-dc9fac8c9754
+[2026-12-30 11:39:44] FINISHED BT02-0090 rep1: dG=-30.56 +- 0.42 frames=36
+[2026-12-30 11:40:04] DONE BT02-0090_r1
+[2026-12-30 11:41:04] STATUS done=49/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:43:04] STATUS done=49/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:45:05] STATUS done=49/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:46:25] JOB completed BT02-0073_r3 (job-ec760899c6cb); starting postprocess
+[2026-12-30 11:46:26] MD done BT02-0073 rep3 (a0): steps=1000000 206.43265092382848 ns/day T=298.58155648361094 K box=161.45877417732646 nm3
+[2026-12-30 11:46:45] SUBMIT BT02-0066_r1 a0 -> job-5c9f647dac7c
+[2026-12-30 11:47:06] STATUS done=50/60 inflight=8 postproc=1 failed=0
+[2026-12-30 11:47:06] FINISHED BT02-0073 rep3: dG=-30.48 +- 0.49 frames=36
+[2026-12-30 11:47:26] DONE BT02-0073_r3
+[2026-12-30 11:49:06] STATUS done=50/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:51:06] STATUS done=50/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:51:30] JOB completed BT02-0082_r3 (job-f502dd8167de); starting postprocess
+[2026-12-30 11:51:30] JOB completed BT02-0073_r2 (job-362a2e99b5b4); starting postprocess
+[2026-12-30 11:51:30] MD done BT02-0073 rep2 (a0): steps=1000000 205.17200565240356 ns/day T=299.2634138788127 K box=161.40271381532858 nm3
+[2026-12-30 11:51:30] MD done BT02-0082 rep3 (a0): steps=1000000 202.60547857800037 ns/day T=297.6509536769142 K box=161.92851435278112 nm3
+[2026-12-30 11:52:04] SUBMIT BT02-0066_r2 a0 -> job-be8958ceb854
+[2026-12-30 11:52:04] SUBMIT BT02-0066_r3 a0 -> job-c8d9d7896e7b
+[2026-12-30 11:52:11] FINISHED BT02-0082 rep3: dG=-31.51 +- 0.39 frames=36
+[2026-12-30 11:52:12] FINISHED BT02-0073 rep2: dG=-32.44 +- 0.62 frames=36
+[2026-12-30 11:52:24] DONE BT02-0082_r3
+[2026-12-30 11:52:24] DONE BT02-0073_r2
+[2026-12-30 11:53:24] STATUS done=52/60 inflight=8 postproc=0 failed=0
+[2026-12-30 11:53:44] JOB completed BT02-0090_r2 (job-da697ae08f42); starting postprocess
+[2026-12-30 11:53:45] MD done BT02-0090 rep2 (a0): steps=1000000 194.97140002286258 ns/day T=298.9567529342657 K box=162.09972892365397 nm3
+[2026-12-30 11:54:25] FINISHED BT02-0090 rep2: dG=-37.26 +- 0.45 frames=36
+[2026-12-30 11:54:44] DONE BT02-0090_r2
+[2026-12-30 11:55:25] STATUS done=53/60 inflight=7 postproc=0 failed=0
+[2026-12-30 11:57:25] STATUS done=53/60 inflight=7 postproc=0 failed=0
+[2026-12-30 11:59:25] STATUS done=53/60 inflight=7 postproc=0 failed=0
+[2026-12-30 12:01:06] JOB completed BT02-0010_r2 (job-d2fd79b875ff); starting postprocess
+[2026-12-30 12:01:06] MD done BT02-0010 rep2 (a0): steps=1000000 197.41825596956795 ns/day T=299.3284046474275 K box=161.55877142695752 nm3
+[2026-12-30 12:01:26] STATUS done=53/60 inflight=6 postproc=1 failed=0
+[2026-12-30 12:01:47] FINISHED BT02-0010 rep2: dG=-33.37 +- 0.36 frames=36
+[2026-12-30 12:02:06] DONE BT02-0010_r2
+[2026-12-30 12:03:26] STATUS done=54/60 inflight=6 postproc=0 failed=0
+[2026-12-30 12:05:26] STATUS done=54/60 inflight=6 postproc=0 failed=0
+[2026-12-30 12:06:07] JOB completed BT02-0010_r3 (job-dc9fac8c9754); starting postprocess
+[2026-12-30 12:06:07] MD done BT02-0010 rep3 (a0): steps=1000000 195.47598887062003 ns/day T=300.6568957838996 K box=161.95152588923722 nm3
+[2026-12-30 12:06:27] JOB completed BT02-0066_r2 (job-be8958ceb854); starting postprocess
+[2026-12-30 12:06:27] MD done BT02-0066 rep2 (a0): steps=1000000 200.32960967172494 ns/day T=302.7179417930918 K box=161.6975240038337 nm3
+[2026-12-30 12:06:48] FINISHED BT02-0010 rep3: dG=-33.66 +- 0.31 frames=36
+[2026-12-30 12:07:07] DONE BT02-0010_r3
+[2026-12-30 12:07:08] FINISHED BT02-0066 rep2: dG=-37.25 +- 0.38 frames=36
+[2026-12-30 12:07:27] DONE BT02-0066_r2
+[2026-12-30 12:07:27] STATUS done=56/60 inflight=4 postproc=0 failed=0
+[2026-12-30 12:07:58] JOB completed BT02-0090_r3 (job-f30ae191dfd2); starting postprocess
+[2026-12-30 12:07:59] MD done BT02-0090 rep3 (a0): steps=1000000 204.08957956891945 ns/day T=301.40422475290393 K box=161.1530829118696 nm3
+[2026-12-30 12:08:39] FINISHED BT02-0090 rep3: dG=-31.04 +- 0.5 frames=36
+[2026-12-30 12:08:58] DONE BT02-0090_r3
+[2026-12-30 12:09:38] STATUS done=57/60 inflight=3 postproc=0 failed=0
+[2026-12-30 12:11:39] STATUS done=57/60 inflight=3 postproc=0 failed=0
+[2026-12-30 12:13:39] STATUS done=57/60 inflight=3 postproc=0 failed=0
+[2026-12-30 12:14:59] JOB completed BT02-0066_r1 (job-5c9f647dac7c); starting postprocess
+[2026-12-30 12:14:59] MD done BT02-0066 rep1 (a0): steps=1000000 204.51025164726036 ns/day T=303.5924066547518 K box=161.2693118590729 nm3
+[2026-12-30 12:15:39] STATUS done=57/60 inflight=2 postproc=1 failed=0
+[2026-12-30 12:15:41] FINISHED BT02-0066 rep1: dG=-33.06 +- 0.5 frames=36
+[2026-12-30 12:15:59] DONE BT02-0066_r1
+[2026-12-30 12:17:39] STATUS done=58/60 inflight=2 postproc=0 failed=0
+[2026-12-30 12:19:40] STATUS done=58/60 inflight=2 postproc=0 failed=0
+[2026-12-30 12:21:40] STATUS done=58/60 inflight=2 postproc=0 failed=0
+[2026-12-30 12:22:45] JOB completed BT02-0010_r1 (job-a45a3c0bd7d4); starting postprocess
+[2026-12-30 12:22:45] MD done BT02-0010 rep1 (a0): steps=1000000 194.7848549835685 ns/day T=302.49180594656 K box=161.04284044477595 nm3
+[2026-12-30 12:23:26] FINISHED BT02-0010 rep1: dG=-34.0 +- 0.34 frames=36
+[2026-12-30 12:23:45] DONE BT02-0010_r1
+[2026-12-30 12:23:45] STATUS done=59/60 inflight=1 postproc=0 failed=0
+[2026-12-30 12:25:45] STATUS done=59/60 inflight=1 postproc=0 failed=0
+[2026-12-30 12:27:46] STATUS done=59/60 inflight=1 postproc=0 failed=0
+[2026-12-30 12:29:46] STATUS done=59/60 inflight=1 postproc=0 failed=0
+[2026-12-30 12:31:46] STATUS done=59/60 inflight=1 postproc=0 failed=0
+[2026-12-30 12:33:46] STATUS done=59/60 inflight=1 postproc=0 failed=0
+[2026-12-30 12:35:46] STATUS done=59/60 inflight=1 postproc=0 failed=0
+[2026-12-30 12:37:06] JOB completed BT02-0066_r3 (job-c8d9d7896e7b); starting postprocess
+[2026-12-30 12:37:07] MD done BT02-0066 rep3 (a0): steps=1000000 201.2692904742316 ns/day T=299.1852846741615 K box=161.9016587158705 nm3
+[2026-12-30 12:37:46] STATUS done=59/60 inflight=0 postproc=1 failed=0
+[2026-12-30 12:37:48] FINISHED BT02-0066 rep3: dG=-35.45 +- 0.43 frames=36
+[2026-12-30 12:38:06] DONE BT02-0066_r3
+[2026-12-30 12:38:26] All tasks processed: done=60/60 failed=0
+Wrote ranking: /data/p38_work/runs/BT02/ranking.csv
+
+--- Pooled MM-GBSA ranking (more negative = stronger) ---
+  BT02-0034: dG = -36.16 +/- +0.57 kcal/mol over 3 replicates
+  BT02-0066: dG = -35.25 +/- +1.21 kcal/mol over 3 replicates
+  BT02-0010: dG = -33.68 +/- +0.18 kcal/mol over 3 replicates
+  BT02-0030: dG = -33.26 +/- +1.22 kcal/mol over 3 replicates
+  BT02-0073: dG = -31.64 +/- +0.59 kcal/mol over 3 replicates
+  BT02-0070: dG = -31.02 +/- +0.95 kcal/mol over 3 replicates
+  BT02-0080: dG = -30.09 +/- +0.87 kcal/mol over 3 replicates
+  BT02-0082: dG = -29.53 +/- +0.99 kcal/mol over 3 replicates
+  BT02-0015: dG = -28.73 +/- +0.08 kcal/mol over 3 replicates
+  BT02-0075: dG = -28.16 +/- +1.10 kcal/mol over 3 replicates
+  BT02-0078: dG = -28.01 +/- +0.61 kcal/mol over 3 replicates
+  BT02-0137: dG = -25.84 +/- +0.34 kcal/mol over 3 replicates
+  BT02-0100: dG = -25.59 +/- +0.82 kcal/mol over 3 replicates
+  BT02-0009: dG = -23.66 +/- +0.58 kcal/mol over 3 replicates
+  BT02-0104: dG = -43.30 +/- +2.40 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+  BT02-0103: dG = -33.40 +/- +2.57 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+  BT02-0090: dG = -32.95 +/- +2.16 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+  BT02-0098: dG = -31.84 +/- +3.88 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+  BT02-0003: dG = -30.95 +/- +1.76 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+  BT02-0087: dG = -24.12 +/- +2.18 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+
+6 compound(s) held back: replicate spread exceeds 5.0 kcal/mol. Extend MD or add replicates before ranking them; see references/validation.md.
+[2026-12-30 12:38:27] pool_replicates rc=0
+Wrote ranking: /data/p38_work/runs/BT02/ranking.csv
+
+--- Pooled MM-GBSA ranking (more negative = stronger) ---
+  BT02-0034: dG = -36.16 +/- +0.57 kcal/mol over 3 replicates
+  BT02-0066: dG = -35.25 +/- +1.21 kcal/mol over 3 replicates
+  BT02-0010: dG = -33.68 +/- +0.18 kcal/mol over 3 replicates
+  BT02-0030: dG = -33.26 +/- +1.22 kcal/mol over 3 replicates
+  BT02-0073: dG = -31.64 +/- +0.59 kcal/mol over 3 replicates
+  BT02-0070: dG = -31.02 +/- +0.95 kcal/mol over 3 replicates
+  BT02-0080: dG = -30.09 +/- +0.87 kcal/mol over 3 replicates
+  BT02-0082: dG = -29.53 +/- +0.99 kcal/mol over 3 replicates
+  BT02-0015: dG = -28.73 +/- +0.08 kcal/mol over 3 replicates
+  BT02-0075: dG = -28.16 +/- +1.10 kcal/mol over 3 replicates
+  BT02-0078: dG = -28.01 +/- +0.61 kcal/mol over 3 replicates
+  BT02-0137: dG = -25.84 +/- +0.34 kcal/mol over 3 replicates
+  BT02-0100: dG = -25.59 +/- +0.82 kcal/mol over 3 replicates
+  BT02-0009: dG = -23.66 +/- +0.58 kcal/mol over 3 replicates
+  BT02-0104: dG = -43.30 +/- +2.40 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+  BT02-0103: dG = -33.40 +/- +2.57 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+  BT02-0090: dG = -32.95 +/- +2.16 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+  BT02-0098: dG = -31.84 +/- +3.88 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+  BT02-0003: dG = -30.95 +/- +1.76 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+  BT02-0087: dG = -24.12 +/- +2.18 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+
+6 compound(s) held back: replicate spread exceeds 5.0 kcal/mol. Extend MD or add replicates before ranking them; see references/validation.md.
+wrote submission csvs for /data/p38_work/runs/BT02
+[queue] BT02 finished rc=0 at 2026-12-30 12:38:27
+[queue] ALL_DONE 2026-12-30 12:38:27

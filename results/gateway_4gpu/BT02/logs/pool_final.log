@@ -1,0 +1,25 @@
+Wrote ranking: /data/p38_work/runs/BT02/ranking.csv
+
+--- Pooled MM-GBSA ranking (more negative = stronger) ---
+  BT02-0034: dG = -36.16 +/- +0.57 kcal/mol over 3 replicates
+  BT02-0066: dG = -35.25 +/- +1.21 kcal/mol over 3 replicates
+  BT02-0010: dG = -33.68 +/- +0.18 kcal/mol over 3 replicates
+  BT02-0030: dG = -33.26 +/- +1.22 kcal/mol over 3 replicates
+  BT02-0073: dG = -31.64 +/- +0.59 kcal/mol over 3 replicates
+  BT02-0070: dG = -31.02 +/- +0.95 kcal/mol over 3 replicates
+  BT02-0080: dG = -30.09 +/- +0.87 kcal/mol over 3 replicates
+  BT02-0082: dG = -29.53 +/- +0.99 kcal/mol over 3 replicates
+  BT02-0015: dG = -28.73 +/- +0.08 kcal/mol over 3 replicates
+  BT02-0075: dG = -28.16 +/- +1.10 kcal/mol over 3 replicates
+  BT02-0078: dG = -28.01 +/- +0.61 kcal/mol over 3 replicates
+  BT02-0137: dG = -25.84 +/- +0.34 kcal/mol over 3 replicates
+  BT02-0100: dG = -25.59 +/- +0.82 kcal/mol over 3 replicates
+  BT02-0009: dG = -23.66 +/- +0.58 kcal/mol over 3 replicates
+  BT02-0104: dG = -43.30 +/- +2.40 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+  BT02-0103: dG = -33.40 +/- +2.57 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+  BT02-0090: dG = -32.95 +/- +2.16 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+  BT02-0098: dG = -31.84 +/- +3.88 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+  BT02-0003: dG = -30.95 +/- +1.76 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+  BT02-0087: dG = -24.12 +/- +2.18 kcal/mol over 3 replicates  [UNTRUSTED: replicate spread too large]
+
+6 compound(s) held back: replicate spread exceeds 5.0 kcal/mol. Extend MD or add replicates before ranking them; see references/validation.md.

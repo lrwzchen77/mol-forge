@@ -1,0 +1,98 @@
+{
+  "full_library_diffdock": {
+    "n": 144,
+    "n_active": 24,
+    "roc_auc": 0.7392,
+    "bedroc_a20": 0.8105,
+    "ef_0.01": 6.0,
+    "ef_0.05": 5.143,
+    "ef_0.1": 5.143
+  },
+  "top20_diffdock": {
+    "n": 20,
+    "n_active": 14,
+    "roc_auc": 0.7976,
+    "bedroc_a20": 0.9884,
+    "ef_0.01": 1.429,
+    "ef_0.05": 1.429,
+    "ef_0.1": 1.429
+  },
+  "top20_mmgbsa": {
+    "n": 20,
+    "n_active": 14,
+    "roc_auc": 0.9524,
+    "bedroc_a20": 1.0,
+    "ef_0.01": 1.429,
+    "ef_0.05": 1.429,
+    "ef_0.1": 1.429
+  },
+  "top20_fused": {
+    "n": 20,
+    "n_active": 14,
+    "roc_auc": 0.9286,
+    "bedroc_a20": 1.0,
+    "ef_0.01": 1.429,
+    "ef_0.05": 1.429,
+    "ef_0.1": 1.429
+  },
+  "trusted_mmgbsa": {
+    "n": 14,
+    "n_active": 12,
+    "roc_auc": 0.8333,
+    "bedroc_a20": 1.0,
+    "ef_0.01": 1.167,
+    "ef_0.05": 1.167,
+    "ef_0.1": 1.167
+  },
+  "delta_auc_mmgbsa_minus_diffdock_top20": 0.1548,
+  "spearman_actives_with_ic50_n": 14,
+  "spearman_diffdock_vs_exp_dG": -0.336,
+  "spearman_mmgbsa_vs_exp_dG": 0.855,
+  "spearman_diffdock_vs_exp_dG_trusted": -0.259,
+  "spearman_mmgbsa_vs_exp_dG_trusted": 0.797,
+  "top20_active_count": 14,
+  "library_active_count": 24,
+  "recall_top20": 0.5833,
+  "enrichment_top20": 4.2,
+  "diffdock_top5_active": 4,
+  "final_trusted_top5_active": 5,
+  "trusted_count": 14,
+  "untrusted_ids": [
+    "BDB15773",
+    "BDB16346",
+    "ZINC01610065",
+    "ZINC24987216",
+    "ZINC04014755",
+    "ZINC07384889"
+  ],
+  "md": {
+    "n_replicates": 60,
+    "n_jobs": 60,
+    "ensembles": [
+      "NPT"
+    ],
+    "platforms": [
+      "job-"
+    ],
+    "temperature_final_min_K": 297.82,
+    "temperature_final_max_K": 303.62,
+    "ns_per_day_median": 114.4,
+    "atom_count_min": 56718,
+    "atom_count_max": 57328,
+    "steps_unique": [
+      1000000
+    ],
+    "frames_per_rep": [
+      36
+    ],
+    "warnings": 0,
+    "retried_replicates": 14,
+    "density_final_mean_g_cm3": 1.0322,
+    "volume_final_mean_nm3": 566.56,
+    "state_data_rows": 12000,
+    "temp_trace_min_K": 295.98,
+    "temp_trace_max_K": 305.05,
+    "density_trace_min": 1.0163,
+    "density_trace_max": 1.0397
+  }
+}
