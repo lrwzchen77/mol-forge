@@ -15,7 +15,7 @@ allowed-tools: Bash, Read, Write
 
 ## Context
 
-- Workspace: `ai4s-2027-molecular-screening` (a practice repo for topic 02 of
+- Workspace: `mol-forge` (a practice repo for topic 02 of
   the AI4S winter camp 2027).
 - This run is a **local DiffDock v1.1 run on MetaX C550** (not a MIM HTTP
   service and not MM/GBSA). Do **not** try to call MIM endpoints.
