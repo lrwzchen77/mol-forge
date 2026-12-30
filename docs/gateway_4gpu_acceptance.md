@@ -1,13 +1,13 @@
-# 02 课题四卡 MIM 网关验收报告（P38 基线 + BT01/BT02 盲靶点）
+# 02 课题分子筛选验收报告（P38 基线 + BT01/BT02 盲靶点）
 
 ## 结论
 
-**验收通过。** 在四卡 MIM 网关（`:30081/v1`，DiffDock + OpenMM 异步 MD）上，P38 基线 144 分子初筛 + Top20 × 3 复本 MD/MM-GBSA，以及两个盲靶点 BT01、BT02 的完整流程**全部跑通，无失败任务**。三套流程合计完成 432 次对接、60 个复合物准备、180 个 MD 复本与 MM-GBSA 计算。
+**验收通过。** 基于 DiffDock + OpenMM 异步 MD 服务，P38 基线 144 分子初筛 + Top20 × 3 复本 MD/MM-GBSA，以及两个盲靶点 BT01、BT02 的完整流程**全部跑通，无失败任务**。三套流程合计完成 432 次对接、60 个复合物准备、180 个 MD 复本与 MM-GBSA 计算。
 
 ## 环境与执行方式
 
 - 控制端：C550 实例（`root+vm-uj6Po1YN8EkPt2C0`），`/data/p38_work` 为持久工作区；Micromamba 环境 `/data/envs/mmgbsa`（OpenMM 8.6.1、OpenFF Toolkit 0.18.0、RDKit、PDBFixer、AmberTools sqm）。
-- 网关：`DIFFDOCK_MIM_BASE_URL` / `OPENMM_MIM_BASE_URL` 指向四卡网关 `:30081/v1`；OpenMM 走异步 `submit` → `jobs/{id}` → `artifacts/<name>` 轮询下载。
+- 服务：通过 MIM 接口调用 DiffDock 与 OpenMM；OpenMM 走异步 `submit` → `jobs/{id}` → `artifacts/<name>` 轮询下载。
 - 关键线程设置：`OPENMM_CPU_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1`（C550 仅 4 核配额，默认多线程会造成约 40× 超订阅，prep 单分子耗时从 357 s 降至 173 s）。
 - 流程编排：`tmux` 中 `p38_base` 与 `queue` 两个会话；队列脚本检测到 `PIPELINE_DONE p38` 后串行启动 BT01 → BT02，盲靶点使用更新后的 `examples_v2` 脚本（`TOP_N=20`、`MD_REPS=3`、`MD_NS=2.0`、`JOB_TIMEOUT_S=0`）。
 
@@ -20,14 +20,14 @@
 | BT02 | 504 s (8 min 24 s) | 18 min 23 s | 4 h 24 min 23 s | 2026-12-30 07:47 → 12:38（**4 h 51 min**） | 0 |
 
 - 盲靶点两个流程的 MD 编排日志均为 `done=60/60 failed=0`，`TIMEOUT=0`、`RETRY=0`；新版 `JOB_TIMEOUT_S=0` 彻底消除了旧版 2 小时客户端超时造成的排队误杀与重复占卡。
-- P38 因旧版脚本的 2 小时超时，出现过数次排队误判重提（其中 `ZINC04014755_r2` 的原任务已在网关完成而被重试一遍），是 P38 实际耗时远超「4 卡约 6 小时」预期的主要原因；盲靶点使用新版脚本后耗时恢复正常。
+- P38 因旧版脚本的 2 小时超时，出现过数次排队误判重提（其中 `ZINC04014755_r2` 的原任务已在服务端完成而被重试一遍），是 P38 实际耗时远超预期的主要原因；盲靶点使用新版脚本后耗时恢复正常。
 - 队列最终标记：`[queue] ALL_DONE 2026-12-30 12:38:27`。
 
 ## P38 基线核对
 
 结果与仓库参考 `topics/02-molecular-screening/examples/p38_baseline/analysis/evaluation.json` 对比：
 
-| 指标 | 本次四卡网关 | 仓库参考 |
+| 指标 | 本次运行 | 仓库参考 |
 |---|---:|---:|
 | 全库 DiffDock ROC-AUC / BEDROC(α=20) | 0.7392 / 0.8105 | 0.7323 / 0.8800 |
 | 全库 EF@1% / Top20 活性覆盖 | 6.0 / 14/14 | 6.0 / 14/14 |

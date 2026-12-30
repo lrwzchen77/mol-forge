@@ -6,8 +6,7 @@
 cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
 cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
 cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
-Receptor ATOM-only 345219 chars; 144 compounds; workers=8; num_poses=10; time_divisions=20; steps=18; timeout=900.0s; service=http://<gateway>:30081/v1
-[1/144] BT01-0005: ok conf=-0.07892999053001404 18s elapsed=18s
+Receptor ATOM-only 345219 chars; 144 compounds; workers=8; num_poses=10; time_divisions=20; steps=18; timeout=900.0s[1/144] BT01-0005: ok conf=-0.07892999053001404 18s elapsed=18s
 [2/144] BT01-0004: ok conf=-0.44583120942115784 19s elapsed=19s
 [3/144] BT01-0006: ok conf=-2.0975513458251953 22s elapsed=22s
 [4/144] BT01-0009: ok conf=0.24348774552345276 18s elapsed=36s
@@ -743,8 +742,7 @@ wrote submission csvs for /data/p38_work/runs/BT01
 cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
 cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
 cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
-Receptor ATOM-only 114279 chars; 144 compounds; workers=8; num_poses=10; time_divisions=20; steps=18; timeout=900.0s; service=http://<gateway>:30081/v1
-[1/144] BT02-0004: ok conf=-1.7800840139389038 11s elapsed=11s
+Receptor ATOM-only 114279 chars; 144 compounds; workers=8; num_poses=10; time_divisions=20; steps=18; timeout=900.0s[1/144] BT02-0004: ok conf=-1.7800840139389038 11s elapsed=11s
 [2/144] BT02-0003: ok conf=-0.6378645300865173 11s elapsed=11s
 [3/144] BT02-0006: ok conf=-1.4094589948654175 12s elapsed=12s
 [4/144] BT02-0002: ok conf=-1.090328335762024 12s elapsed=12s

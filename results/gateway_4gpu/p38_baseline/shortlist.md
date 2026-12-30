@@ -1,4 +1,4 @@
-# P38 基础测试 - Top 20 shortlist（4-GPU MIM 网关，从头运行）
+# P38 基础测试 - Top 20 shortlist（从头运行）
 
 靶点：P38 MAP kinase alpha（PDB 1OUK chain A）。库：144 化合物（24 active + 120 decoy）；对接/挑选/MD 阶段均未读取标签。
 
