@@ -1,4 +1,4 @@
-Receptor ATOM-only 345219 chars; 144 compounds; workers=8; num_poses=10; time_divisions=20; steps=18; timeout=900.0s; service=http://112.65.216.110:30081/v1
+Receptor ATOM-only 345219 chars; 144 compounds; workers=8; num_poses=10; time_divisions=20; steps=18; timeout=900.0s; service=http://<gateway>:30081/v1
 [1/144] BT01-0005: ok conf=-0.07892999053001404 18s elapsed=18s
 [2/144] BT01-0004: ok conf=-0.44583120942115784 19s elapsed=19s
 [3/144] BT01-0006: ok conf=-2.0975513458251953 22s elapsed=22s
